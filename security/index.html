@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Security &amp; Trust Center — ArgonMesh Cryptography, Cleanroom &amp; Compliance</title>
+  <meta name="description" content="ArgonMesh Security &amp; Trust Center: live NIST FIPS 205 SLH-DSA-SHA2-128f + Ed25519 verification, RFC 8785 JCS attestation, zero-network cleanroom guarantees, and B2B/B2A/A2A threat model coverage.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://argonmesh.com/security/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand-link" aria-label="ArgonMesh Home">
+        <span class="brand-mark"><img src="/favicon.svg" alt="" width="20" height="20"></span>
+        <span>ArgonMesh</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">B2B · B2A · A2A</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#architecture">Architecture</a>
+        <a href="/#workbench">Live Gate</a>
+        <a href="/products/">Products</a>
+        <a href="/security/" style="color:#ffffff;">Security &amp; Trust</a>
+        <a href="/#intake">Engage</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/.well-known/agent-card.json" class="nav-pill">/.well-known/agent-card.json</a>
+        <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="nav-primary">Deploy Gate v1</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="status-dot"></span>
+          <span>SECURITY &amp; CRYPTOGRAPHY TRUST CENTER · VERIFY EVERYTHING LIVE</span>
+        </div>
+        <h1 class="hero-title" style="max-width:22ch;">
+          Cryptographic assurance. <span>Zero trust theater.</span>
+        </h1>
+        <p class="hero-lead">
+          Every ArgonMesh identity, release artifact, and protocol boundary is independently verifiable using standard cryptographic tooling — hybrid <strong>Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f</strong> signatures, <strong>RFC 8785 JCS</strong> canonicalization, and <strong>100% GPG-signed</strong> supply-chain commits.
+        </p>
+      </div>
+    </section>
+
+    <!-- Live Cryptographic Attestation Verification -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Live Cryptographic Endpoints</div>
+            <h2 class="section-title">Inspect live keys &amp; signatures in real time</h2>
+          </div>
+          <p class="section-desc">Your browser verifies ArgonMesh's live discovery endpoints below directly on load — no static badges.</p>
+        </div>
+
+        <div class="standards-bar" id="live-crypto-status">
+          <div class="standard-cell">
+            <div class="standard-code">AGENTCARD · A2A v1.0.1</div>
+            <div class="standard-name"><a href="/.well-known/agent-card.json">/.well-known/agent-card.json</a></div>
+            <div class="standard-note mono" id="sec-card-status">Checking live signature count...</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">PUBLIC KEYSET · JWKS</div>
+            <div class="standard-name"><a href="/.well-known/jwks.json">/.well-known/jwks.json</a></div>
+            <div class="standard-note mono" id="sec-jwks-status">Checking OKP + AKP keys...</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">DECENTRALIZED ID</div>
+            <div class="standard-name"><a href="/.well-known/did.json">did:web:argonmesh.com</a></div>
+            <div class="standard-note mono" id="sec-did-status">Checking W3C DID document...</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">DISCLOSURE POLICY</div>
+            <div class="standard-name"><a href="https://github.com/argonmesh/.github/blob/main/SECURITY.md" target="_blank" rel="noopener">SECURITY.md ↗</a></div>
+            <div class="standard-note mono">12h written triage · 0 live calls</div>
+          </div>
+        </div>
+
+        <div class="proof-table-wrap">
+          <div class="panel-subbar">
+            <h3>Threat Model Coverage Matrix (B2B · B2A · A2A)</h3>
+            <span class="pill pill-ok">DETERMINISTIC ENFORCEMENT</span>
+          </div>
+          <table class="proof-table">
+            <thead>
+              <tr>
+                <th>Threat Vector</th>
+                <th>Model</th>
+                <th>ArgonMesh Control</th>
+                <th>Verification Mechanism</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>MCP Tool Poisoning &amp; Hidden Directives</strong></td>
+                <td class="mono">B2B</td>
+                <td>5-layer regex, zero-width unicode, shell-pipe &amp; prompt-tag detector.</td>
+                <td class="mono">argonmesh-gate / mcp-tool-guard (exit 1)</td>
+              </tr>
+              <tr>
+                <td><strong>AI-Generated Test &amp; Function Wipeout</strong></td>
+                <td class="mono">B2B</td>
+                <td>Gen-5 AST Patch Guard + 14-class Spec Integrity Audit.</td>
+                <td class="mono">agent-human-trainer (AST parse + diff gate)</td>
+              </tr>
+              <tr>
+                <td><strong>OpenAPI Nullable Drift &amp; Replay Attacks</strong></td>
+                <td class="mono">B2A</td>
+                <td>Strict nullable codegen + EIP-3009 nonce &amp; webhook idempotency locks.</td>
+                <td class="mono">a2a-x402-guard-mcp + unit regression suites</td>
+              </tr>
+              <tr>
+                <td><strong>AgentCard Spoofing &amp; Cloud Metadata SSRF</strong></td>
+                <td class="mono">A2A</td>
+                <td>Public-HTTPS confinement (blocks RFC1918, loopback, 169.254.169.254) + hybrid JWS.</td>
+                <td class="mono">RFC 8785 JCS + Ed25519 + SLH-DSA-SHA2-128f</td>
+              </tr>
+              <tr>
+                <td><strong>Data Exfiltration During Security Audit</strong></td>
+                <td class="mono">ALL</td>
+                <td>Air-gapped client-side / CLI Cleanroom mode — 0 bytes transmitted externally.</td>
+                <td class="mono">Offline Attack Simulator &amp; local CLI</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="border-bottom:none;">
+      <div class="container">
+        <div class="hairline-grid-3">
+          <article class="product-col">
+            <div>
+              <div class="product-head"><span class="pill pill-ok">SUPPLY CHAIN</span></div>
+              <h3>100% GPG-Signed Commits</h3>
+              <p>Every production release across <code>github.com/argonmesh</code> and upstream PRs carries a verified cryptographic commit signature with zero untrusted CI artifacts.</p>
+            </div>
+          </article>
+          <article class="product-col">
+            <div>
+              <div class="product-head"><span class="pill pill-info">PRIVACY</span></div>
+              <h3>Zero-Secret &amp; Zero-PII Floor</h3>
+              <p>Offline auditing runs 100% inside the caller's browser or local runner. No customer source code, API keys, or private manifests are logged or retained.</p>
+            </div>
+          </article>
+          <article class="product-col">
+            <div>
+              <div class="product-head"><span class="pill pill-ok">OPERATIONS</span></div>
+              <h3>Written-First 12h SLA</h3>
+              <p>Security advisories, integration scopes, and remediation patches are handled strictly in writing via GitHub Security Advisories, PRs, and signed specifications — zero synchronous meetings.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">ArgonMesh</strong> · Institutional B2B, B2A &amp; A2A Security Infrastructure · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security</a>
+        <a href="https://github.com/argonmesh" target="_blank" rel="noopener">github.com/argonmesh</a>
+        <a href="/.well-known/agent-card.json">AgentCard</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/argonmesh.js?v=3" defer></script>
+</body>
+</html>

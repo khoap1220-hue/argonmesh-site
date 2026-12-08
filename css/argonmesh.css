@@ -197,6 +197,26 @@ code, pre, .mono {
     radial-gradient(ellipse 40% 35% at 80% 15%, rgba(16, 185, 129, 0.06), transparent 65%);
 }
 
+.page-hero {
+  padding: 76px 0 54px;
+  border-bottom: 1px solid var(--border-hairline);
+  background: radial-gradient(ellipse 60% 50% at 30% 0%, rgba(56, 189, 248, 0.09), transparent 70%);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.filter-chip.active {
+  background: #ffffff;
+  color: #050608;
+  border-color: #ffffff;
+  font-weight: 600;
+}
+
 .hero-layout {
   display: grid;
   grid-template-columns: 1.12fr 0.88fr;

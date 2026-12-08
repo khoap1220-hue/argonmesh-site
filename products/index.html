@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products — ArgonMesh B2B, B2A &amp; A2A Security &amp; MCP Infrastructure</title>
+  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.0.0, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://argonmesh.com/products/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand-link" aria-label="ArgonMesh Home">
+        <span class="brand-mark"><img src="/favicon.svg" alt="" width="20" height="20"></span>
+        <span>ArgonMesh</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">B2B · B2A · A2A</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/#architecture">Architecture</a>
+        <a href="/#workbench">Live Gate</a>
+        <a href="/products/" style="color:#ffffff;">Products</a>
+        <a href="/security/">Security &amp; Trust</a>
+        <a href="/#intake">Engage</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/.well-known/agent-card.json" class="nav-pill">/.well-known/agent-card.json</a>
+        <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="nav-primary">Deploy Gate v1</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="status-dot"></span>
+          <span>SHIPPED INFRASTRUCTURE CATALOG · 100% INSTALLABLE TODAY</span>
+        </div>
+        <h1 class="hero-title" style="max-width:22ch;">
+          Production tools for <span>B2B, B2A &amp; A2A teams.</span>
+        </h1>
+        <p class="hero-lead">
+          Every ArgonMesh product is open to inspect, versioned with GPG-signed releases, and designed to drop directly into existing GitHub Actions, IDE/MCP runtimes, and autonomous agent fleets.
+        </p>
+        <div class="filter-bar" role="tablist" aria-label="Filter products by model">
+          <button type="button" class="preset-chip filter-chip active" data-catalog-filter="all">All Models (15)</button>
+          <button type="button" class="preset-chip filter-chip" data-catalog-filter="b2b">B2B · Engineering &amp; CI</button>
+          <button type="button" class="preset-chip filter-chip" data-catalog-filter="b2a">B2A · Business-to-Agent</button>
+          <button type="button" class="preset-chip filter-chip" data-catalog-filter="a2a">A2A · Agent-to-Agent</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Flagship Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Core Security &amp; Conformance Suite</div>
+            <h2 class="section-title">Flagship Gates &amp; Guards</h2>
+          </div>
+          <p class="section-desc">Drop-in CI enforcement, cryptographic signing, and AST verification built for production security boundaries.</p>
+        </div>
+
+        <div class="hairline-grid-3">
+          <article class="product-col" data-model-tags="b2b a2a">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-ok">B2B + A2A · v1.0.0</span>
+                <a href="https://github.com/argonmesh/argonmesh-gate/releases/tag/v1.0.0" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">GitHub Release ↗</a>
+              </div>
+              <h3>ArgonMesh Gate</h3>
+              <p>Zero-dependency GitHub Action and Python CLI verifying A2A v1.0.1 AgentCards, RFC 8785 JCS canonicalization, hybrid Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f signatures, and public-HTTPS SSRF boundaries on every PR.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>- uses: argonmesh/argonmesh-gate@v1
+  with:
+    target: https://your-agent.com/.well-known/agent-card.json
+    min-iq: 120</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="- uses: argonmesh/argonmesh-gate@v1&#10;  with:&#10;    target: https://your-agent.com/.well-known/agent-card.json&#10;    min-iq: 120">Copy Action YAML</button>
+            </div>
+          </article>
+
+          <article class="product-col" data-model-tags="b2b b2a a2a">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-ok">B2B + B2A · PYPI + MCP</span>
+                <a href="https://github.com/khoap1220-hue/mcp-tool-guard" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
+              </div>
+              <h3>mcp-tool-guard</h3>
+              <p>5-layer MCP tool-poisoning defense and cryptographic manifest signing CLI. Blocks hidden prompt injections, zero-width obfuscation, credential exfiltration directives, and pins Ed25519 + SLH-DSA-SHA2-128f signatures.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>pip install mcp-tool-guard
+mcp-tool-guard audit ./mcp.json --strict</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install mcp-tool-guard&#10;mcp-tool-guard audit ./mcp.json --strict">Copy CLI</button>
+            </div>
+          </article>
+
+          <article class="product-col" data-model-tags="b2b">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-info">B2B · GEN-5 AST GUARD</span>
+                <a href="https://github.com/khoap1220-hue/agent-human-trainer" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
+              </div>
+              <h3>Agent Human Trainer</h3>
+              <p>14-class specification integrity auditor (SPEC_CLASS_01..14) and Gen-5 AST Patch Guard preventing AI coding agents from deleting unit tests, leaking multi-tenant RAG data, or introducing float rounding bugs in financial code.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>git clone https://github.com/khoap1220-hue/agent-human-trainer
+pytest -q</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="git clone https://github.com/khoap1220-hue/agent-human-trainer&#10;pytest -q">Copy Clone Cmd</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete 12 Official Anthropic Registry MCP Servers -->
+    <section class="section" style="border-bottom:none;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Official Anthropic MCP Registry · 12/12 Live</div>
+            <h2 class="section-title">Published MCP Server Suite</h2>
+          </div>
+          <p class="section-desc">All 12 servers are indexed live on <code>registry.modelcontextprotocol.io</code> with 760+ verified package installs across B2B, B2A, and A2A workflows.</p>
+        </div>
+
+        <div class="proof-table-wrap">
+          <div class="panel-subbar">
+            <h3>Official Registry Inventory (io.github.khoap1220-hue/*)</h3>
+            <a href="https://registry.modelcontextprotocol.io/v0/servers?search=khoap1220-hue&limit=20" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Verify Live Registry API ↗</a>
+          </div>
+          <table class="proof-table">
+            <thead>
+              <tr>
+                <th>Registry Server ID</th>
+                <th>Model</th>
+                <th>Enterprise Problem Solved</th>
+                <th>Verification</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-model-tags="b2b b2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=mcp-tool-guard&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/mcp-tool-guard</a></td>
+                <td class="mono">B2B / B2A</td>
+                <td>5-layer MCP tool-poisoning scanner &amp; hybrid Ed25519 + SLH-DSA AgentCard signing.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="a2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=a2a-iq-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/a2a-iq-mcp</a></td>
+                <td class="mono">A2A</td>
+                <td>8-dimension A2A v1.0.1 conformance benchmark &amp; SSRF/JWS node scoring engine.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2a a2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=a2a-registry-bridge-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/a2a-registry-bridge-mcp</a></td>
+                <td class="mono">B2A / A2A</td>
+                <td>Bridges MCP tool directories into A2A v1.0.1 JSON-RPC discovery &amp; routing graphs.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2a a2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=a2a-x402-guard-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/a2a-x402-guard-mcp</a></td>
+                <td class="mono">B2A / A2A</td>
+                <td>Base Mainnet x402 EIP-3009 replay protection &amp; exact integer minor-unit settlement math.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="a2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=a2a-task-orchestrator-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/a2a-task-orchestrator-mcp</a></td>
+                <td class="mono">A2A</td>
+                <td>Deterministic multi-agent task FSM confinement, retry budgeting &amp; handoff verification.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2b a2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=a2a-wiki&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/a2a-wiki</a></td>
+                <td class="mono">B2B / A2A</td>
+                <td>Machine-readable protocol documentation &amp; specification knowledge server for AI agents.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2b">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=caido-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/caido-mcp</a></td>
+                <td class="mono">B2B</td>
+                <td>Authorized AppSec HTTP proxy &amp; traffic analysis MCP integration for security teams.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2b b2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=anythingllm-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/anythingllm-mcp</a></td>
+                <td class="mono">B2B / B2A</td>
+                <td>Workspace-scoped RAG &amp; enterprise LLM knowledge bridge via MCP protocol.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=shopnex-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/shopnex-mcp</a></td>
+                <td class="mono">B2A</td>
+                <td>Headless e-commerce catalog &amp; order boundary adapter for autonomous AI shopping agents.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2b">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=wakatime-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/wakatime-mcp</a></td>
+                <td class="mono">B2B</td>
+                <td>Engineering telemetry &amp; developer productivity analytics bridge for internal copilots.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2a">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=trefle-mcp&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/trefle-mcp</a></td>
+                <td class="mono">B2A</td>
+                <td>Structured domain API wrapper demonstrating strict pagination &amp; schema validation.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+              <tr data-model-tags="b2b">
+                <td class="mono"><a href="https://registry.modelcontextprotocol.io/v0/servers?search=blender-mcp-suite&limit=5" target="_blank" rel="noopener">io.github.khoap1220-hue/blender-mcp-suite</a></td>
+                <td class="mono">B2B</td>
+                <td>Deterministic 3D asset automation &amp; pipeline verification MCP bridge.</td>
+                <td><span class="pill pill-ok">LIVE</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">ArgonMesh</strong> · Institutional B2B, B2A &amp; A2A Security Infrastructure · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security</a>
+        <a href="https://github.com/argonmesh" target="_blank" rel="noopener">github.com/argonmesh</a>
+        <a href="/.well-known/agent-card.json">AgentCard</a>
+        <a href="/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/argonmesh.js?v=3" defer></script>
+</body>
+</html>

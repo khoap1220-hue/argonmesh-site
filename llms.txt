@@ -1,6 +1,8 @@
-# ArgonMesh — Autonomous A2A & Post-Quantum Protocol Infrastructure
+# ArgonMesh — Institutional B2B, B2A & A2A Security Infrastructure
 
 > Canonical Origin: https://argonmesh.com
+> Product Catalog (15 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
+> Security & Cryptography Trust Center: https://argonmesh.com/security/
 > Official GitHub Organization: https://github.com/argonmesh
 > Principal Architect Hub: https://khoaphan.dev
 > Live Edge RPC & Verification Engine: https://a2a-live-node.khoap1220.workers.dev
@@ -23,8 +25,8 @@
    - Base Mainnet x402 Machine-to-Machine Settlement Catalog: `GET https://a2a-live-node.khoap1220.workers.dev/x402/bazaar`
 
 3. **ArgonMesh Protocol Lab (Embedded GitHub-Native Protocol Engineering)**
-   - Track Record: 46+ merged 3rd-party upstream PRs across Rust, Go, TypeScript, and Python (Hybro AI 6/6 merged, Datalayer FastA2A & Agent Runtimes, Sakana AI ShinkaEvolve, a2acards, Softeria, Solana ecosystem), 12 Official Anthropic MCP Registry servers, 748+ release downloads.
-   - Written Scope & Partnership Intake (`24/7` D1-persisted): `POST https://a2a-live-node.khoap1220.workers.dev/signals/rfq` or https://argonmesh.com/#charter
+   - Track Record: 48+ merged 3rd-party upstream PRs across Rust, Go, TypeScript, and Python (Taskade MCP #179, Datalayer FastA2A #72, Hybro AI 6/6 merged, Sakana AI ShinkaEvolve, Mainflux Labs, a2acards, Softeria), 12 Official Anthropic MCP Registry servers, 760+ release downloads.
+   - Written Scope & Partnership Intake (`24/7` D1-persisted): `POST https://a2a-live-node.khoap1220.workers.dev/signals/rfq` or https://argonmesh.com/#intake
 
 ## Machine-Readable Discovery Endpoints
 

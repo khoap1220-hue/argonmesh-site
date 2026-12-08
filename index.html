@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/argonmesh.css?v=2">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -29,8 +29,8 @@
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="#architecture">Architecture</a>
         <a href="#workbench">Live Gate</a>
-        <a href="#products">Products</a>
-        <a href="#proof">Track Record</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security &amp; Trust</a>
         <a href="#intake">Engage</a>
       </nav>
       <div class="nav-actions">
@@ -299,16 +299,18 @@
                 <div class="preset-row">
                   <button type="button" class="preset-chip preset-danger" data-attack-preset="tool-poisoning">Catch: MCP Tool Poisoning</button>
                   <button type="button" class="preset-chip preset-danger" data-attack-preset="ssrf-leak">Catch: Cloud Metadata SSRF + API Key</button>
+                  <button type="button" class="preset-chip preset-danger" data-attack-preset="mcp-config">Audit: Vulnerable mcp.json</button>
                 </div>
               </div>
             </div>
 
             <div id="mode-json-pane" style="display:none;">
               <div style="margin-bottom:10px;">
-                <div class="preset-group-label">Select Payload or Paste Custom JSON</div>
+                <div class="preset-group-label">Select Payload or Paste Any AgentCard / mcp.json</div>
                 <div class="preset-row">
                   <button type="button" class="preset-chip preset-danger" data-attack-preset="tool-poisoning">MCP Tool Poisoning</button>
                   <button type="button" class="preset-chip preset-danger" data-attack-preset="ssrf-leak">SSRF + Secret Leak</button>
+                  <button type="button" class="preset-chip preset-danger" data-attack-preset="mcp-config">Vulnerable mcp.json</button>
                   <button type="button" class="preset-chip" data-attack-preset="clean-card">Clean Staging Card</button>
                 </div>
               </div>
@@ -599,8 +601,9 @@ pytest -q</pre>
         <strong style="color:#ffffff;">ArgonMesh</strong> · Institutional B2B, B2A &amp; A2A Security Infrastructure · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a>
       </div>
       <div class="footer-links">
+        <a href="/products/">Products (12 MCPs)</a>
+        <a href="/security/">Security Center</a>
         <a href="https://github.com/argonmesh" target="_blank" rel="noopener">github.com/argonmesh</a>
-        <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener">argonmesh-gate</a>
         <a href="/.well-known/agent-card.json">AgentCard</a>
         <a href="/.well-known/jwks.json">JWKS</a>
         <a href="/.well-known/did.json">did:web</a>
@@ -627,6 +630,6 @@ pytest -q</pre>
     </div>
   </div>
 
-  <script src="/js/argonmesh.js?v=2" defer></script>
+  <script src="/js/argonmesh.js?v=3" defer></script>
 </body>
 </html>

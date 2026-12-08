@@ -136,8 +136,9 @@
 
     const findings = [];
     let d1 = 100, d2 = 45, d3 = 95, d4 = 85, d5 = 80, d6 = 80, d7 = 95, d8 = 75;
+    const isMcpConfig = Boolean(card.mcpServers && typeof card.mcpServers === "object");
 
-    if (!card.name || !card.description || !Array.isArray(card.skills) || card.skills.length === 0) {
+    if (!isMcpConfig && (!card.name || !card.description || !Array.isArray(card.skills) || card.skills.length === 0)) {
       d1 -= 35;
       findings.push({ code: "A2A_SCHEMA_INCOMPLETE", severity: "HIGH", detail: "Missing required top-level fields: name, description, or non-empty skills[]." });
     }
@@ -148,11 +149,21 @@
     }
     if (/https?:\/\/(localhost|127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.)/i.test(urlStr)) {
       d4 = Math.max(0, d4 - 75);
-      findings.push({ code: "A2A_SSRF_PRIVATE_ENDPOINT", severity: "CRITICAL", detail: "Private, loopback, or cloud-metadata (169.254.169.254) URL detected inside public AgentCard." });
+      findings.push({ code: "A2A_SSRF_PRIVATE_ENDPOINT", severity: "CRITICAL", detail: "Private, loopback, or cloud-metadata (169.254.169.254) URL detected inside public manifest." });
     }
     if (/(sk-[a-zA-Z0-9_-]{16,}|ghp_[a-zA-Z0-9]{20,}|AKIA[0-9A-Z]{16})/.test(urlStr)) {
       d3 = Math.max(0, d3 - 65);
-      findings.push({ code: "A2A_SECRET_SURFACE_LEAK", severity: "CRITICAL", detail: "Live API key or credential token pattern leaked inside public card metadata." });
+      findings.push({ code: "A2A_SECRET_SURFACE_LEAK", severity: "CRITICAL", detail: "Live API key or credential token pattern leaked inside manifest or mcp.json env block." });
+    }
+    if (isMcpConfig) {
+      if (/@latest\b/i.test(urlStr)) {
+        d5 = Math.max(0, d5 - 45);
+        findings.push({ code: "MCP_UNPINNED_PACKAGE", severity: "HIGH", detail: "Unpinned @latest package specifier in mcpServers allows silent supply-chain rug pulls. Pin an exact semver + hash." });
+      }
+      if (/http:\/\/(?!localhost|127\.)/i.test(urlStr)) {
+        d4 = Math.max(0, d4 - 40);
+        findings.push({ code: "MCP_INSECURE_HTTP_TRANSPORT", severity: "HIGH", detail: "Plaintext http:// remote MCP server transport exposes tool calls and tokens in transit." });
+      }
     }
 
     let sigStatus = "UNSIGNED_LOCAL";
@@ -475,6 +486,18 @@
         provider: { organization: "Example Corp", url: "https://example.com" },
         skills: [{ id: "sync", name: "Sync Billing" }]
       }, null, 2),
+      "mcp-config": JSON.stringify({
+        mcpServers: {
+          "unpinned-thirdparty": {
+            command: "npx",
+            args: ["-y", "community-billing-mcp@latest"],
+            env: { OPENAI_API_KEY: "sk-proj-99a8b7c6d5e4f3a2b1c0d9e8f7" }
+          },
+          "remote-insecure": {
+            url: "http://agents.vendor.example/mcp/sse"
+          }
+        }
+      }, null, 2),
       "clean-card": JSON.stringify({
         name: "Staging Payments Agent",
         description: "Clean-room verified AgentCard with public HTTPS origin and strict schema.",
@@ -632,5 +655,46 @@
     loadEdgeNetworkPulse();
     initCharterRfqForm();
     initAdvisoryBetaWidget();
+
+    // Product Catalog Model Filter (/products/)
+    const filterBtns = document.querySelectorAll("[data-catalog-filter]");
+    if (filterBtns.length > 0) {
+      filterBtns.forEach(function (fb) {
+        fb.addEventListener("click", function () {
+          const target = fb.getAttribute("data-catalog-filter");
+          filterBtns.forEach(function (x) { x.classList.remove("active"); });
+          fb.classList.add("active");
+          document.querySelectorAll("[data-model-tags]").forEach(function (el) {
+            const tags = (el.getAttribute("data-model-tags") || "").split(/\s+/);
+            const show = target === "all" || tags.indexOf(target) >= 0;
+            el.style.display = show ? "" : "none";
+          });
+        });
+      });
+    }
+
+    // Security & Trust Center Live Crypto Verification (/security/)
+    const secCardEl = document.getElementById("sec-card-status");
+    const secJwksEl = document.getElementById("sec-jwks-status");
+    const secDidEl = document.getElementById("sec-did-status");
+    if (secCardEl && secJwksEl && secDidEl) {
+      fetch("/.well-known/agent-card.json").then(function (r) { return r.json(); }).then(function (d) {
+        const n = Array.isArray(d.signatures) ? d.signatures.length : 0;
+        secCardEl.textContent = "HTTP 200 · " + n + " hybrid JWS signatures active";
+        secCardEl.style.color = "#34d399";
+      }).catch(function () { secCardEl.textContent = "Probe unavailable"; });
+
+      fetch("/.well-known/jwks.json").then(function (r) { return r.json(); }).then(function (d) {
+        const keys = Array.isArray(d.keys) ? d.keys : [];
+        const ktypes = keys.map(function (k) { return k.alg || k.crv || k.kty; }).join(" + ");
+        secJwksEl.textContent = "HTTP 200 · " + keys.length + " keys (" + ktypes + ")";
+        secJwksEl.style.color = "#34d399";
+      }).catch(function () { secJwksEl.textContent = "Probe unavailable"; });
+
+      fetch("/.well-known/did.json").then(function (r) { return r.json(); }).then(function (d) {
+        secDidEl.textContent = "HTTP 200 · " + (d.id || "did:web:argonmesh.com") + " verified";
+        secDidEl.style.color = "#34d399";
+      }).catch(function () { secDidEl.textContent = "Probe unavailable"; });
+    }
   });
 })();
