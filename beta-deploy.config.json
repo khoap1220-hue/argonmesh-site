@@ -1,0 +1,9 @@
+{
+  "project_name": "argonmesh-com",
+  "canonical_url": "https://argonmesh.com",
+  "deploy_target": "github_pages_static_cdn",
+  "github_repo": "khoap1220-hue/argonmesh-site",
+  "edge_api_origin": "https://a2a-live-node.khoap1220.workers.dev",
+  "zero_secret_verified": true,
+  "advisory_feedback_mode": "reference_only"
+}

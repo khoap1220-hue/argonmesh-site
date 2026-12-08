@@ -1,0 +1,464 @@
+/* ArgonMesh Client Runtime v1.0.0 — Zero-Dependency Edge Protocol Console */
+(function () {
+  "use strict";
+
+  const EDGE_API_BASE = "https://a2a-live-node.khoap1220.workers.dev";
+  const DIM_LABELS = {
+    D1: "D1 · Discovery & Schema",
+    D2: "D2 · JCS & JWKS Crypto",
+    D3: "D3 · Tool-Poisoning Guard",
+    D4: "D4 · Task FSM Confinement",
+    D5: "D5 · Scope Attenuation",
+    D6: "D6 · x402 Minor-Unit Math",
+    D7: "D7 · JSON-RPC Dual-Case",
+    D8: "D8 · Federation & DID"
+  };
+
+  function escHtml(str) {
+    return String(str === null || str === undefined ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function normalizeTargetUrl(raw) {
+    let v = String(raw || "").trim();
+    if (!v) return "";
+    if (!/^https?:\/\//i.test(v)) {
+      v = "https://" + v;
+    }
+    try {
+      const u = new URL(v);
+      if (u.pathname === "/" || u.pathname === "") {
+        u.pathname = "/.well-known/agent-card.json";
+      }
+      return u.toString();
+    } catch (_) {
+      return v;
+    }
+  }
+
+  function renderScanResult(res, targetLabel) {
+    const outEl = document.getElementById("scan-output");
+    if (!outEl) return;
+
+    const iq = Number(res.iq || 0);
+    const sig = String(res.signatureStatus || "UNSIGNED");
+    const pqc = String(res.pqcPosture || "NONE");
+    const dims = res.dimensionScores || {};
+    const findings = Array.isArray(res.findings) ? res.findings : [];
+
+    const sigClass = sig.indexOf("VERIFIED") === 0 ? "pill-ok" : "pill-warn";
+    const pqcClass = pqc.indexOf("HYBRID") === 0 || pqc.indexOf("SLH_DSA") >= 0 ? "pill-ok" : "pill-info";
+
+    let dimsHtml = "";
+    Object.keys(DIM_LABELS).forEach(function (k) {
+      const score = Math.max(0, Math.min(100, Number(dims[k] !== undefined ? dims[k] : 75)));
+      dimsHtml +=
+        '<div class="dim-item">' +
+          '<div class="dim-top"><span>' + escHtml(DIM_LABELS[k]) + "</span><span>" + score + "/100</span></div>" +
+          '<div class="dim-bar"><div class="dim-fill" style="width:' + score + '%"></div></div>' +
+        "</div>";
+    });
+
+    let findingsHtml = "";
+    if (findings.length === 0) {
+      findingsHtml = '<div class="feed-item" style="border-color:rgba(16,185,129,0.35);color:#34d399;">0 protocol or confinement findings detected. Ready for federated routing.</div>';
+    } else {
+      findingsHtml = findings.slice(0, 3).map(function (f) {
+        return (
+          '<div class="feed-item">' +
+            '<div class="feed-meta"><span>' + escHtml(f.code || "FINDING") + "</span><span>" + escHtml(f.severity || "INFO") + "</span></div>" +
+            '<div>' + escHtml(f.detail || "") + "</div>" +
+          "</div>"
+        );
+      }).join("");
+    }
+
+    const badgeTarget = encodeURIComponent(res.normalizedOrigin || targetLabel || "https://argonmesh.com");
+    const mdBadge = "[![ArgonMesh A2A Verified](https://img.shields.io/badge/ArgonMesh-IQ_" + iq + "_Verified-10b981)](https://argonmesh.com/?scan=" + badgeTarget + ")";
+
+    outEl.innerHTML =
+      '<div class="score-header">' +
+        '<div>' +
+          '<div class="iq-badge">IQ ' + iq + " · " + escHtml(res.tier || "Verified Node") + "</div>" +
+          '<div class="mono" style="font-size:0.74rem;color:var(--text-secondary);">' + escHtml(res.agentName || targetLabel) + " (" + Number(res.latencyMs || 4) + " ms)</div>" +
+        "</div>" +
+        '<div class="status-pills">' +
+          '<span class="pill ' + sigClass + '">' + escHtml(sig) + "</span>" +
+          '<span class="pill ' + pqcClass + '">' + escHtml(res.pqcAlg || pqc) + "</span>" +
+        "</div>" +
+      "</div>" +
+      '<div class="dim-grid">' + dimsHtml + "</div>" +
+      '<div style="display:flex;flex-direction:column;gap:6px;">' + findingsHtml + "</div>" +
+      '<div class="badge-copy-box">' +
+        '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + escHtml(mdBadge) + "</span>" +
+        '<button type="button" class="preset-chip" id="copy-badge-btn">Copy Badge</button>' +
+      "</div>";
+
+    const copyBtn = document.getElementById("copy-badge-btn");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        navigator.clipboard.writeText(mdBadge).then(function () {
+          copyBtn.textContent = "Copied!";
+          setTimeout(function () { copyBtn.textContent = "Copy Badge"; }, 1800);
+        });
+      });
+    }
+  }
+
+  function runOfflineJsonAudit(rawJsonText) {
+    const t0 = performance.now();
+    let card;
+    try {
+      card = JSON.parse(rawJsonText);
+    } catch (e) {
+      throw new Error("Invalid JSON syntax: " + e.message);
+    }
+    if (!card || typeof card !== "object" || Array.isArray(card)) {
+      throw new Error("AgentCard root must be a JSON object.");
+    }
+
+    const findings = [];
+    let d1 = 100, d2 = 45, d3 = 95, d4 = 85, d5 = 80, d6 = 80, d7 = 95, d8 = 75;
+
+    if (!card.name || !card.description || !Array.isArray(card.skills) || card.skills.length === 0) {
+      d1 -= 35;
+      findings.push({ code: "A2A_SCHEMA_INCOMPLETE", severity: "HIGH", detail: "Missing required top-level fields: name, description, or non-empty skills[]." });
+    }
+    const urlStr = JSON.stringify(card);
+    if (/https?:\/\/(localhost|127\.|10\.|192\.168\.|169\.254\.|172\.(1[6-9]|2\d|3[01])\.)/i.test(urlStr)) {
+      d4 -= 50;
+      findings.push({ code: "A2A_SSRF_PRIVATE_ENDPOINT", severity: "CRITICAL", detail: "Private/loopback/metadata endpoint detected inside public AgentCard URLs." });
+    }
+    if (/(sk-[a-zA-Z0-9]{20,}|ghp_[a-zA-Z0-9]{20,}|AKIA[0-9A-Z]{16})/.test(urlStr)) {
+      d3 -= 60;
+      findings.push({ code: "A2A_SECRET_SURFACE_LEAK", severity: "CRITICAL", detail: "Credential token pattern detected in public card metadata." });
+    }
+
+    let sigStatus = "UNSIGNED_LOCAL";
+    let pqcPosture = "CLASSICAL_OR_NONE";
+    let pqcAlg = "NO_PQC_JWS";
+    if (Array.isArray(card.signatures) && card.signatures.length > 0) {
+      d2 = 90;
+      sigStatus = "JWS_PRESENT_OFFLINE";
+      card.signatures.forEach(function (s) {
+        try {
+          const b64 = String(s.protected || "").replace(/-/g, "+").replace(/_/g, "/");
+          const hdr = JSON.parse(atob(b64));
+          if (String(hdr.alg || "").indexOf("SLH-DSA") === 0) {
+            d2 = 100;
+            pqcPosture = "HYBRID_SLH_DSA";
+            pqcAlg = hdr.alg;
+          }
+        } catch (_) {}
+      });
+    } else {
+      findings.push({ code: "A2A_UNSIGNED_CARD", severity: "MEDIUM", detail: "No RFC 7515 JWS signatures[] attached; pin with mcp-tool-guard (Ed25519 + SLH-DSA-SHA2-128f)." });
+    }
+
+    const avg = (d1 + d2 + d3 + d4 + d5 + d6 + d7 + d8) / 8;
+    const iq = Math.round(68 + avg * 0.86);
+    return {
+      iq: iq,
+      tier: iq >= 138 ? "Production Protocol Grade" : (iq >= 115 ? "Conformant Agent" : "Needs Hardening"),
+      agentName: card.name || "Offline AgentCard JSON",
+      normalizedOrigin: (card.provider && card.provider.url) || "https://argonmesh.com",
+      signatureStatus: sigStatus,
+      pqcPosture: pqcPosture,
+      pqcAlg: pqcAlg,
+      dimensionScores: { D1: d1, D2: d2, D3: d3, D4: d4, D5: d5, D6: d6, D7: d7, D8: d8 },
+      findings: findings,
+      latencyMs: Math.max(1, Math.round(performance.now() - t0))
+    };
+  }
+
+  async function executeScan() {
+    const outEl = document.getElementById("scan-output");
+    const urlPane = document.getElementById("mode-url-pane");
+    const isOffline = urlPane && urlPane.style.display === "none";
+
+    if (isOffline) {
+      const rawJson = document.getElementById("offline-json-input").value;
+      try {
+        const localRes = runOfflineJsonAudit(rawJson);
+        renderScanResult(localRes, "offline-cleanroom");
+      } catch (err) {
+        outEl.innerHTML = '<div class="feed-item" style="border-color:var(--accent-rose);color:#fda4af;">' + escHtml(err.message) + "</div>";
+      }
+      return;
+    }
+
+    const inputEl = document.getElementById("scanner-url-input");
+    const targetUrl = normalizeTargetUrl(inputEl ? inputEl.value : "");
+    if (!targetUrl) return;
+    if (inputEl) inputEl.value = targetUrl;
+
+    outEl.innerHTML = '<div class="mono" style="color:var(--accent-argon);font-size:0.83rem;">Probing ' + escHtml(targetUrl) + " via ArgonMesh Edge Gate (SSRF-guarded + JWS/SLH-DSA verification)...</div>";
+
+    try {
+      const resp = await fetch(EDGE_API_BASE + "/iq/probe-live", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: targetUrl, rpcProbe: true })
+      });
+      const data = await resp.json();
+      if (!data.ok || !Array.isArray(data.results) || !data.results[0]) {
+        throw new Error(data.error || "Target unreachable or blocked by SSRF Public-HTTPS Confinement.");
+      }
+      const item = data.results[0];
+      if (!item.ok) {
+        throw new Error(item.error || "AgentCard probe returned an error.");
+      }
+      renderScanResult(item, targetUrl);
+    } catch (err) {
+      outEl.innerHTML =
+        '<div class="feed-item" style="border-color:var(--accent-rose);color:#fda4af;">' +
+          '<div class="feed-meta"><span>EDGE_PROBE_GUARD</span><span>BLOCKED / ERROR</span></div>' +
+          "<div>" + escHtml(err.message) + "</div>" +
+        "</div>";
+    }
+  }
+
+  async function loadEdgeNetworkPulse() {
+    try {
+      const [peersResp, intelResp] = await Promise.all([
+        fetch(EDGE_API_BASE + "/federation/peers.json"),
+        fetch(EDGE_API_BASE + "/intel/bulletin")
+      ]);
+
+      if (peersResp.ok) {
+        const peersDoc = await peersResp.json();
+        const peers = Array.isArray(peersDoc.peers) ? peersDoc.peers : [];
+        const peerCountEl = document.getElementById("metric-peers");
+        if (peerCountEl && peers.length > 0) peerCountEl.textContent = peers.length + "+";
+        const peerListEl = document.getElementById("federation-peer-list");
+        if (peerListEl && peers.length > 0) {
+          peerListEl.innerHTML = peers.slice(0, 4).map(function (p) {
+            return (
+              '<li class="feed-item">' +
+                '<div class="feed-meta"><span>' + escHtml(p.signatureStatus || "VERIFIED_PEER") + "</span><span>" + escHtml(p.protocolVersion || "A2A v1.0") + "</span></div>" +
+                '<div style="font-weight:600;color:var(--text-primary);">' + escHtml(p.name || p.origin || p.agentCardUrl) + "</div>" +
+                '<div class="mono" style="font-size:0.73rem;color:var(--text-secondary);">' + escHtml(p.origin || p.agentCardUrl || "") + "</div>" +
+              "</li>"
+            );
+          }).join("");
+        }
+      }
+
+      if (intelResp.ok) {
+        const intelDoc = await intelResp.json();
+        const items = Array.isArray(intelDoc.sightings) ? intelDoc.sightings : (Array.isArray(intelDoc.recentSightings) ? intelDoc.recentSightings : []);
+        const intelListEl = document.getElementById("nomad-intel-list");
+        if (intelListEl && items.length > 0) {
+          intelListEl.innerHTML = items.slice(0, 4).map(function (s) {
+            return (
+              '<li class="feed-item">' +
+                '<div class="feed-meta"><span>' + escHtml(s.category || s.signalType || "OSINT_SIGNAL") + "</span><span>" + escHtml(s.scoutId || "NOMAD_SCOUT") + "</span></div>" +
+                '<div style="font-weight:600;color:var(--text-primary);">' + escHtml(s.title || s.summary || "Verified Protocol Sighting") + "</div>" +
+                '<div class="mono" style="font-size:0.72rem;color:var(--text-secondary);">' + escHtml((s.sourceUrl || s.targetUrl || "Edge D1 Verified").slice(0, 78)) + "</div>" +
+              "</li>"
+            );
+          }).join("");
+        }
+      }
+    } catch (_) {
+      /* Static pre-hydrated baseline remains intact */
+    }
+  }
+
+  function initCharterRfqForm() {
+    const form = document.getElementById("argonmesh-rfq-form");
+    const statusEl = document.getElementById("rfq-status");
+    if (!form || !statusEl) return;
+
+    form.addEventListener("submit", async function (ev) {
+      ev.preventDefault();
+      const org = document.getElementById("rfq-org").value.trim();
+      const contact = document.getElementById("rfq-contact").value.trim();
+      const scope = document.getElementById("rfq-scope").value;
+      const target = document.getElementById("rfq-target").value.trim();
+      const summary = document.getElementById("rfq-summary").value.trim();
+
+      statusEl.textContent = "Dispatching written scope packet to ArgonMesh Edge D1 Ledger...";
+      statusEl.style.color = "var(--accent-argon)";
+
+      const payload = {
+        senderAgentOrOrg: org,
+        contactChannel: contact,
+        scopeType: scope,
+        summary: summary
+      };
+      if (target) payload.repoOrCardUrl = target;
+
+      try {
+        const resp = await fetch(EDGE_API_BASE + "/signals/rfq", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload)
+        });
+        const data = await resp.json();
+        if (!resp.ok || data.ok === false) {
+          throw new Error(data.error || "Edge intake rejected payload.");
+        }
+        statusEl.textContent = "Recorded in Edge D1 Ledger (ID: " + (data.signalId || "ACK_201") + "). Written engineering response within 12h.";
+        statusEl.style.color = "var(--accent-emerald)";
+        form.reset();
+      } catch (err) {
+        statusEl.textContent = "Submission error: " + err.message + " — fallback: email khoa@khoaphan.dev";
+        statusEl.style.color = "#fda4af";
+      }
+    });
+  }
+
+  function initAdvisoryBetaWidget() {
+    const widget = document.getElementById("beta-feedback-widget");
+    const camBtn = document.getElementById("beta-cam-btn");
+    const drawer = document.getElementById("beta-drawer");
+    const form = document.getElementById("beta-form");
+    const listEl = document.getElementById("beta-list");
+    const noteEl = document.getElementById("beta-note");
+    if (!widget || !camBtn || !drawer || !form || !listEl) return;
+
+    const STORAGE_KEY = "argonmesh_advisory_feedback_v1";
+    let editId = null;
+
+    function loadItems() {
+      try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]"); } catch (_) { return []; }
+    }
+    function saveItems(items) {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+    }
+    function renderItems() {
+      const items = loadItems();
+      if (items.length === 0) {
+        listEl.innerHTML = '<div style="font-size:0.75rem;color:var(--text-muted);">No advisory notes submitted on this session.</div>';
+        return;
+      }
+      listEl.innerHTML = items.map(function (it) {
+        return (
+          '<div class="feed-item" style="padding:8px 10px;">' +
+            '<div class="feed-meta"><span>' + escHtml(it.viewport) + "</span><span>Advisory Only</span></div>" +
+            '<div style="font-size:0.78rem;margin-bottom:6px;">' + escHtml(it.note) + "</div>" +
+            '<div style="display:flex;gap:6px;">' +
+              '<button type="button" class="preset-chip" data-edit="' + escHtml(it.id) + '">Điều chỉnh</button>' +
+              '<button type="button" class="preset-chip" data-del="' + escHtml(it.id) + '">Rút lại</button>' +
+            "</div>" +
+          "</div>"
+        );
+      }).join("");
+
+      listEl.querySelectorAll("[data-edit]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          const found = loadItems().find(function (x) { return x.id === b.getAttribute("data-edit"); });
+          if (found) {
+            editId = found.id;
+            noteEl.value = found.note;
+            noteEl.focus();
+          }
+        });
+      });
+      listEl.querySelectorAll("[data-del]").forEach(function (b) {
+        b.addEventListener("click", function () {
+          const next = loadItems().filter(function (x) { return x.id !== b.getAttribute("data-del"); });
+          saveItems(next);
+          renderItems();
+        });
+      });
+    }
+
+    let dragging = false, moved = false;
+    camBtn.addEventListener("pointerdown", function (e) {
+      dragging = true;
+      moved = false;
+      camBtn.setPointerCapture(e.pointerId);
+    });
+    camBtn.addEventListener("pointermove", function (e) {
+      if (!dragging) return;
+      moved = true;
+      const y = Math.max(72, Math.min(window.innerHeight - 54, e.clientY - 17));
+      widget.style.top = y + "px";
+    });
+    camBtn.addEventListener("pointerup", function () {
+      dragging = false;
+      if (!moved) {
+        drawer.classList.toggle("open");
+        renderItems();
+      }
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const val = noteEl.value.trim();
+      if (!val) return;
+      const items = loadItems();
+      const vp = window.innerWidth + "x" + window.innerHeight + " @ " + location.pathname;
+      if (editId) {
+        items.forEach(function (it) { if (it.id === editId) it.note = val; });
+        editId = null;
+      } else {
+        items.unshift({ id: "fb_" + Date.now(), note: val, viewport: vp });
+      }
+      saveItems(items.slice(0, 10));
+      noteEl.value = "";
+      renderItems();
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    const tabUrl = document.getElementById("tab-live-url");
+    const tabJson = document.getElementById("tab-offline-json");
+    const urlPane = document.getElementById("mode-url-pane");
+    const jsonPane = document.getElementById("mode-json-pane");
+
+    if (tabUrl && tabJson && urlPane && jsonPane) {
+      tabUrl.addEventListener("click", function () {
+        tabUrl.classList.add("active");
+        tabJson.classList.remove("active");
+        urlPane.style.display = "block";
+        jsonPane.style.display = "none";
+      });
+      tabJson.addEventListener("click", function () {
+        tabJson.classList.add("active");
+        tabUrl.classList.remove("active");
+        jsonPane.style.display = "block";
+        urlPane.style.display = "none";
+      });
+    }
+
+    const scanBtn = document.getElementById("run-scan-btn");
+    const scanOfflineBtn = document.getElementById("run-offline-btn");
+    if (scanBtn) scanBtn.addEventListener("click", executeScan);
+    if (scanOfflineBtn) scanOfflineBtn.addEventListener("click", executeScan);
+
+    const urlInput = document.getElementById("scanner-url-input");
+    if (urlInput) {
+      urlInput.addEventListener("keydown", function (e) {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          executeScan();
+        }
+      });
+    }
+
+    document.querySelectorAll("[data-preset-url]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        if (tabUrl) tabUrl.click();
+        if (urlInput) urlInput.value = btn.getAttribute("data-preset-url");
+        executeScan();
+      });
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const autoScan = params.get("scan");
+    if (autoScan && urlInput) {
+      urlInput.value = autoScan;
+      executeScan();
+    }
+
+    loadEdgeNetworkPulse();
+    initCharterRfqForm();
+    initAdvisoryBetaWidget();
+  });
+})();

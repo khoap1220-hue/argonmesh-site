@@ -1,0 +1,58 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:argonmesh.com",
+  "alsoKnownAs": [
+    "https://argonmesh.com",
+    "did:web:khoaphan.dev",
+    "did:web:a2a-live-node.khoap1220.workers.dev"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:argonmesh.com#argonmesh-com-ed25519-2026-12-v1",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:argonmesh.com",
+      "publicKeyJwk": {
+        "kty": "OKP",
+        "crv": "Ed25519",
+        "kid": "argonmesh-com-ed25519-2026-12-v1",
+        "use": "sig",
+        "alg": "EdDSA",
+        "x": "b1REPAIv0P7oZ7PbiFk3xFkvBWFvHvgJ2IGFOzCfjvc"
+      }
+    },
+    {
+      "id": "did:web:argonmesh.com#argonmesh-com-slhdsa-sha2-128f-2026-12-v1",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:argonmesh.com",
+      "publicKeyJwk": {
+        "kty": "AKP",
+        "use": "sig",
+        "alg": "SLH-DSA-SHA2-128f",
+        "kid": "argonmesh-com-slhdsa-sha2-128f-2026-12-v1",
+        "pub": "fWXc-sSR2D-2VuHMfCFqmC2adlFEAFyWO63oD-5Y_S0"
+      }
+    }
+  ],
+  "authentication": [
+    "did:web:argonmesh.com#argonmesh-com-ed25519-2026-12-v1"
+  ],
+  "assertionMethod": [
+    "did:web:argonmesh.com#argonmesh-com-ed25519-2026-12-v1",
+    "did:web:argonmesh.com#argonmesh-com-slhdsa-sha2-128f-2026-12-v1"
+  ],
+  "service": [
+    {
+      "id": "did:web:argonmesh.com#a2a-agent-card",
+      "type": "A2AAgentCard",
+      "serviceEndpoint": "https://argonmesh.com/.well-known/agent-card.json"
+    },
+    {
+      "id": "did:web:argonmesh.com#a2a-jsonrpc",
+      "type": "A2AJsonRpcEndpoint",
+      "serviceEndpoint": "https://a2a-live-node.khoap1220.workers.dev/a2a"
+    }
+  ]
+}

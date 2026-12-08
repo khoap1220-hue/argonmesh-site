@@ -1,0 +1,19 @@
+{
+  "keys": [
+    {
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "kid": "argonmesh-com-ed25519-2026-12-v1",
+      "use": "sig",
+      "alg": "EdDSA",
+      "x": "b1REPAIv0P7oZ7PbiFk3xFkvBWFvHvgJ2IGFOzCfjvc"
+    },
+    {
+      "kty": "AKP",
+      "use": "sig",
+      "alg": "SLH-DSA-SHA2-128f",
+      "kid": "argonmesh-com-slhdsa-sha2-128f-2026-12-v1",
+      "pub": "fWXc-sSR2D-2VuHMfCFqmC2adlFEAFyWO63oD-5Y_S0"
+    }
+  ]
+}
