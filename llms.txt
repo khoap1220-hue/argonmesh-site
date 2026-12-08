@@ -1,6 +1,7 @@
 # ArgonMesh — Institutional B2B, B2A & A2A Security Infrastructure
 
 > Canonical Origin: https://argonmesh.com
+> Verified B2B · B2A · A2A Exchange: https://argonmesh.com/exchange/
 > Product Catalog (15 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
 > Security & Cryptography Trust Center: https://argonmesh.com/security/
 > Official GitHub Organization: https://github.com/argonmesh

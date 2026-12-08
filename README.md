@@ -5,6 +5,7 @@
 
 Canonical web & machine-readable discovery node for **ArgonMesh** (`https://argonmesh.com` · GitHub Org: [`github.com/argonmesh`](https://github.com/argonmesh)), delivering **B2B, B2A, and A2A security infrastructure**:
 
+- **Verified Exchange (`/exchange/`)** — Gated B2B/B2A/A2A agent & MCP marketplace backed live by `POST /federation/announce` (D1 admission gate), `GET /federation/peers.json`, `GET /x402/bazaar` (Base Mainnet USDC), and `GET /.well-known/erc8004.json`.
 - **Live Workbench (`/#workbench` & [`argonmesh/argonmesh-gate`](https://github.com/argonmesh/argonmesh-gate))** — Interactive 8-dimension A2A v1.0.1 & MCP conformance scanner, zero-network Attack Simulator (Tool Poisoning, SSRF + API Key Leak, `mcp.json` audit), and drop-in GitHub Action (`uses: argonmesh/argonmesh-gate@v1`).
 - **Product Catalog (`/products/`)** — Filterable B2B/B2A/A2A catalog of `ArgonMesh Gate v1.0.0`, `mcp-tool-guard`, `Agent Human Trainer`, and all 12 Official Anthropic MCP Registry servers.
 - **Security & Trust Center (`/security/`)** — Live cryptographic verification of `/.well-known/agent-card.json`, `/.well-known/jwks.json`, `did:web:argonmesh.com`, and full B2B/B2A/A2A threat model matrix.

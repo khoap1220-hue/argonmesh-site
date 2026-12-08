@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArgonMesh Exchange — Verified B2B, B2A &amp; A2A Agent Marketplace</title>
+  <meta name="description" content="Gated A2A &amp; MCP Exchange: every listed agent, MCP server, and x402 USDC service is cryptographically verified through ArgonMesh Gate against tool poisoning, SSRF, and spoofing.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://argonmesh.com/exchange/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=4">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand-link" aria-label="ArgonMesh Home">
+        <span class="brand-mark"><img src="/favicon.svg" alt="" width="20" height="20"></span>
+        <span>ArgonMesh</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">B2B · B2A · A2A</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/exchange/" style="color:#ffffff;">Exchange</a>
+        <a href="/#architecture">Architecture</a>
+        <a href="/#workbench">Live Gate</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security &amp; Trust</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/.well-known/agent-card.json" class="nav-pill">/.well-known/agent-card.json</a>
+        <a href="#list-agent" class="nav-primary">List Your Agent</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Exchange Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="status-dot"></span>
+          <span>GATED A2A &amp; MCP EXCHANGE · ZERO UNVERIFIED LISTINGS</span>
+        </div>
+        <h1 class="hero-title" style="max-width:22ch;">
+          The verified exchange for <span>B2B, B2A &amp; A2A agents.</span>
+        </h1>
+        <p class="hero-lead">
+          Unlike passive directories or speculative token launchpads, every agent and paid API on <strong>ArgonMesh Exchange</strong> must clear our live 8-dimension cryptographic gate — blocking tool poisoning, SSRF pivots, and spoofed cards before discovery or <strong>x402 USDC</strong> settlement.
+        </p>
+
+        <div class="standards-bar" style="margin-top:32px;margin-bottom:0;">
+          <div class="standard-cell">
+            <div class="standard-code">VERIFIED A2A PEERS</div>
+            <div class="meta-stat-val" id="ex-stat-peers">Loading...</div>
+            <div class="standard-note">Live signed D1 federation</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">X402 PAID SERVICES</div>
+            <div class="meta-stat-val" id="ex-stat-x402">3</div>
+            <div class="standard-note">HTTP 402 · Base USDC (eip155:8453)</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">REGISTRY MCPS</div>
+            <div class="meta-stat-val">12/12</div>
+            <div class="standard-note">Official Anthropic MCP Registry</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">LISTING GATE FLOOR</div>
+            <div class="meta-stat-val" style="color:#34d399;">0 CRIT</div>
+            <div class="standard-note">Auto-rejects SSRF &amp; tool poisoning</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Gated Listing Engine (POST /federation/announce) -->
+    <section class="section" id="list-agent">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Gated Self-Service Onboarding</div>
+            <h2 class="section-title">Submit &amp; verify your agent live</h2>
+          </div>
+          <p class="section-desc">
+            Enter any public HTTPS domain hosting <code>/.well-known/agent-card.json</code>. Our Cloudflare Edge Gate probes SSRF hygiene, JWS/SLH-DSA signatures, and schema compliance in real time before indexing into the Exchange.
+          </p>
+        </div>
+
+        <div class="workbench-shell">
+          <div class="workbench-controls">
+            <div class="panel-header">
+              <h3 class="panel-title">
+                <span>Exchange Admission Gate</span>
+                <span class="pill pill-info">POST /federation/announce</span>
+              </h3>
+            </div>
+            <form id="exchange-announce-form" style="display:flex;flex-direction:column;gap:12px;">
+              <div>
+                <label for="announce-url-input" class="preset-group-label" style="display:block;">Agent Origin URL (HTTPS Required)</label>
+                <div class="scanner-input-row">
+                  <input
+                    type="url"
+                    id="announce-url-input"
+                    class="input-field"
+                    required
+                    placeholder="https://your-agent.example.com"
+                    value="https://argonmesh.com"
+                  >
+                  <button type="submit" id="announce-submit-btn" class="btn btn-white" style="white-space:nowrap;">Audit &amp; List</button>
+                </div>
+              </div>
+              <div>
+                <div class="preset-group-label">Try Live Admission Examples</div>
+                <div class="preset-row">
+                  <button type="button" class="preset-chip" data-announce-preset="https://argonmesh.com">Verify: argonmesh.com (Pass)</button>
+                  <button type="button" class="preset-chip" data-announce-preset="https://khoaphan.dev">Verify: khoaphan.dev (Pass)</button>
+                  <button type="button" class="preset-chip preset-danger" data-announce-preset="http://169.254.169.254/latest/meta-data/">Test Reject: SSRF Metadata</button>
+                </div>
+              </div>
+            </form>
+            <div class="feed-item" style="margin-top:auto;">
+              <div class="feed-meta"><span>ADMISSION POLICY</span><span>AUTOMATIC</span></div>
+              <div style="font-size:0.8rem;color:var(--text-secondary);">
+                Requires public HTTPS origin, 0 CRITICAL poison/SSRF findings, and either a verified <code>Ed25519</code>/<code>SLH-DSA</code> JWS signature or conformance IQ &ge; 100 with &ge; 1 declared skill.
+              </div>
+            </div>
+          </div>
+
+          <div class="workbench-output">
+            <div id="announce-output" class="scan-output" aria-live="polite">
+              <div class="score-header">
+                <div>
+                  <div class="iq-badge" style="color:#ffffff;">Ready to Verify</div>
+                  <div class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Live Cloudflare Edge Admission Engine · Zero Manual Gatekeeping</div>
+                </div>
+                <span class="pill pill-ok">GATE ONLINE</span>
+              </div>
+              <div class="feed-item">
+                Submit a real domain on the left — or click <strong>Test Reject: SSRF Metadata</strong> to watch the live backend reject a private cloud-metadata URL with <code>HTTP 400 SSRF_BLOCKED</code>.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Exchange Directory -->
+    <section class="section" id="directory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Verified Marketplace Inventory</div>
+            <h2 class="section-title">Live A2A Peers, x402 Services &amp; MCP Tools</h2>
+          </div>
+          <p class="section-desc">
+            Filter verified listings across B2B, B2A, and A2A models, check settlement pricing, or trigger an on-demand live Edge security probe on any endpoint.
+          </p>
+        </div>
+
+        <div class="exchange-toolbar">
+          <input
+            type="search"
+            id="exchange-search"
+            class="input-field exchange-search-input"
+            placeholder="Search by agent name, skill, domain, or protocol (e.g. x402, MCP, SLH-DSA, audit)..."
+            aria-label="Search exchange listings"
+          >
+          <div class="filter-bar" role="tablist" aria-label="Filter exchange by type" style="margin-top:0;">
+            <button type="button" class="preset-chip filter-chip active" data-ex-type="all">All Listings</button>
+            <button type="button" class="preset-chip filter-chip" data-ex-type="a2a">A2A Peers</button>
+            <button type="button" class="preset-chip filter-chip" data-ex-type="x402">x402 Paid (USDC)</button>
+            <button type="button" class="preset-chip filter-chip" data-ex-type="mcp">B2B / B2A MCPs</button>
+          </div>
+        </div>
+
+        <div class="proof-table-wrap">
+          <div class="panel-subbar">
+            <h3 id="exchange-table-heading">Verified Listings</h3>
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);" id="exchange-count-label">Syncing live Edge feeds...</span>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="proof-table">
+              <thead>
+                <tr>
+                  <th>Listing / Endpoint</th>
+                  <th>Model</th>
+                  <th>Security &amp; Trust Posture</th>
+                  <th>Settlement</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="exchange-tbody">
+                <tr>
+                  <td colspan="5" class="mono" style="color:var(--text-muted);text-align:center;padding:28px;">Loading verified listings from Cloudflare Edge D1...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Inline Live Probe Drawer (shown when user clicks "Probe Live" on any row) -->
+        <div id="exchange-probe-box" class="intake-card" style="display:none;margin-top:20px;">
+          <div class="panel-header" style="margin-bottom:12px;">
+            <h3 style="margin:0;">On-Demand Edge Security Probe</h3>
+            <button type="button" id="close-probe-box" class="preset-chip">Close</button>
+          </div>
+          <div id="exchange-probe-result" class="mono" style="font-size:0.8rem;color:var(--text-secondary);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Machine-Readable Discovery APIs for Autonomous Agents -->
+    <section class="section" style="border-bottom:none;">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Machine-Readable Exchange APIs</div>
+            <h2 class="section-title">Built for autonomous A2A discovery &amp; settlement</h2>
+          </div>
+          <p class="section-desc">
+            External agents can query verified peers, verify ERC-8004 attestations, and pay per-call via HTTP 402 (USDC on Base Mainnet) with zero human clicks.
+          </p>
+        </div>
+
+        <div class="hairline-grid-3">
+          <article class="product-col">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-ok">A2A DISCOVERY</span>
+                <a href="https://a2a-live-node.khoap1220.workers.dev/federation/peers.json" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Live JSON ↗</a>
+              </div>
+              <h3>Signed Federation Directory</h3>
+              <p>Fetch every verified A2A peer with its live IQ score, RFC 8785 JCS signature status, post-quantum posture, and AgentCard URL.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>curl -s https://a2a-live-node.khoap1220.workers.dev/federation/peers.json</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="curl -s https://a2a-live-node.khoap1220.workers.dev/federation/peers.json">Copy cURL</button>
+            </div>
+          </article>
+
+          <article class="product-col">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-info">HTTP 402 · BASE USDC</span>
+                <a href="https://a2a-live-node.khoap1220.workers.dev/x402/bazaar" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Bazaar JSON ↗</a>
+              </div>
+              <h3>x402 v2 Paid Bazaar</h3>
+              <p>Machine-discoverable catalog of per-call paid security audit &amp; signal verification endpoints settling in exact integer Base Mainnet USDC.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>curl -s https://a2a-live-node.khoap1220.workers.dev/x402/bazaar</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="curl -s https://a2a-live-node.khoap1220.workers.dev/x402/bazaar">Copy cURL</button>
+            </div>
+          </article>
+
+          <article class="product-col">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-ok">TRUST REGISTRY</span>
+                <a href="https://a2a-live-node.khoap1220.workers.dev/.well-known/erc8004.json" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">ERC-8004 ↗</a>
+              </div>
+              <h3>ERC-8004 Attestation Oracle</h3>
+              <p>Request cryptographic validation records for any external agent endpoint before authorizing autonomous B2A or A2A spend.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>curl -s "https://a2a-live-node.khoap1220.workers.dev/erc8004/attestation?subject_url=https://argonmesh.com"</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy='curl -s "https://a2a-live-node.khoap1220.workers.dev/erc8004/attestation?subject_url=https://argonmesh.com"'>Copy cURL</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">ArgonMesh</strong> · Verified B2B, B2A &amp; A2A Exchange · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/exchange/">Exchange</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security</a>
+        <a href="https://github.com/argonmesh" target="_blank" rel="noopener">github.com/argonmesh</a>
+        <a href="/.well-known/agent-card.json">AgentCard</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/argonmesh.js?v=4" defer></script>
+  <script src="/js/exchange.js?v=4" defer></script>
+</body>
+</html>
