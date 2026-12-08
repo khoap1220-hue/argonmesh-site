@@ -1,6 +1,8 @@
 # ArgonMesh — Institutional B2B, B2A & A2A Security Infrastructure
 
 > Canonical Origin: https://argonmesh.com
+> Global MCP & A2A Security Index (437+ Live Audits · Open Rubric v1.0.0): https://argonmesh.com/index/
+> Security Index JSON Dataset: https://argonmesh.com/data/security-index.json
 > Verified B2B · B2A · A2A Exchange: https://argonmesh.com/exchange/
 > Product Catalog (15 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
 > Security & Cryptography Trust Center: https://argonmesh.com/security/

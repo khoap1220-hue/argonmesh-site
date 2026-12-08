@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/argonmesh.css?v=4">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=5">
 </head>
 <body>
   <header class="site-header">
@@ -27,8 +27,8 @@
         <span class="brand-sub">B2B · B2A · A2A</span>
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/index/">Security Index</a>
         <a href="/exchange/">Exchange</a>
-        <a href="#architecture">Architecture</a>
         <a href="#workbench">Live Gate</a>
         <a href="/products/">Products</a>
         <a href="/security/">Security &amp; Trust</a>
@@ -543,17 +543,28 @@ pytest -q</pre>
 
           <div class="step-list">
             <div class="step-item step-active">
-              <div class="step-code">01 · SELF-SERVE GATE (FREE · 60 SECONDS)</div>
-              <p>Run <code>ArgonMesh Gate</code> above or drop <code>uses: argonmesh/argonmesh-gate@v1</code> into any repository to detect tool poisoning, SSRF, and unsigned AgentCards immediately.</p>
+              <div class="step-code">TIER 0 · SELF-SERVE GATE ($0 · 100% FREE PATH TO A+)</div>
+              <p>Run <code>ArgonMesh Gate</code> above, inspect 437+ live endpoints on <a href="/index/" style="color:var(--accent-signal);">Global Security Index ↗</a>, or drop <code>uses: argonmesh/argonmesh-gate@v1</code> into any repo using our <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">Open Rubric ↗</a>.</p>
             </div>
             <div class="step-item">
-              <div class="step-code">02 · WRITTEN DIAGNOSIS &amp; WORKING POC (12H SLA)</div>
-              <p>Submit your B2B, B2A, or A2A repository boundary. Receive exact <code>file:line</code> root-cause analysis and a runnable test case in writing.</p>
+              <div class="step-code">TIER 1 · PRE-AUDIT + 1 CRITICAL FIX PR ($490 · 48H SLA)</div>
+              <p>Written <code>file:line</code> audit + 1 merged-ready GitHub PR fixing your highest-risk MCP/A2A boundary with unit tests. Fiat Invoice (Merchant of Record / Escrow) or Base USDC. <strong>100% credited toward Tier 2 within 14 days.</strong></p>
+              <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="preset-chip" data-checkout-tier="tier1">Select Tier 1 ($490 · 48h)</button>
+                <button type="button" class="preset-chip copy-cmd-btn" data-copy="0x6314A19389E3742D0aB7f96Ba15a9FecA269BBD9">Copy Base USDC Wallet</button>
+              </div>
             </div>
             <div class="step-item">
-              <div class="step-code">03 · PRODUCTION HARDENING &amp; CONTINUOUS CI</div>
-              <p>Ship GPG-signed remediation PRs, hybrid Ed25519 + SLH-DSA-SHA2-128f identity pinning, and automated regression gates across your fleet.</p>
+              <div class="step-code">TIER 2 · SECURITY CERTIFICATION PACK ($2,500 · 72H SLA)</div>
+              <p>Full <code>CRITICAL/HIGH</code> remediation PRs, CI Gate + SARIF setup, and a public <code>SLH-DSA-SHA2-128f</code> + <code>Ed25519</code> signed verification page built to pass enterprise CISO &amp; SOC2 vendor reviews.</p>
+              <div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" class="preset-chip" data-checkout-tier="tier2">Select Tier 2 ($2,500 · 72h)</button>
+                <a href="https://khoapster1.gumroad.com/" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Self-Serve Kits (Fiat) ↗</a>
+              </div>
             </div>
+          </div>
+          <div class="mono" style="font-size:0.72rem;color:var(--text-muted);margin-top:12px;">
+            Instant Settlement Rails: Fiat Invoice / Merchant of Record (Contra · Gumroad · Wise) · Base Mainnet USDC (<code>eip155:8453</code>): <code>0x6314A19389E3742D0aB7f96Ba15a9FecA269BBD9</code>
           </div>
         </div>
 
@@ -601,6 +612,7 @@ pytest -q</pre>
         <strong style="color:#ffffff;">ArgonMesh</strong> · Institutional B2B, B2A &amp; A2A Security Infrastructure · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a>
       </div>
       <div class="footer-links">
+        <a href="/index/">Security Index</a>
         <a href="/exchange/">Exchange</a>
         <a href="/products/">Products (12 MCPs)</a>
         <a href="/security/">Security Center</a>
@@ -631,6 +643,6 @@ pytest -q</pre>
     </div>
   </div>
 
-  <script src="/js/argonmesh.js?v=4" defer></script>
+  <script src="/js/argonmesh.js?v=5" defer></script>
 </body>
 </html>

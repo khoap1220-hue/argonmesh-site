@@ -108,7 +108,10 @@
       '<div style="display:flex;flex-direction:column;gap:6px;">' + findingsHtml + "</div>" +
       '<div class="badge-copy-box">' +
         '<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">' + escHtml(mdBadge) + "</span>" +
-        '<button type="button" class="preset-chip" id="copy-badge-btn">' + copyLabel + "</button>" +
+        '<div style="display:flex;gap:6px;flex-shrink:0;">' +
+          '<button type="button" class="preset-chip" id="copy-cto-brief-btn">Export 1-Page CTO Brief</button>' +
+          '<button type="button" class="preset-chip" id="copy-badge-btn">' + copyLabel + "</button>" +
+        "</div>" +
       "</div>";
 
     const copyBtn = document.getElementById("copy-badge-btn");
@@ -117,6 +120,34 @@
         navigator.clipboard.writeText(mdBadge).then(function () {
           copyBtn.textContent = "Copied!";
           setTimeout(function () { copyBtn.textContent = copyLabel; }, 1800);
+        });
+      });
+    }
+
+    const ctoBtn = document.getElementById("copy-cto-brief-btn");
+    if (ctoBtn) {
+      ctoBtn.addEventListener("click", function () {
+        const findingLines = findings.length === 0
+          ? "- None (0 protocol, poisoning, or confinement findings)"
+          : findings.map(function (f) { return "- [" + (f.severity || "INFO") + "] " + (f.code || "FINDING") + ": " + (f.detail || ""); }).join("\n");
+        const brief = [
+          "# 1-Page Executive Security Brief — " + (res.agentName || targetLabel || "Target Node"),
+          "Scanned by ArgonMesh Gate (Open Rubric v1.0.0 · https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md)",
+          "",
+          "- Verdict: IQ " + iq + "/150 · " + (res.tier || "Evaluated") + " | CI Gate: " + (hasCritical ? "BLOCKED (CRITICAL)" : "PASS"),
+          "- Signature: " + sig + " | Post-Quantum Posture: " + (res.pqcAlg || pqc),
+          "",
+          "## Key Findings",
+          findingLines,
+          "",
+          "## Remediation Options",
+          "- Free Self-Service CI Gate: uses: argonmesh/argonmesh-gate@v1",
+          "- Tier 1 ($490 · 48h): Pre-Audit + 1 Critical Fix PR -> https://argonmesh.com/#intake",
+          "- Tier 2 ($2,500 · 72h): Full Security Certification Pack + SLH-DSA Public Certificate"
+        ].join("\n");
+        navigator.clipboard.writeText(brief).then(function () {
+          ctoBtn.textContent = "Copied CTO Brief!";
+          setTimeout(function () { ctoBtn.textContent = "Export 1-Page CTO Brief"; }, 1800);
         });
       });
     }
@@ -655,6 +686,26 @@
     loadEdgeNetworkPulse();
     initCharterRfqForm();
     initAdvisoryBetaWidget();
+
+    // Instant Checkout Tier Pre-Fill (#intake)
+    document.querySelectorAll("[data-checkout-tier]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const tier = btn.getAttribute("data-checkout-tier");
+        const scopeEl = document.getElementById("rfq-scope");
+        const summaryEl = document.getElementById("rfq-summary");
+        const orgEl = document.getElementById("rfq-org");
+        if (scopeEl) scopeEl.value = "security-audit";
+        if (summaryEl) {
+          summaryEl.value = tier === "tier1"
+            ? "[TIER_1_PRE_AUDIT_$490_48H] Requesting Pre-Audit Snapshot + 1 Critical Fix PR (Payment rail: Fiat Invoice / Base USDC). Target repo / AgentCard: "
+            : "[TIER_2_CERTIFICATION_PACK_$2500_72H] Requesting Full Security Certification Pack + SARIF Gate + SLH-DSA Public Verification Page (Payment rail: Fiat Invoice / Base USDC). Target repo / AgentCard: ";
+        }
+        if (orgEl) {
+          orgEl.scrollIntoView({ behavior: "smooth", block: "center" });
+          orgEl.focus();
+        }
+      });
+    });
 
     // Product Catalog Model Filter (/products/)
     const filterBtns = document.querySelectorAll("[data-catalog-filter]");

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global MCP &amp; A2A Security Index — ArgonMesh Open Deterministic Audits</title>
+  <meta name="description" content="Empirical, 100% passive read-only security index auditing 380+ public Official Anthropic MCP Registry servers and live A2A AgentCards using ArgonMesh Open Deterministic Rubric v1.0.0.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://argonmesh.com/index/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=5">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand-link" aria-label="ArgonMesh Home">
+        <span class="brand-mark"><img src="/favicon.svg" alt="" width="20" height="20"></span>
+        <span>ArgonMesh</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">B2B · B2A · A2A</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/index/" style="color:#ffffff;">Security Index</a>
+        <a href="/exchange/">Exchange</a>
+        <a href="/#workbench">Live Gate</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security &amp; Trust</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" class="nav-pill">Open Rubric v1.0</a>
+        <a href="/#intake" class="nav-primary">Certify Stack</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <div class="hero-kicker">
+          <span class="status-dot"></span>
+          <span>100% PASSIVE READ-ONLY PUBLIC METADATA · ZERO PAY-TO-SCORE · OPEN RUBRIC</span>
+        </div>
+        <h1 class="hero-title" style="max-width:24ch;">
+          Global MCP &amp; A2A <span>Security Index.</span>
+        </h1>
+        <p class="hero-lead">
+          Independent, deterministic supply-chain metadata audit across the <strong>Official Anthropic MCP Registry</strong> and live <strong>A2A v1.0.1</strong> peers. Every score is reproducible locally via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">Open Rubric v1.0.0 ↗</a> — reaching <strong>Verified A+</strong> is always 100% free.
+        </p>
+
+        <div class="standards-bar" style="margin-top:32px;margin-bottom:0;">
+          <div class="standard-cell">
+            <div class="standard-code">ENDPOINTS AUDITED</div>
+            <div class="meta-stat-val" id="idx-stat-total">Loading...</div>
+            <div class="standard-note" id="idx-stat-split">MCP Registry + A2A Peers</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">VERIFIED A+ (95-100)</div>
+            <div class="meta-stat-val" style="color:#34d399;" id="idx-stat-aplus">--</div>
+            <div class="standard-note">Source repo + digest/PQC + clean auth</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">STANDARD A / B</div>
+            <div class="meta-stat-val" id="idx-stat-std">--</div>
+            <div class="standard-note">Clean HTTPS; metadata/provenance gaps</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">ADVISORY SIGNALS</div>
+            <div class="meta-stat-val" style="color:#fbbf24;" id="idx-stat-adv">--</div>
+            <div class="standard-note">Free self-remediation via Gate v1</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Empirical Industry Telemetry -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Empirical Ecosystem Snapshot</div>
+            <h2 class="section-title">Top supply-chain &amp; manifest gaps detected</h2>
+          </div>
+          <p class="section-desc">
+            Computed passively from public registry manifests only (zero fuzzing, zero external exploit probing). Click any row below to generate a <strong>1-Page Executive Security Brief</strong> for engineering or CISO review.
+          </p>
+        </div>
+
+        <div class="standards-bar" id="idx-signal-cards" style="margin-bottom:0;">
+          <div class="standard-cell"><div class="standard-code">LOADING TELEMETRY</div><div class="standard-name">Computing...</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Searchable Security Index -->
+    <section class="section" id="leaderboard">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Deterministic Audit Ledger</div>
+            <h2 class="section-title">Inspect any MCP server or A2A agent</h2>
+          </div>
+          <p class="section-desc">
+            Filter by neutral audit grade, protocol type, or supply-chain signal. Need an executive summary for your CTO? Click <strong>1-Page CTO Brief</strong> on any row.
+          </p>
+        </div>
+
+        <div class="exchange-toolbar">
+          <input
+            type="search"
+            id="idx-search"
+            class="input-field exchange-search-input"
+            placeholder="Search server name, transport, or signal (e.g. NO_PUBLIC_SOURCE_REPO, a2a, streamable-http)..."
+            aria-label="Search Global MCP and A2A Security Index"
+          >
+          <div class="filter-bar" role="tablist" aria-label="Filter index by grade or kind" style="margin-top:0;">
+            <button type="button" class="preset-chip filter-chip active" data-idx-filter="all">All</button>
+            <button type="button" class="preset-chip filter-chip" data-idx-filter="Verified A+">Verified A+</button>
+            <button type="button" class="preset-chip filter-chip" data-idx-filter="Standard A">Standard A</button>
+            <button type="button" class="preset-chip filter-chip" data-idx-filter="Standard B">Standard B</button>
+            <button type="button" class="preset-chip filter-chip" data-idx-filter="Advisory">Advisory</button>
+            <button type="button" class="preset-chip filter-chip" data-idx-filter="a2a">A2A Peers</button>
+          </div>
+        </div>
+
+        <!-- Inline 1-Page Executive CTO Brief Drawer -->
+        <div id="cto-brief-drawer" class="intake-card" style="display:none;margin-bottom:20px;">
+          <div class="panel-header" style="margin-bottom:10px;">
+            <h3 style="margin:0;" id="cto-brief-title">1-Page Executive Security Brief</h3>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" id="cto-brief-copy" class="btn btn-white" style="padding:7px 14px;font-size:0.78rem;">Copy Markdown for Slack / CTO</button>
+              <button type="button" id="cto-brief-print" class="preset-chip">Print / Save PDF</button>
+              <button type="button" id="cto-brief-close" class="preset-chip">Close</button>
+            </div>
+          </div>
+          <pre id="cto-brief-body" class="mono" style="white-space:pre-wrap;font-size:0.78rem;line-height:1.55;color:var(--text-secondary);background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:16px;max-height:360px;overflow-y:auto;margin:0;"></pre>
+        </div>
+
+        <div class="proof-table-wrap">
+          <div class="panel-subbar">
+            <h3 id="idx-table-heading">Audited Registry &amp; Federation Entries</h3>
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);" id="idx-count-label">Loading dataset...</span>
+          </div>
+          <div style="overflow-x:auto;">
+            <table class="proof-table">
+              <thead>
+                <tr>
+                  <th>Endpoint / Package</th>
+                  <th>Kind &amp; Transport</th>
+                  <th>Deterministic Score</th>
+                  <th>Supply-Chain Signals (M1–M5)</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="idx-tbody">
+                <tr>
+                  <td colspan="5" class="mono" style="color:var(--text-muted);text-align:center;padding:28px;">Loading static empirical snapshot from /data/security-index.json...</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:center;margin-top:18px;">
+          <button type="button" id="idx-load-more" class="btn btn-ghost" style="display:none;">Load More Audited Entries</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Independence, Free Path to A+, and Instant Opt-Out / Re-Scan -->
+    <section class="section" id="opt-out" style="border-bottom:none;">
+      <div class="container intake-grid">
+        <div>
+          <div class="section-kicker">Independence &amp; Responsible Disclosure</div>
+          <h2 class="section-title" style="max-width:20ch;">100% Free Path to Verified A+ · Zero Pay-to-Score</h2>
+          <p class="section-desc" style="margin-top:14px;">
+            ArgonMesh never sells scores and never probes private endpoints. Any maintainer can reproduce their exact score locally via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">RUBRIC.md ↗</a>, self-remediate for free, and request an instant re-scan or opt-out from public display.
+          </p>
+          <div class="step-list">
+            <div class="step-item step-active">
+              <div class="step-code">SELF-REMEDIATE FREE (100% OPEN SOURCE)</div>
+              <p>Add verifiable <code>repository.url</code>, SemVer + <code>fileSha256</code> or signed <code>Ed25519</code>/<code>SLH-DSA</code> JWS, and explicit auth headers. Enforce in CI with <code>uses: argonmesh/argonmesh-gate@v1</code>.</p>
+            </div>
+            <div class="step-item">
+              <div class="step-code">NEED ENTERPRISE SPEED (48H / 72H DONE-FOR-YOU)?</div>
+              <p>Optional written-only <a href="/#intake" style="color:var(--accent-signal);">Pre-Audit ($490 / 48h) or Security Certification Pack ($2,500 / 72h)</a> for teams facing immediate CISO/SOC2 vendor reviews — zero live meetings.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="intake-card">
+          <span class="pill pill-ok">MAINTAINER CONTROL · &lt;5 MIN QUEUE</span>
+          <h3>Request Instant Re-Scan or Opt-Out</h3>
+          <p>Maintainer of an indexed server? Submit your package name or domain to trigger an updated passive scan or remove your listing from public view.</p>
+          <form id="idx-optout-form">
+            <div class="form-group">
+              <label for="opt-target">Indexed Server Name or Domain *</label>
+              <input type="text" id="opt-target" class="input-field" required maxlength="140" placeholder="e.g. io.github.org/my-mcp-server">
+            </div>
+            <div class="form-group">
+              <label for="opt-action">Action *</label>
+              <select id="opt-action" class="select-field">
+                <option value="rescan">Re-Scan Updated Public Manifest (Free)</option>
+                <option value="claim-badge">Claim Verified A+ Shield Badge</option>
+                <option value="opt-out">Opt-Out / Remove From Public Index</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="opt-contact">Maintainer GitHub Handle or Email *</label>
+              <input type="text" id="opt-contact" class="input-field" required maxlength="160" placeholder="@maintainer or security@org.com">
+            </div>
+            <button type="submit" class="btn btn-white" style="width:100%;">Submit Maintainer Request</button>
+            <div id="opt-status" class="mono" style="font-size:0.75rem;margin-top:10px;min-height:18px;"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">ArgonMesh</strong> · Global MCP &amp; A2A Security Index · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/index/">Security Index</a>
+        <a href="/exchange/">Exchange</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security</a>
+        <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener">Open Rubric</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/index-board.js?v=5" defer></script>
+</body>
+</html>
