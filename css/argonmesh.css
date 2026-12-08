@@ -236,6 +236,18 @@ code, pre, .mono {
   color: #ffffff;
 }
 
+.btn-danger {
+  background: rgba(244, 63, 94, 0.14);
+  color: #fda4af;
+  border-color: rgba(244, 63, 94, 0.45);
+}
+
+.btn-danger:hover {
+  background: rgba(244, 63, 94, 0.24);
+  border-color: #fb7185;
+  color: #ffffff;
+}
+
 .metric-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -361,6 +373,18 @@ code, pre, .mono {
   color: var(--text-primary);
 }
 
+.preset-danger {
+  border-color: rgba(244, 63, 94, 0.4);
+  color: #fda4af;
+  background: rgba(244, 63, 94, 0.1);
+}
+
+.preset-danger:hover {
+  border-color: #fb7185;
+  color: #ffffff;
+  background: rgba(244, 63, 94, 0.2);
+}
+
 .scan-output {
   background: var(--bg-input);
   border: 1px solid var(--border-subtle);
@@ -417,6 +441,12 @@ code, pre, .mono {
   color: #fbbf24;
   background: rgba(245, 158, 11, 0.14);
   border-color: rgba(245, 158, 11, 0.35);
+}
+
+.pill-danger {
+  color: #fda4af;
+  background: rgba(244, 63, 94, 0.14);
+  border-color: rgba(244, 63, 94, 0.42);
 }
 
 .dim-grid {
@@ -536,6 +566,56 @@ code, pre, .mono {
   font-size: 0.76rem;
   color: #cbd5e1;
   overflow-x: auto;
+}
+
+.solution-box {
+  background: rgba(16, 185, 129, 0.06);
+  border: 1px solid rgba(16, 185, 129, 0.28);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.solution-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #34d399;
+  margin-bottom: 4px;
+}
+
+.card-footer-link {
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.product-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.copyable-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.copyable-block pre {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.74rem;
+  line-height: 1.5;
+}
+
+.copy-cmd-btn {
+  align-self: flex-end;
 }
 
 /* Live Network Grid */
