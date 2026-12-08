@@ -1,6 +1,7 @@
 # ArgonMesh — Autonomous A2A & Post-Quantum Protocol Infrastructure
 
 > Canonical Origin: https://argonmesh.com
+> Official GitHub Organization: https://github.com/argonmesh
 > Principal Architect Hub: https://khoaphan.dev
 > Live Edge RPC & Verification Engine: https://a2a-live-node.khoap1220.workers.dev
 > Operating Charter: 100% Asynchronous Written-First Engineering (GitHub Issues/PRs, OpenAPI/A2A Specs, Cryptographic Proofs — Zero Synchronous Meetings)
@@ -10,7 +11,8 @@
 1. **ArgonMesh Gate (A2A v1.0.1 & MCP Security / Conformance Scanner)**
    - Web Console: https://argonmesh.com/#scanner
    - Live Edge API: `POST https://a2a-live-node.khoap1220.workers.dev/iq/probe-live` (`{"url": "https://<domain>/.well-known/agent-card.json", "rpcProbe": true}`)
-   - Open-Source CLI & GitHub Action: https://github.com/khoap1220-hue/mcp-tool-guard (`mcp-tool-guard` v1.0.0 — NIST FIPS 205 `SLH-DSA-SHA2-128f` + `Ed25519` hybrid JWS pinning, 5-layer MCP tool-poisoning defense, SSRF public-HTTPS confinement)
+   - Official GitHub Action (`uses: argonmesh/argonmesh-gate@v1`): https://github.com/argonmesh/argonmesh-gate
+   - Companion Cryptographic & MCP Guard CLI (`pip install mcp-tool-guard`): https://github.com/khoap1220-hue/mcp-tool-guard (`mcp-tool-guard` v1.0.0 — NIST FIPS 205 `SLH-DSA-SHA2-128f` + `Ed25519` hybrid JWS pinning, 5-layer MCP tool-poisoning defense, SSRF public-HTTPS confinement)
    - Anthropic Official MCP Registry Benchmark Server: `io.github.khoap1220-hue/a2a-iq-mcp`
 
 2. **ArgonMesh Relay & Nomad OSINT Mesh**

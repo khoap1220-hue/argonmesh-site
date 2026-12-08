@@ -6,6 +6,7 @@
   "id": "did:web:argonmesh.com",
   "alsoKnownAs": [
     "https://argonmesh.com",
+    "https://github.com/argonmesh",
     "did:web:khoaphan.dev",
     "did:web:a2a-live-node.khoap1220.workers.dev"
   ],
@@ -53,6 +54,11 @@
       "id": "did:web:argonmesh.com#a2a-jsonrpc",
       "type": "A2AJsonRpcEndpoint",
       "serviceEndpoint": "https://a2a-live-node.khoap1220.workers.dev/a2a"
+    },
+    {
+      "id": "did:web:argonmesh.com#github-org",
+      "type": "GitHubOrganization",
+      "serviceEndpoint": "https://github.com/argonmesh"
     }
   ]
 }
