@@ -57,7 +57,27 @@
           <a href="https://github.com/argonmesh/argonmesh-proxy" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">3. Runtime Proxy v1.0.0 (ghcr.io Public) ↗</a>
         </div>
 
-        <div class="standards-bar" style="margin-top:32px;margin-bottom:0;">
+        <!-- Above-The-Fold Live Audit & 2-Field Written RFQ Bar -->
+        <div id="idx-quick-actions" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:22px;">
+          <form id="idx-live-audit-form" class="intake-card" style="padding:16px;margin:0;">
+            <div class="standard-code" style="color:var(--accent-signal);margin-bottom:6px;">FREE INSTANT AUDIT · 8 DIMENSIONS · IQ 0–150</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <input type="url" id="idx-live-audit-url" class="input-field" required maxlength="240" placeholder="https://your-agent.example.com/.well-known/agent-card.json" aria-label="AgentCard URL to run live audit" style="flex:1 1 200px;min-width:0;">
+              <button type="submit" class="btn btn-white" style="padding:9px 16px;white-space:nowrap;">Run Live Audit ↗</button>
+            </div>
+          </form>
+          <form id="idx-quick-rfq-form" class="intake-card" style="padding:16px;margin:0;">
+            <div class="standard-code" style="color:#34d399;margin-bottom:6px;">WRITTEN-ONLY 48H HARDENING RFQ · 2 FIELDS · 0 CALLS</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <input type="text" id="idx-rfq-repo" class="input-field" required maxlength="180" placeholder="Repo or Endpoint URL *" aria-label="Repository or endpoint URL" style="flex:1 1 140px;min-width:0;">
+              <input type="email" id="idx-rfq-email" class="input-field" required maxlength="160" placeholder="Work Email *" aria-label="Work email" style="flex:1 1 140px;min-width:0;">
+              <button type="submit" class="btn btn-primary" style="padding:9px 14px;white-space:nowrap;">Request Written Quote</button>
+            </div>
+            <div id="idx-rfq-status" class="mono" style="font-size:0.72rem;margin-top:6px;min-height:14px;"></div>
+          </form>
+        </div>
+
+        <div class="standards-bar" style="margin-top:24px;margin-bottom:0;">
           <div class="standard-cell">
             <div class="standard-code">ENDPOINTS AUDITED</div>
             <div class="meta-stat-val" id="idx-stat-total">Loading...</div>
@@ -242,6 +262,6 @@
     </div>
   </footer>
 
-  <script src="/js/index-board.js?v=5" defer></script>
+  <script src="/js/index-board.js?v=6" defer></script>
 </body>
 </html>

@@ -354,6 +354,56 @@
       });
     }
 
+    const liveAuditForm = document.getElementById("idx-live-audit-form");
+    if (liveAuditForm) {
+      liveAuditForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const urlInput = document.getElementById("idx-live-audit-url");
+        const rawUrl = (urlInput ? urlInput.value : "").trim();
+        if (!rawUrl || !/^https:\/\/[^\s]+$/i.test(rawUrl)) return;
+        window.location.href = "/?scan=" + encodeURIComponent(rawUrl) + "#workbench";
+      });
+    }
+
+    const quickRfqForm = document.getElementById("idx-quick-rfq-form");
+    if (quickRfqForm) {
+      quickRfqForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const statusEl = document.getElementById("idx-rfq-status");
+        const repoVal = (document.getElementById("idx-rfq-repo").value || "").trim();
+        const emailVal = (document.getElementById("idx-rfq-email").value || "").trim();
+        if (statusEl) {
+          statusEl.style.color = "var(--accent-signal)";
+          statusEl.textContent = "Submitting written RFQ to Cloudflare Edge D1...";
+        }
+        try {
+          const resp = await fetch(EDGE_API_BASE + "/signals/rfq", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({
+              senderOrg: repoVal,
+              contactEmail: emailVal,
+              scopeType: "b2b_hardening_490",
+              targetUrl: repoVal.indexOf("http") === 0 ? repoVal : "",
+              summary: "[INDEX_QUICK_2FIELD_RFQ] repo=" + repoVal + " | email=" + emailVal
+            })
+          });
+          const data = await resp.json();
+          if (!resp.ok || data.ok === false) throw new Error(data.error || "HTTP " + resp.status);
+          if (statusEl) {
+            statusEl.style.color = "#34d399";
+            statusEl.textContent = "Logged (" + (data.signalId || "confirmed") + "). Written technical brief reply < 12h.";
+          }
+          quickRfqForm.reset();
+        } catch (err) {
+          if (statusEl) {
+            statusEl.style.color = "#fb7185";
+            statusEl.textContent = "Error: " + err.message;
+          }
+        }
+      });
+    }
+
     loadIndex();
   });
 })();
