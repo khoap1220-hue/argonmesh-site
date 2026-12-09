@@ -198,32 +198,53 @@
     }
 
     let sigStatus = "UNSIGNED_LOCAL";
-    let pqcPosture = "CLASSICAL_OR_NONE";
+    let pqcPosture = "UNVERIFIED_OFFLINE";
     let pqcAlg = "NO_PQC_JWS";
     if (Array.isArray(card.signatures) && card.signatures.length > 0) {
-      d2 = 90;
-      sigStatus = "JWS_PRESENT_OFFLINE";
+      d2 = 55;
+      sigStatus = "JWS_UNVERIFIED_OFFLINE";
       card.signatures.forEach(function (s) {
         try {
           const b64 = String(s.protected || "").replace(/-/g, "+").replace(/_/g, "/");
           const hdr = JSON.parse(atob(b64));
-          if (String(hdr.alg || "").indexOf("SLH-DSA") === 0) {
-            d2 = 100;
-            pqcPosture = "HYBRID_SLH_DSA";
-            pqcAlg = hdr.alg;
+          if (!hdr || typeof hdr !== "object" || Array.isArray(hdr)) {
+            d2 = 0;
+            findings.push({ code: "JWS_HEADER_NOT_OBJECT", severity: "CRITICAL", detail: "Malformed JWS protected header." });
+            return;
           }
-        } catch (_) {}
+          if ("jwk" in hdr || "jku" in hdr || "x5u" in hdr || "x5c" in hdr) {
+            d2 = 0;
+            findings.push({ code: "JWS_FORBIDDEN_HEADER_PARAMETER", severity: "CRITICAL", detail: "Inline or remote JWS key header (jwk/jku/x5u/x5c) is forbidden." });
+            return;
+          }
+          if (hdr.b64 === false || !hdr.alg || String(hdr.alg).toLowerCase() === "none") {
+            d2 = 0;
+            findings.push({ code: "JWS_FORBIDDEN_ALG", severity: "CRITICAL", detail: "Forbidden JWS alg:none or unencoded b64:false header detected." });
+            return;
+          }
+          if (String(hdr.alg || "").indexOf("SLH-DSA") === 0) {
+            pqcPosture = "ENVELOPE_UNVERIFIED_OFFLINE";
+            pqcAlg = hdr.alg + " (unverified offline)";
+          }
+        } catch (_) {
+          d2 = 0;
+          findings.push({ code: "JWS_PROTECTED_DECODE_ERROR", severity: "HIGH", detail: "Invalid base64url JWS protected header." });
+        }
       });
+      findings.push({ code: "OFFLINE_CRYPTO_UNVERIFIED", severity: "MEDIUM", detail: "Offline simulator checks structure only (0 network JWKS fetch). Run Live HTTPS Probe or argonmesh-gate --jwks for cryptographic Ed25519 / SLH-DSA verification." });
     } else {
-      findings.push({ code: "A2A_UNSIGNED_CARD", severity: "MEDIUM", detail: "No RFC 7515 JWS signatures[] attached; pin with mcp-tool-guard (Ed25519 + SLH-DSA-SHA2-128f)." });
+      findings.push({ code: "A2A_UNSIGNED_CARD", severity: "MEDIUM", detail: "No RFC 7515 JWS signatures[] attached; sign with Ed25519 + SLH-DSA-SHA2-128f and verify via argonmesh-gate --jwks." });
     }
 
     const avg = (d1 + d2 + d3 + d4 + d5 + d6 + d7 + d8) / 8;
     const hasCrit = findings.some(function (f) { return f.severity === "CRITICAL"; });
-    const iq = Math.max(25, Math.round((hasCrit ? 32 : 68) + avg * (hasCrit ? 0.55 : 0.86)));
+    const hasHigh = findings.some(function (f) { return f.severity === "HIGH"; });
+    const iq = hasCrit
+      ? Math.max(20, Math.min(89, Math.round(28 + avg * 0.55)))
+      : Math.min(118, Math.max(45, Math.round(45 + avg * 0.72)));
     return {
       iq: iq,
-      tier: hasCrit ? "BLOCKED · Critical Exploit Caught" : (iq >= 138 ? "Production Protocol Grade" : (iq >= 115 ? "Conformant Agent" : "Needs Hardening")),
+      tier: hasCrit ? "BLOCKED · Critical Exploit Caught" : (hasHigh ? "Needs Hardening (High Findings)" : "Offline Structural Check (Crypto Unverified)"),
       agentName: card.name || "Offline AgentCard JSON",
       normalizedOrigin: (card.provider && card.provider.url) || "https://argonmesh.com",
       signatureStatus: sigStatus,
