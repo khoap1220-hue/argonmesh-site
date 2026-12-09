@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products — ArgonMesh B2B, B2A &amp; A2A Security &amp; MCP Infrastructure</title>
-  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.1.1, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
+  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.2.0 (GitHub Marketplace + SARIF), ArgonMesh Proxy v1.0.0 (ghcr.io), Security Index, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://argonmesh.com/products/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -50,7 +50,7 @@
           Every ArgonMesh product is open to inspect, versioned with GPG-signed releases, and designed to drop directly into existing GitHub Actions, IDE/MCP runtimes, and autonomous agent fleets.
         </p>
         <div class="filter-bar" role="tablist" aria-label="Filter products by model">
-          <button type="button" class="preset-chip filter-chip active" data-catalog-filter="all">All Models (15)</button>
+          <button type="button" class="preset-chip filter-chip active" data-catalog-filter="all">All Models (17)</button>
           <button type="button" class="preset-chip filter-chip" data-catalog-filter="b2b">B2B · Engineering &amp; CI</button>
           <button type="button" class="preset-chip filter-chip" data-catalog-filter="b2a">B2A · Business-to-Agent</button>
           <button type="button" class="preset-chip filter-chip" data-catalog-filter="a2a">A2A · Agent-to-Agent</button>
@@ -73,11 +73,11 @@
           <article class="product-col" data-model-tags="b2b a2a">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">B2B + A2A · v1.1.1</span>
-                <a href="https://github.com/argonmesh/argonmesh-gate/releases/tag/v1.1.1" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.1.1 ↗</a>
+                <span class="pill pill-ok">B2B + A2A · v1.2.0 · SARIF</span>
+                <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Marketplace v1.2.0 ↗</a>
               </div>
               <h3>ArgonMesh Gate</h3>
-              <p>Zero-dependency GitHub Action and Python CLI verifying A2A v1.0.1 AgentCards, RFC 8785 JCS canonicalization, hybrid Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f signatures, and public-HTTPS SSRF boundaries on every PR.</p>
+              <p>Zero-dependency GitHub Marketplace Action &amp; Python CLI with SARIF 2.1.0 Code Scanning output, pure-Python RFC 8032 Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verification, RFC 8785 JCS canonicalization, and public-HTTPS SSRF boundaries on every PR.</p>
             </div>
             <div class="code-snippet">
               <pre>- uses: argonmesh/argonmesh-gate@v1
@@ -85,6 +85,39 @@
     target: https://your-agent.com/.well-known/agent-card.json
     min-iq: 120</pre>
               <button type="button" class="preset-chip copy-cmd-btn" data-copy="- uses: argonmesh/argonmesh-gate@v1&#10;  with:&#10;    target: https://your-agent.com/.well-known/agent-card.json&#10;    min-iq: 120">Copy Action YAML</button>
+            </div>
+          </article>
+
+          <article class="product-col" data-model-tags="b2b b2a a2a">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-ok">RUNTIME · v1.0.0 · GHCR</span>
+                <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.0.0" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.0.0 ↗</a>
+              </div>
+              <h3>ArgonMesh Proxy</h3>
+              <p>Zero-dependency self-hosted runtime firewall proxy for MCP &amp; A2A traffic. Enforces fail-closed SSRF egress blocks, prompt-injection &amp; tool-poisoning inspection, pure-Python Ed25519 + SLH-DSA AgentCard verification, Prometheus /metrics, and SHA-256 audit receipts.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>docker run --rm -p 8080:8080 \
+  ghcr.io/argonmesh/argonmesh-proxy:latest \
+  --upstream https://argonmesh.com --require-agent-card</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="docker run --rm -p 8080:8080 ghcr.io/argonmesh/argonmesh-proxy:latest --upstream https://argonmesh.com --require-agent-card">Copy Docker Cmd</button>
+            </div>
+          </article>
+
+          <article class="product-col" data-model-tags="b2b b2a a2a">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-info">BENCHMARK · DAILY CRON</span>
+                <a href="https://github.com/argonmesh/security-index" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
+              </div>
+              <h3>ArgonMesh Security Index</h3>
+              <p>Open, reproducible passive metadata benchmark auditing 437+ Official Anthropic MCP Registry servers and live A2A peers daily via GitHub Actions, with structured Maintainer Rescan / Opt-Out Issue Forms and JSON snapshots.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>git clone https://github.com/argonmesh/security-index
+python scanner.py --output data/security-index.json</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="git clone https://github.com/argonmesh/security-index&#10;python scanner.py --output data/security-index.json">Copy Scanner Cmd</button>
             </div>
           </article>
 
