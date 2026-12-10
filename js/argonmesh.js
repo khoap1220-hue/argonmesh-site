@@ -19,7 +19,8 @@
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
   }
 
   function normalizeTargetUrl(raw) {
@@ -132,7 +133,7 @@
           : findings.map(function (f) { return "- [" + (f.severity || "INFO") + "] " + (f.code || "FINDING") + ": " + (f.detail || ""); }).join("\n");
         const brief = [
           "# 1-Page Executive Security Brief — " + (res.agentName || targetLabel || "Target Node"),
-          "Scanned by ArgonMesh Gate (Open Rubric v1.0.0 · https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md)",
+          "Scanned by ArgonMesh Gate (Open Rubric v2.0.0 · https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md)",
           "",
           "- Verdict: IQ " + iq + "/150 · " + (res.tier || "Evaluated") + " | CI Gate: " + (hasCritical ? "BLOCKED (CRITICAL)" : "PASS"),
           "- Signature: " + sig + " | Post-Quantum Posture: " + (res.pqcAlg || pqc),
@@ -586,7 +587,7 @@
       b2b: {
         heading: "B2B: Eliminate hidden MCP tool poisoning & AI test regressions before merge",
         pain: "Engineering teams connecting third-party MCP servers and autonomous coding agents face silent prompt injections inside tool descriptions (<IMPORTANT>, zero-width chars) and LLM-generated PRs that strip tests or violate business invariants.",
-        fix: "<strong>ArgonMesh Gate (v1.0.0)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, 14-class spec audits, and Gen-5 AST Patch Guards directly in GitHub Actions with zero external runtime dependencies.",
+        fix: "<strong>ArgonMesh Gate (v1.3.1)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, 14-class spec audits, and Gen-5 AST Patch Guards directly in GitHub Actions with zero external runtime dependencies.",
         demoLabel: "Run B2B Exploit Simulation",
         demoPreset: "tool-poisoning",
         repoHref: "https://github.com/argonmesh/argonmesh-gate",
@@ -602,27 +603,27 @@
           '<span class="t-red">[FAIL] A2A_UNSIGNED_CARD (MEDIUM)</span>\n' +
           '       No RFC 7515 Ed25519 / SLH-DSA-SHA2-128f signature attached.\n\n' +
           '<span class="t-red">RESULT: BLOCKED (IQ 49/150) — PR merge prevented (exit 1).</span>\n' +
-          '<span class="t-green">FIX:</span> Pin signed manifest with `mcp-tool-guard sign` &amp; remove untrusted tool.',
+          '<span class="t-green">FIX:</span> Pin signed manifest with `mcp-tool-guard pqc-sign-card` &amp; remove untrusted tool.',
         cmd: "uses: argonmesh/argonmesh-gate@v1"
       },
       b2a: {
         heading: "B2A: Turn enterprise APIs into resilient, machine-callable agent endpoints",
         pain: "When businesses expose SaaS APIs, billing, or webhooks to AI buyers and external agents, dropped nullable OpenAPI types, non-idempotent retries, and unverified payment payloads break automation silently.",
-        fix: "<strong>12 Official Anthropic Registry MCP Servers</strong> + <strong>x402 Guard</strong> provide hardened MCP↔A2A Edge bridges (&lt;10ms), strict OpenAPI-to-Zod schema contracts, and Base Mainnet EIP-3009 replay protection.",
+        fix: "<strong>12 Official Anthropic Registry MCP Servers</strong> + <strong>ArgonMesh Gate</strong> provide hardened MCP↔A2A Edge bridges (&lt;10ms), strict OpenAPI-to-Zod schema contracts, and Base Mainnet EIP-3009 replay protection.",
         demoLabel: "Test Live B2A Endpoint",
         demoPreset: "clean-card",
-        repoHref: "https://github.com/argonmesh",
-        termTitle: "edge-bridge · a2a-x402-guard-mcp (Base Mainnet + MCP)",
+        repoHref: "https://github.com/argonmesh/argonmesh-gate",
+        termTitle: "edge-bridge · argonmesh-gate (PyPI v1.3.1 + Base Mainnet x402)",
         termBadge: "VERIFIED · <10MS",
         termBadgeClass: "pill pill-ok",
         termHtml:
-          '<span class="t-dim">$ npx -y a2a-x402-guard-mcp --verify-tx</span>\n' +
+          '<span class="t-dim">$ pip install argonmesh-gate &amp;&amp; argonmesh-gate probe https://argonmesh.com --strict-v1</span>\n' +
           '<span class="t-cyan">[b2a]</span> Validating OpenAPI nullable schema + EIP-3009 nonce uniqueness...\n' +
           '<span class="t-green">[PASS] SCHEMA_NULLABLE_STRICT</span>  anyOf/oneOf/enum null types preserved\n' +
           '<span class="t-green">[PASS] X402_MINOR_UNIT_INT</span>     Exact integer wei/usdc math (0 float drift)\n' +
           '<span class="t-green">[PASS] IDEMPOTENCY_LOCK</span>        Duplicate webhook replay rejected (409)\n\n' +
           '<span class="t-green">RESULT: B2A READY — Safe for autonomous AI buyers &amp; agents.</span>',
-        cmd: "npx -y a2a-x402-guard-mcp"
+        cmd: "pip install argonmesh-gate"
       },
       a2a: {
         heading: "A2A: Pin autonomous peer identity with post-quantum signatures & SSRF confinement",
@@ -641,7 +642,7 @@
           '<span class="t-green">[PASS] JWS_ED25519</span>             RFC 8785 JCS signature valid\n' +
           '<span class="t-green">[PASS] JWS_SLH_DSA_SHA2_128F</span>   NIST FIPS 205 post-quantum signature valid\n\n' +
           '<span class="t-green">RESULT: IQ 150/150 · Sovereign A2A Node Verified (4 ms).</span>',
-        cmd: "pip install mcp-tool-guard"
+        cmd: "pip install argonmesh-mcp-guard"
       }
     };
 

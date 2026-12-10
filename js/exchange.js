@@ -28,7 +28,7 @@
       subtitle: "https://khoaphan.dev/.well-known/agent-card.json",
       url: "https://khoaphan.dev/.well-known/agent-card.json",
       probeUrl: "https://khoaphan.dev/.well-known/agent-card.json",
-      iq: 160,
+      iq: 150,
       trustBadge: "SOVEREIGN PQC",
       trustClass: "pill-ok",
       cryptoNote: "Ed25519 + SLH-DSA-SHA2-128f",
@@ -43,7 +43,7 @@
       subtitle: "https://a2a-live-node.khoap1220.workers.dev/.well-known/agent-card.json",
       url: "https://a2a-live-node.khoap1220.workers.dev/.well-known/agent-card.json",
       probeUrl: "https://a2a-live-node.khoap1220.workers.dev/.well-known/agent-card.json",
-      iq: 160,
+      iq: 150,
       trustBadge: "VERIFIED JWS",
       trustClass: "pill-ok",
       cryptoNote: "RFC 8785 JCS · JSON-RPC + SSE",
@@ -88,7 +88,18 @@
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function safeHttpUrl(u) {
+    try {
+      const parsed = new URL(String(u || "").trim(), window.location.origin);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        return parsed.toString();
+      }
+    } catch (_) {}
+    return "#";
   }
 
   let livePeers = BASELINE_A2A_PEERS.slice();
@@ -144,7 +155,7 @@
           '<td class="mono" style="font-size:0.75rem;color:var(--text-primary);white-space:nowrap;">' + escHtml(it.settlement) + "</td>" +
           '<td><div style="display:flex;gap:6px;flex-wrap:wrap;">' +
             probeBtn +
-            '<a href="' + escHtml(it.url) + '" target="_blank" rel="noopener" class="preset-chip">Inspect ↗</a>' +
+            '<a href="' + escHtml(safeHttpUrl(it.url)) + '" target="_blank" rel="noopener" class="preset-chip">Inspect ↗</a>' +
           "</div></td>" +
         "</tr>"
       );
@@ -219,7 +230,7 @@
             subtitle: item.description || "x402 v2 Paid Security Endpoint",
             url: EDGE_API_BASE + "/x402/bazaar",
             probeUrl: null,
-            iq: 160,
+            iq: 150,
             trustBadge: "X402 BASE USDC",
             trustClass: "pill-info",
             cryptoNote: "x402 v2 · EIP-3009 · " + (acc.network || "eip155:8453"),
@@ -312,7 +323,7 @@
             '<div class="mono" style="font-size:0.74rem;color:var(--text-secondary);">' + escHtml(data.reason || "NOT_ELIGIBLE") + " · IQ " + escHtml(diag.iq || 0) + "</div></div>" +
             '<span class="pill pill-warn">NOT INDEXED</span>' +
           "</div>" +
-          (fHtml || '<div class="feed-item">Sign your AgentCard with `mcp-tool-guard sign` or fix conformance findings and re-submit.</div>');
+          (fHtml || '<div class="feed-item">Sign your AgentCard with `mcp-tool-guard pqc-sign-card` or fix conformance findings and re-submit.</div>');
         return;
       }
 

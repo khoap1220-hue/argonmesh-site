@@ -6,12 +6,13 @@
   <title>ArgonMesh Exchange — Verified B2B, B2A &amp; A2A Agent Marketplace</title>
   <meta name="description" content="Gated A2A &amp; MCP Exchange: every listed agent, MCP server, and x402 USDC service is cryptographically verified through ArgonMesh Gate against tool poisoning, SSRF, and spoofing.">
   <meta name="robots" content="index, follow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev; connect-src 'self' https://a2a-live-node.khoap1220.workers.dev https://*.counter.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://img.shields.io; object-src 'none'; base-uri 'self';">
   <link rel="canonical" href="https://argonmesh.com/exchange/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/argonmesh.css?v=5">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -53,9 +54,9 @@
 
         <div class="standards-bar" style="margin-top:32px;margin-bottom:0;">
           <div class="standard-cell">
-            <div class="standard-code">VERIFIED A2A PEERS</div>
+            <div class="standard-code">CONFORMANT A2A PEERS</div>
             <div class="meta-stat-val" id="ex-stat-peers">Loading...</div>
-            <div class="standard-note">Live signed D1 federation</div>
+            <div class="standard-note">JCS-Signed Federation Directory</div>
           </div>
           <div class="standard-cell">
             <div class="standard-code">X402 PAID SERVICES</div>
@@ -153,7 +154,7 @@
         <div class="section-head">
           <div>
             <div class="section-kicker">Verified Marketplace Inventory</div>
-            <h2 class="section-title">Live A2A Peers, x402 Services &amp; MCP Tools</h2>
+            <h2 class="section-title">Conformant A2A Peers, x402 Services &amp; MCP Tools</h2>
           </div>
           <p class="section-desc">
             Filter verified listings across B2B, B2A, and A2A models, check settlement pricing, or trigger an on-demand live Edge security probe on any endpoint.
@@ -232,8 +233,8 @@
                 <span class="pill pill-ok">A2A DISCOVERY</span>
                 <a href="https://a2a-live-node.khoap1220.workers.dev/federation/peers.json" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Live JSON ↗</a>
               </div>
-              <h3>Signed Federation Directory</h3>
-              <p>Fetch every verified A2A peer with its live IQ score, RFC 8785 JCS signature status, post-quantum posture, and AgentCard URL.</p>
+              <h3>JCS-Signed Federation Directory</h3>
+              <p>Fetch every conformant A2A peer with its live IQ score, RFC 8785 JCS signature status, post-quantum posture, and AgentCard URL.</p>
             </div>
             <div class="code-snippet">
               <pre>curl -s https://a2a-live-node.khoap1220.workers.dev/federation/peers.json</pre>
@@ -291,7 +292,7 @@
     </div>
   </footer>
 
-  <script src="/js/argonmesh.js?v=5" defer></script>
-  <script src="/js/exchange.js?v=5" defer></script>
+  <script src="/js/argonmesh.js?v=7" defer></script>
+  <script src="/js/exchange.js?v=7" defer></script>
 </body>
 </html>

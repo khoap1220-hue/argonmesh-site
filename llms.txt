@@ -1,10 +1,10 @@
 # ArgonMesh — Institutional B2B, B2A & A2A Security Infrastructure
 
 > Canonical Origin: https://argonmesh.com
-> Global MCP & A2A Security Index (437+ Live Audits · Open Rubric v1.0.0): https://argonmesh.com/index/
+> Global MCP & A2A Security Index (437+ Live Audits · Open Rubric v2.0.0): https://argonmesh.com/index/
 > Security Index JSON Dataset: https://argonmesh.com/data/security-index.json
 > Verified B2B · B2A · A2A Exchange: https://argonmesh.com/exchange/
-> Product Catalog (15 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
+> Product Catalog (17 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
 > Security & Cryptography Trust Center: https://argonmesh.com/security/
 > Official GitHub Organization: https://github.com/argonmesh
 > Principal Architect Hub: https://khoaphan.dev
@@ -13,22 +13,24 @@
 
 ## Core Infrastructure Products
 
-1. **ArgonMesh Gate (A2A v1.0.1 & MCP Security / Conformance Scanner)**
-   - Web Console: https://argonmesh.com/#scanner
+1. **ArgonMesh Gate (`v1.3.1` — A2A v1.0.1 & MCP Security / Conformance Scanner)**
+   - Web Console: https://argonmesh.com/#workbench
+   - Live PyPI CLI (`pip install argonmesh-gate` · `v1.3.1`): `argonmesh-gate probe https://argonmesh.com --strict-v1` / `argonmesh-gate audit-mcp ./mcp.json`
    - Live Edge API: `POST https://a2a-live-node.khoap1220.workers.dev/iq/probe-live` (`{"url": "https://<domain>/.well-known/agent-card.json", "rpcProbe": true}`)
    - Official GitHub Action (`uses: argonmesh/argonmesh-gate@v1`): https://github.com/argonmesh/argonmesh-gate
-   - Companion Cryptographic & MCP Guard CLI (`pip install mcp-tool-guard`): https://github.com/khoap1220-hue/mcp-tool-guard (`mcp-tool-guard` v1.0.0 — NIST FIPS 205 `SLH-DSA-SHA2-128f` + `Ed25519` hybrid JWS pinning, 5-layer MCP tool-poisoning defense, SSRF public-HTTPS confinement)
+   - Companion Cryptographic & MCP Guard CLI (`pip install argonmesh-mcp-guard` · `v1.0.0` · CLI `mcp-tool-guard`): https://github.com/khoap1220-hue/mcp-tool-guard (NIST FIPS 205 `SLH-DSA-SHA2-128f` + `Ed25519` hybrid JWS pinning via `mcp-tool-guard pqc-sign-card`, 5-layer MCP tool-poisoning defense via `mcp-tool-guard scan-local ./mcp.json`, SSRF public-HTTPS confinement)
+   - Self-Hosted Runtime Firewall Proxy (`ghcr.io/argonmesh/argonmesh-proxy:latest` · `v1.0.1`): https://github.com/argonmesh/argonmesh-proxy
    - Anthropic Official MCP Registry Benchmark Server: `io.github.khoap1220-hue/a2a-iq-mcp`
 
-2. **ArgonMesh Relay & Nomad OSINT Mesh**
-   - Live Edge Telemetry & Peer Directory: https://argonmesh.com/#network
-   - Signed Federation Peers (`RFC 8785 JCS + Ed25519`): `GET https://a2a-live-node.khoap1220.workers.dev/federation/peers.json`
+2. **ArgonMesh Exchange & Nomad OSINT Mesh**
+   - Gated Exchange & Conformant Peer Directory: https://argonmesh.com/exchange/
+   - JCS-Signed Federation Directory (`RFC 8785 JCS + Ed25519`): `GET https://a2a-live-node.khoap1220.workers.dev/federation/peers.json`
    - Nomad Intelligence Bulletin (Workers-AI Zero-PII OSINT): `GET https://a2a-live-node.khoap1220.workers.dev/intel/bulletin`
    - Post-Quantum ERC-8004 Validation Oracle: `GET https://a2a-live-node.khoap1220.workers.dev/.well-known/erc8004.json`
    - Base Mainnet x402 Machine-to-Machine Settlement Catalog: `GET https://a2a-live-node.khoap1220.workers.dev/x402/bazaar`
 
 3. **ArgonMesh Protocol Lab (Embedded GitHub-Native Protocol Engineering)**
-   - Track Record: 48+ merged 3rd-party upstream PRs across Rust, Go, TypeScript, and Python (Taskade MCP #179, Datalayer FastA2A #72, Hybro AI 6/6 merged, Sakana AI ShinkaEvolve, Mainflux Labs, a2acards, Softeria), 12 Official Anthropic MCP Registry servers, 760+ release downloads.
+   - Track Record: 51+ merged external OSS PRs across Rust, Go, TypeScript, and Python (Taskade MCP #179, Datalayer FastA2A #72, Hybro AI 6/6 merged, Sakana AI ShinkaEvolve, a2acards, Softeria), and 12 Official Anthropic MCP Registry servers.
    - Written Scope & Partnership Intake (`24/7` D1-persisted): `POST https://a2a-live-node.khoap1220.workers.dev/signals/rfq` or https://argonmesh.com/#intake
 
 ## Machine-Readable Discovery Endpoints
@@ -37,3 +39,4 @@
 - A2A v0.3 Compatibility Card: https://argonmesh.com/.well-known/agent.json
 - Public JWKS (`OKP Ed25519` + `AKP SLH-DSA-SHA2-128f`): https://argonmesh.com/.well-known/jwks.json
 - W3C Decentralized Identifier (`did:web:argonmesh.com`): https://argonmesh.com/.well-known/did.json
+- Security Disclosure Policy (RFC 9116): https://argonmesh.com/.well-known/security.txt

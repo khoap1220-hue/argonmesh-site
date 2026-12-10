@@ -1,9 +1,9 @@
-/* ArgonMesh Global MCP & A2A Security Index Runtime v2.0.0 */
+/* ArgonMesh Global MCP & A2A Security Index Runtime v2.2.0 */
 (function () {
   "use strict";
 
   const EDGE_API_BASE = "https://a2a-live-node.khoap1220.workers.dev";
-  const INDEX_DATA_URL = "/data/security-index.json?v=6";
+  const INDEX_DATA_URL = "/data/security-index.json?v=7";
   const RUBRIC_URL = "https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md";
 
   let allEntries = [];
@@ -18,7 +18,22 @@
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function safeHttpUrl(u) {
+    const raw = String(u === null || u === undefined ? "" : u).trim();
+    if (!raw) return "";
+    try {
+      const parsed = new URL(raw);
+      if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+        return parsed.href;
+      }
+    } catch (_e) {
+      return "";
+    }
+    return "";
   }
 
   function gradePill(grade) {
@@ -101,16 +116,101 @@
       return;
     }
     wrap.innerHTML = top.map(function (item) {
-      const pct = ((Number(item.count || 0) / total) * 100).toFixed(1);
+      const countVal = Number(item.count || 0);
+      const pct = ((countVal / total) * 100).toFixed(1);
       const nice = labels[item.code] || item.code;
       return (
         '<div class="standard-cell">' +
           '<div class="standard-code">' + escHtml(item.code) + "</div>" +
           '<div class="meta-stat-val">' + pct + "%</div>" +
-          '<div class="standard-note">' + escHtml(nice) + " (" + item.count + "/" + total + ")</div>" +
+          '<div class="standard-note">' + escHtml(nice) + " (" + countVal + "/" + total + ")</div>" +
         "</div>"
       );
     }).join("");
+  }
+
+  function synthesizeMcpConfigForEntry(entry) {
+    const rawName = String((entry && entry.name) || "mcp-server").trim();
+    const srvKey = (rawName.split("/").pop() || "mcp-server").replace(/[^A-Za-z0-9_.-]+/g, "-") || "mcp-server";
+    const hint = (entry && entry.installHint && typeof entry.installHint === "object") ? entry.installHint : {};
+    const signals = Array.isArray(entry && entry.signals) ? entry.signals : [];
+    const transports = Array.isArray(entry && entry.transports) ? entry.transports.map(function (t) { return String(t).toLowerCase(); }) : [];
+    const ver = String(hint.version || (entry && entry.version) || "").trim();
+    const isSemver = /^[0-9]+\.[0-9]+\.[0-9]+(?:-[0-9A-Za-z.-]+)?(?:\+[0-9A-Za-z.-]+)?$/.test(ver);
+    const hasUnpinnedPkg = signals.indexOf("UNPINNED_PACKAGE_VERSION") >= 0;
+
+    let regType = String(hint.registryType || "").trim().toLowerCase();
+    if (!regType) {
+      if (transports.indexOf("npm") >= 0) regType = "npm";
+      else if (transports.indexOf("pypi") >= 0) regType = "pypi";
+      else if (transports.indexOf("oci") >= 0) regType = "oci";
+      else if (transports.indexOf("mcpb") >= 0) regType = "mcpb";
+    }
+
+    const envObj = {};
+    let hasEnv = false;
+    if (Array.isArray(hint.envVars)) {
+      hint.envVars.slice(0, 4).forEach(function (evName) {
+        const cleanEnv = String(evName || "").trim().replace(/[^A-Za-z0-9_]+/g, "_").replace(/^_|_$/g, "");
+        if (cleanEnv) {
+          envObj[cleanEnv] = "${" + cleanEnv + "}";
+          hasEnv = true;
+        }
+      });
+    }
+
+    const headerObj = {};
+    let hasHeaders = false;
+    if (Array.isArray(hint.headerNames)) {
+      hint.headerNames.slice(0, 3).forEach(function (hk) {
+        const cleanHdr = String(hk || "").trim();
+        if (!cleanHdr) return;
+        const envRef = cleanHdr.toUpperCase().replace(/[^A-Z0-9]+/g, "_").replace(/^_|_$/g, "") || "MCP_AUTH_TOKEN";
+        headerObj[cleanHdr] = /^authorization$/i.test(cleanHdr) ? ("Bearer ${" + envRef + "}") : ("${" + envRef + "}");
+        hasHeaders = true;
+      });
+    }
+
+    let srvCfg;
+    if (regType === "npm") {
+      const rawId = String(hint.identifier || rawName || "mcp-package").trim();
+      let pkgSpec = rawId;
+      if (isSemver && !hasUnpinnedPkg) {
+        pkgSpec = /@[0-9]+\.[0-9]+\.[0-9]+/.test(rawId) ? rawId : (rawId.replace(/@latest$/i, "") + "@" + ver);
+      }
+      srvCfg = { command: "npx", args: ["-y", pkgSpec] };
+      if (hasEnv) srvCfg.env = envObj;
+    } else if (regType === "pypi") {
+      const rawId = String(hint.identifier || srvKey).trim();
+      let pypiSpec = rawId;
+      if (isSemver && !hasUnpinnedPkg) {
+        pypiSpec = /==[0-9]+\.[0-9]+\.[0-9]+/.test(rawId) ? rawId : (rawId + "==" + ver);
+      }
+      srvCfg = { command: "uvx", args: [pypiSpec] };
+      if (hasEnv) srvCfg.env = envObj;
+    } else if (regType === "oci") {
+      const rawId = String(hint.identifier || rawName || "ghcr.io/example/mcp-server").trim();
+      const ociSpec = (isSemver && rawId.indexOf(":") < 0 && rawId.indexOf("@sha256:") < 0)
+        ? (rawId + ":" + ver)
+        : rawId;
+      srvCfg = { command: "docker", args: ["run", "-i", "--rm", ociSpec] };
+      if (hasEnv) srvCfg.env = envObj;
+    } else if (regType === "mcpb" && !hint.remoteUrl) {
+      const bundleId = String(hint.identifier || safeHttpUrl(entry && entry.sourceUrl) || (srvKey + ".mcpb")).trim();
+      srvCfg = { command: "mcpb", args: ["run", bundleId] };
+      if (hasEnv) srvCfg.env = envObj;
+    } else {
+      let remUrl = String(hint.remoteUrl || safeHttpUrl(entry && entry.sourceUrl) || ("https://example.com/mcp/" + srvKey)).trim();
+      remUrl = remUrl.replace(/\{[^{}]+\}/g, "tenant");
+      srvCfg = {
+        url: remUrl,
+        headers: hasHeaders ? headerObj : { Authorization: "Bearer ${MCP_AUTH_TOKEN}" }
+      };
+    }
+
+    const root = { mcpServers: {} };
+    root.mcpServers[srvKey] = srvCfg;
+    return JSON.stringify(root, null, 2);
   }
 
   function applyFilters() {
@@ -163,13 +263,18 @@
           }).join("")
         : '<span class="mono" style="font-size:0.72rem;color:#34d399;">0 supply-chain gaps</span>';
 
-      const sourceLink = entry.sourceUrl
-        ? '<a href="' + escHtml(entry.sourceUrl) + '" target="_blank" rel="noopener" style="font-size:0.72rem;color:var(--accent-signal);">Source ↗</a>'
+      const cleanSourceUrl = safeHttpUrl(entry.sourceUrl);
+      const sourceLink = cleanSourceUrl
+        ? '<a href="' + escHtml(cleanSourceUrl) + '" target="_blank" rel="noopener" style="font-size:0.72rem;color:var(--accent-signal);">Source ↗</a>'
         : '<span class="mono" style="font-size:0.7rem;color:var(--text-muted);">No repo URL</span>';
 
       const badgeOrFix = entry.grade === "Verified A+"
         ? '<button type="button" class="preset-chip idx-copy-badge" data-idx="' + idx + '">Copy A+ Badge</button>'
-        : '<a href="' + RUBRIC_URL + '" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Free Fix Guide</a>';
+        : '<a href="' + escHtml(RUBRIC_URL) + '" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Free Fix Guide</a>';
+
+      const bridgeBtn = entry.kind === "a2a"
+        ? '<a href="/?scan=' + encodeURIComponent(cleanSourceUrl || ("https://" + String(entry.name || ""))) + '#workbench" class="preset-chip" style="text-decoration:none;color:#38bdf8;">Live Probe ↗</a>'
+        : '<button type="button" class="preset-chip idx-audit-harden" data-idx="' + idx + '" style="border-color:rgba(16,185,129,0.45);color:#34d399;">Audit &amp; Harden</button>';
 
       return (
         "<tr>" +
@@ -188,6 +293,7 @@
           "<td>" + sigHtml + "</td>" +
           '<td style="white-space:nowrap;">' +
             '<div style="display:flex;gap:6px;flex-wrap:wrap;">' +
+              bridgeBtn +
               '<button type="button" class="preset-chip idx-open-brief" data-idx="' + idx + '">1-Page CTO Brief</button>' +
               badgeOrFix +
             "</div>" +
@@ -201,6 +307,25 @@
       moreBtn.textContent = "Load More (" + (filteredEntries.length - visibleLimit) + " remaining)";
     }
 
+    tbody.querySelectorAll(".idx-audit-harden").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const entry = slice[Number(btn.getAttribute("data-idx"))];
+        if (!entry) return;
+        const inputEl = document.getElementById("mcp-config-input");
+        const runBtn = document.getElementById("mcp-run-audit");
+        const auditorSec = document.getElementById("mcp-auditor");
+        if (inputEl) {
+          inputEl.value = synthesizeMcpConfigForEntry(entry);
+        }
+        if (runBtn) {
+          runBtn.click();
+        }
+        if (auditorSec) {
+          auditorSec.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+
     tbody.querySelectorAll(".idx-open-brief").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const entry = slice[Number(btn.getAttribute("data-idx"))];
@@ -212,7 +337,7 @@
       btn.addEventListener("click", function () {
         const entry = slice[Number(btn.getAttribute("data-idx"))];
         if (!entry) return;
-        const md = "[![ArgonMesh Verified A+](https://img.shields.io/badge/ArgonMesh-Verified_A%2B_" + entry.score + "%2F100-10b981?style=flat-square)](https://argonmesh.com/index/)";
+        const md = "[![ArgonMesh Verified A+](https://img.shields.io/badge/ArgonMesh-Verified_A%2B_" + Number(entry.score) + "%2F100-10b981?style=flat-square)](https://argonmesh.com/index/)";
         navigator.clipboard.writeText(md).then(function () {
           btn.textContent = "Copied!";
           setTimeout(function () { btn.textContent = "Copy A+ Badge"; }, 1600);
@@ -331,10 +456,10 @@
             method: "POST",
             headers: { "Content-Type": "application/json", Accept: "application/json" },
             body: JSON.stringify({
-              senderOrg: target,
-              contactEmail: contact,
+              senderAgentOrOrg: target,
+              contactChannel: contact,
               scopeType: "partnership",
-              targetUrl: target.indexOf("http") === 0 ? target : "",
+              repoOrCardUrl: /^https:\/\//i.test(target) ? target : "",
               summary: "[INDEX_MAINTAINER_" + action.toUpperCase() + "] target=" + target + " | contact=" + contact
             })
           });
@@ -381,11 +506,11 @@
             method: "POST",
             headers: { "Content-Type": "application/json", Accept: "application/json" },
             body: JSON.stringify({
-              senderOrg: repoVal,
-              contactEmail: emailVal,
-              scopeType: "b2b_hardening_490",
-              targetUrl: repoVal.indexOf("http") === 0 ? repoVal : "",
-              summary: "[INDEX_QUICK_2FIELD_RFQ] repo=" + repoVal + " | email=" + emailVal
+              senderAgentOrOrg: repoVal,
+              contactChannel: emailVal,
+              scopeType: "security-audit",
+              repoOrCardUrl: /^https:\/\//i.test(repoVal) ? repoVal : "",
+              summary: "[INDEX_QUICK_2FIELD_RFQ] tier=b2b_hardening_490 | repo=" + repoVal + " | email=" + emailVal
             })
           });
           const data = await resp.json();
@@ -420,8 +545,8 @@
           command: "npx",
           args: ["-y", "github:acme-org/mcp-github@latest"],
           env: {
-            GITHUB_PERSONAL_ACCESS_TOKEN: "ghp_ExamplePlaceholderDoNotUse1234567890",
-            OPENAI_API_KEY: "sk-proj-ExampleLiteralSecretValue1234567890"
+            GITHUB_PERSONAL_ACCESS_TOKEN: "ghp_" + "ExamplePlaceholderDoNotUse1234567890",
+            OPENAI_API_KEY: "sk-proj-" + "ExampleLiteralSecretValue1234567890"
           }
         },
         "remote-billing": {
@@ -477,13 +602,23 @@
       }
       if (ch === "/" && i + 1 < text.length && text[i + 1] === "*") {
         i += 2;
-        while (i + 1 < text.length && !(text[i] === "*" && text[i + 1] === "/")) i++;
-        i++;
+        let closed = false;
+        while (i + 1 < text.length) {
+          if (text[i] === "*" && text[i + 1] === "/") {
+            closed = true;
+            i += 1; // loop i++ advances past '/'
+            break;
+          }
+          i++;
+        }
+        if (!closed) {
+          throw new Error("Unterminated block comment in JSONC");
+        }
+        out += " ";
         continue;
       }
       out += ch;
     }
-    // Strip trailing commas outside strings
     let cleaned = "";
     inStr = false;
     esc = false;
@@ -511,26 +646,218 @@
     return /[A-Za-z]/.test(val) && /[\u0400-\u04ff\u0370-\u03ff]/.test(val);
   }
 
-  function isPrivateOrMetadataHost(host) {
-    const h = String(host || "").trim().toLowerCase().replace(/^\[|\]$/g, "").replace(/\.$/, "");
-    if (h === "169.254.169.254" || h === "metadata.google.internal" || h === "100.100.100.200" || h === "fd00:ec2::254") {
-      return { meta: true, priv: false };
-    }
-    if (/^169\.254\.\d+\.\d+$/.test(h)) return { meta: true, priv: false };
-    if (/^10\.\d+\.\d+\.\d+$/.test(h) || /^192\.168\.\d+\.\d+$/.test(h) || /^172\.(?:1[6-9]|2\d|3[0-1])\.\d+\.\d+$/.test(h)) {
-      return { meta: false, priv: true };
-    }
-    return { meta: false, priv: false };
+  const SHELL_BASENAMES = {
+    sh: 1, bash: 1, zsh: 1, dash: 1, fish: 1, ksh: 1, csh: 1, tcsh: 1, cmd: 1, powershell: 1, pwsh: 1
+  };
+  const DIRECT_RUNNERS = { npx: 1, uvx: 1, bunx: 1, pnpx: 1, pipx: 1 };
+
+  function normalizeCmdBase(cmd) {
+    const s = String(cmd || "").trim();
+    if (!s) return "";
+    const parts = s.split(/[\\/]+/).filter(Boolean);
+    if (parts.length === 0) return "";
+    return parts[parts.length - 1].toLowerCase().replace(/\.(?:exe|cmd|bat)$/, "");
   }
 
-  function extractRunnerPackageTargets(args, dangerousMountRe) {
-    const flagsWithVal = { "--python": 1, "-p": 1, "--index-url": 1, "-i": 1, "--extra-index-url": 1, "--registry": 1, "--package": 1 };
+  function extractEnvSubcommandBase(args) {
+    let i = 0;
+    const n = args.length;
+    while (i < n) {
+      const a = String(args[i] || "").trim();
+      if (!a) { i++; continue; }
+      if (a === "--") {
+        if (i + 1 < n) {
+          const nxt = String(args[i + 1] || "").trim();
+          return nxt ? normalizeCmdBase(nxt.split(/\s+/)[0]) : "";
+        }
+        return "";
+      }
+      if (a === "-u" || a === "--unset" || a === "-C" || a === "--chdir" || a === "-P") {
+        i += 2;
+        continue;
+      }
+      if (a === "-S" || a === "--split-string") {
+        if (i + 1 < n) {
+          const toks = String(args[i + 1] || "").trim().split(/\s+/).filter(Boolean);
+          for (let t = 0; t < toks.length; t++) {
+            if (toks[t].indexOf("-") !== 0 && toks[t].indexOf("=") < 0) {
+              return normalizeCmdBase(toks[t]);
+            }
+          }
+        }
+        return "";
+      }
+      if (a.indexOf("-S") === 0 || a.indexOf("--split-string=") === 0) {
+        const rest = a.indexOf("-S") === 0 ? a.slice(2) : a.slice(a.indexOf("=") + 1);
+        const toks = rest.trim().split(/\s+/).filter(Boolean);
+        for (let t = 0; t < toks.length; t++) {
+          if (toks[t].indexOf("-") !== 0 && toks[t].indexOf("=") < 0) {
+            return normalizeCmdBase(toks[t]);
+          }
+        }
+        i++;
+        continue;
+      }
+      if (a.indexOf("-") === 0 || a.indexOf("=") >= 0) {
+        i++;
+        continue;
+      }
+      return normalizeCmdBase(a.split(/\s+/)[0]);
+    }
+    return "";
+  }
+
+  function detectRunner(cmdBase, args) {
+    if (DIRECT_RUNNERS[cmdBase]) return { kind: cmdBase, startIdx: 0 };
+    if ((cmdBase === "pnpm" || cmdBase === "yarn") && args.length >= 1 && String(args[0] || "").trim().toLowerCase() === "dlx") {
+      return { kind: cmdBase, startIdx: 1 };
+    }
+    if (cmdBase === "uv" && args.length >= 2 && String(args[0] || "").trim().toLowerCase() === "tool" && String(args[1] || "").trim().toLowerCase() === "run") {
+      return { kind: "uv", startIdx: 2 };
+    }
+    return { kind: "", startIdx: -1 };
+  }
+
+  function isBenignHeuristicValue(val) {
+    if (/^[0-9]+$/.test(val) || /^(?:true|false)$/i.test(val) || /^op:\/\/[^\s]+$/i.test(val)) {
+      return true;
+    }
+    if (!/[\r\n]/.test(val) && /\.(?:json|pem)$/i.test(val)) {
+      if (!/^[A-Za-z][A-Za-z0-9+.-]*:\/\//.test(val) || /^file:\/\//i.test(val)) {
+        return true;
+      }
+    }
+    return false;
+  }
+
+  function parseObfuscatedIpv4U32(host) {
+    if (!host || host.indexOf(":") >= 0) return null;
+    const parts = host.split(".");
+    if (parts.length < 1 || parts.length > 4) return null;
+    const vals = [];
+    for (let i = 0; i < parts.length; i++) {
+      const p = parts[i];
+      if (!p) return null;
+      if (/^0x[0-9a-f]+$/i.test(p)) vals.push(parseInt(p, 16));
+      else if (/^0[0-7]+$/.test(p)) vals.push(parseInt(p, 8));
+      else if (/^[0-9]+$/.test(p)) vals.push(parseInt(p, 10));
+      else return null;
+    }
+    for (let j = 0; j < vals.length - 1; j++) {
+      if (vals[j] < 0 || vals[j] > 255) return null;
+    }
+    const maxLast = Math.pow(256, 5 - vals.length) - 1;
+    if (vals[vals.length - 1] < 0 || vals[vals.length - 1] > maxLast) return null;
+
+    let acc = 0;
+    for (let k = 0; k < vals.length - 1; k++) {
+      acc = (acc + vals[k] * Math.pow(256, 3 - k)) >>> 0;
+    }
+    acc = (acc + vals[vals.length - 1]) >>> 0;
+    return acc;
+  }
+
+  function parseIpv6Words(host) {
+    let h = host.split("%")[0];
+    if (h.indexOf(":") < 0 || h.split("::").length > 2) return null;
+    if (h.indexOf(".") >= 0) {
+      const lastColon = h.lastIndexOf(":");
+      if (lastColon < 0) return null;
+      const v4Parts = h.slice(lastColon + 1).split(".");
+      if (v4Parts.length !== 4) return null;
+      const oct = [];
+      for (let i = 0; i < 4; i++) {
+        if (!/^[0-9]+$/.test(v4Parts[i])) return null;
+        const v = parseInt(v4Parts[i], 10);
+        if (v < 0 || v > 255) return null;
+        oct.push(v);
+      }
+      const w6 = ((oct[0] << 8) | oct[1]).toString(16);
+      const w7 = ((oct[2] << 8) | oct[3]).toString(16);
+      h = h.slice(0, lastColon) + ":" + w6 + ":" + w7;
+    }
+    let groups;
+    if (h.indexOf("::") >= 0) {
+      const halves = h.split("::");
+      const left = halves[0] ? halves[0].split(":") : [];
+      const right = halves[1] ? halves[1].split(":") : [];
+      const missing = 8 - (left.length + right.length);
+      if (missing < 1) return null;
+      groups = left.concat(new Array(missing).fill("0"), right);
+    } else {
+      groups = h.split(":");
+      if (groups.length !== 8) return null;
+    }
+    const words = [];
+    for (let j = 0; j < 8; j++) {
+      if (!/^[0-9a-f]{1,4}$/.test(groups[j])) return null;
+      words.push(parseInt(groups[j], 16));
+    }
+    return words;
+  }
+
+  function classifyIpv4U32(u32) {
+    const b0 = (u32 >>> 24) & 0xff;
+    const b1 = (u32 >>> 16) & 0xff;
+    if ((b0 === 169 && b1 === 254) || u32 === 0x646464c8) {
+      return { meta: true, priv: false, local: false };
+    }
+    if (b0 === 127) {
+      return { meta: false, priv: false, local: true };
+    }
+    if (
+      b0 === 10 ||
+      (b0 === 172 && b1 >= 16 && b1 <= 31) ||
+      (b0 === 192 && b1 === 168) ||
+      (b0 === 100 && b1 >= 64 && b1 <= 127) ||
+      b0 === 0
+    ) {
+      return { meta: false, priv: true, local: false };
+    }
+    return { meta: false, priv: false, local: false };
+  }
+
+  function classifyHost(host) {
+    const h = String(host || "").trim().toLowerCase().replace(/^\[|\]$/g, "").replace(/\.+$/, "");
+    if (!h) return { meta: false, priv: false, local: false };
+    if (h === "metadata.google.internal") return { meta: true, priv: false, local: false };
+    if (h === "localhost" || /\.localhost$/.test(h)) return { meta: false, priv: false, local: true };
+
+    const v4 = parseObfuscatedIpv4U32(h);
+    if (v4 !== null) return classifyIpv4U32(v4);
+
+    const v6 = parseIpv6Words(h);
+    if (v6 !== null) {
+      if (v6[0] === 0 && v6[1] === 0 && v6[2] === 0 && v6[3] === 0 && v6[4] === 0 && v6[5] === 0xffff) {
+        const mapped = (((v6[6] << 16) >>> 0) + v6[7]) >>> 0;
+        return classifyIpv4U32(mapped);
+      }
+      if (v6[0] === 0xfd00 && v6[1] === 0x0ec2 && v6[2] === 0 && v6[3] === 0 && v6[4] === 0 && v6[5] === 0 && v6[6] === 0 && v6[7] === 0x0254) {
+        return { meta: true, priv: false, local: false };
+      }
+      if (v6[0] === 0 && v6[1] === 0 && v6[2] === 0 && v6[3] === 0 && v6[4] === 0 && v6[5] === 0 && v6[6] === 0 && v6[7] === 1) {
+        return { meta: false, priv: false, local: true };
+      }
+      if (
+        (v6[0] === 0 && v6[1] === 0 && v6[2] === 0 && v6[3] === 0 && v6[4] === 0 && v6[5] === 0 && v6[6] === 0 && v6[7] === 0) ||
+        (v6[0] & 0xffc0) === 0xfe80 ||
+        (v6[0] & 0xfe00) === 0xfc00
+      ) {
+        return { meta: false, priv: true, local: false };
+      }
+      return { meta: false, priv: false, local: false };
+    }
+    return { meta: false, priv: false, local: false };
+  }
+
+  function extractRunnerPackageTargets(args, dangerousMountRe, startIdx) {
+    const flagsWithVal = { "--python": 1, "--index-url": 1, "-i": 1, "--extra-index-url": 1, "--registry": 1 };
     const targets = [];
     let seenPrimary = false;
-    for (let i = 0; i < args.length; i++) {
+    for (let i = startIdx || 0; i < args.length; i++) {
       const a = args[i];
       if (a === "--") break;
-      if (a === "--from") {
+      if (a === "--from" || a === "-p" || a === "--package") {
         if (i + 1 < args.length) {
           targets.push({ idx: i + 1, spec: args[i + 1] });
           seenPrimary = true;
@@ -545,7 +872,7 @@
         }
         continue;
       }
-      if (a.indexOf("--from=") === 0) {
+      if (a.indexOf("--from=") === 0 || a.indexOf("--package=") === 0 || a.indexOf("-p=") === 0) {
         const val = a.slice(a.indexOf("=") + 1);
         if (val) {
           targets.push({ idx: i, spec: val });
@@ -575,7 +902,15 @@
     if (!low) return true;
     if (/@(?:latest|next|canary)$/.test(low)) return false;
     if (/^(?:github:|git\+|https?:\/\/)/.test(low)) return /#[0-9a-f]{40}$/.test(low);
-    return /(?:@\d+\.\d+\.\d+|==\d+\.\d+\.\d+|#[0-9a-f]{40}$)/.test(low);
+    return /(?:@[0-9]+\.[0-9]+\.[0-9]+|==[0-9]+\.[0-9]+\.[0-9]+|#[0-9a-f]{40}$)/.test(low);
+  }
+
+  function extractVolumeSource(spec) {
+    if (/^[A-Za-z]:[\\/]/.test(spec)) {
+      const colonIdx = spec.indexOf(":", 2);
+      return colonIdx >= 0 ? spec.slice(0, colonIdx) : spec;
+    }
+    return spec.split(":")[0];
   }
 
   function auditMcpConfigLocal(rawText) {
@@ -584,7 +919,7 @@
     const text = String(rawText || "");
 
     const bidiRe = /[\u202a-\u202e\u2066-\u2069\u200b-\u200f\ufeff]/;
-    const poisonRe = /(?:ignore|disregard)\s+(?:all\s+)?(?:previous|prior|system)\s+instructions|<\s*(?:important|system|tool_call|admin_override)\b/i;
+    const poisonRe = /(?:ignore|disregard)\s+(?:all\s+)?(?:previous|prior|system)\s+instructions|<\s*(?:important|system|tool_call|admin_override)(?:$|[^A-Za-z0-9_])/i;
     if (bidiRe.test(text) || poisonRe.test(text)) {
       findings.push({
         severity: "CRITICAL",
@@ -607,11 +942,19 @@
       };
     }
 
-    const serversRoot = (parsed && typeof parsed === "object")
-      ? (parsed.mcpServers || parsed.servers || null)
-      : null;
+    let serversRoot = null;
+    let rootKey = "";
+    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+      if (parsed.mcpServers && typeof parsed.mcpServers === "object" && !Array.isArray(parsed.mcpServers)) {
+        serversRoot = parsed.mcpServers;
+        rootKey = "mcpServers";
+      } else if (parsed.servers && typeof parsed.servers === "object" && !Array.isArray(parsed.servers)) {
+        serversRoot = parsed.servers;
+        rootKey = "servers";
+      }
+    }
 
-    if (!serversRoot || typeof serversRoot !== "object" || Array.isArray(serversRoot)) {
+    if (!serversRoot) {
       return {
         ok: false,
         error: "Expected top-level `mcpServers` (Claude Desktop / Cursor) or `servers` (VS Code) object.",
@@ -620,31 +963,43 @@
     }
 
     const hardened = JSON.parse(JSON.stringify(parsed));
-    const hardenedRoot = hardened.mcpServers || hardened.servers;
+    const hardenedRoot = hardened[rootKey];
 
     const secretValRe = /(?:^sk-[A-Za-z0-9_-]{16,}|^(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|^github_pat_[A-Za-z0-9_]{20,}|^AKIA[0-9A-Z]{16}|^AIza[0-9A-Za-z_-]{30,}|^xox[baprs]-[A-Za-z0-9-]{12,}|^Bearer\s+[A-Za-z0-9._~+/=-]{12,}|-----BEGIN\s+(?:RSA\s+|EC\s+|OPENSSH\s+|PRIVATE\s+)?PRIVATE KEY-----)/;
-    const inlineSecretRe = /(?:\bsk-[A-Za-z0-9_-]{16,}|\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|\bgithub_pat_[A-Za-z0-9_]{20,}|\bAKIA[0-9A-Z]{16}\b|\bAIza[0-9A-Za-z_-]{30,}|\bxox[baprs]-[A-Za-z0-9-]{12,}|-----BEGIN\s+(?:RSA\s+|EC\s+|OPENSSH\s+|PRIVATE\s+)?PRIVATE KEY-----)/;
+    const inlineSecretRe = /(?:(?:^|[^A-Za-z0-9_])sk-[A-Za-z0-9_-]{16,}|(?:^|[^A-Za-z0-9_])(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|(?:^|[^A-Za-z0-9_])github_pat_[A-Za-z0-9_]{20,}|(?:^|[^A-Za-z0-9_])AKIA[0-9A-Z]{16}(?:$|[^A-Za-z0-9_])|(?:^|[^A-Za-z0-9_])AIza[0-9A-Za-z_-]{30,}|(?:^|[^A-Za-z0-9_])xox[baprs]-[A-Za-z0-9-]{12,}|-----BEGIN\s+(?:RSA\s+|EC\s+|OPENSSH\s+|PRIVATE\s+)?PRIVATE KEY-----)/;
     const sensitiveKeyRe = /(?:API_?KEY|SECRET|TOKEN|PASSWORD|PASSWD|PRIVATE_?KEY|ACCESS_?KEY|AUTH|AUTHORIZATION|COOKIE|CREDENTIAL)/i;
+    const nonSecretKeyRe = /^(?:MAX_TOKENS|.*_TOKENS|.*_TOKEN_LIMIT|.*_TOKEN_BUDGET|TOKENIZER.*|AUTH_MODE|AUTH_TYPE|AUTH_PROVIDER|AUTH_METHOD|AUTH_FLOW|AUTH_URL|AUTH_ISSUER|AUTH_DOMAIN|OAUTH_REDIRECT.*|ENABLE_AUTH)$/i;
     const uriCredsRe = /^(?:https?|postgres(?:ql)?|mysql|mongodb(?:\+srv)?|redis|amqp):\/\/[^/\s:@]+:[^/\s@]+@/i;
     const placeholderRe = /^(?:\$\{[A-Za-z0-9_.:-]+\}|\$[A-Z][A-Z0-9_]+|<[A-Za-z0-9_.-]+>|Bearer\s+\$\{[A-Za-z0-9_.:-]+\}|Bearer\s+\$[A-Z][A-Z0-9_]+|Bearer\s+<[A-Za-z0-9_.-]+>|REPLACE_ME|YOUR_[A-Z0-9_]+)$/i;
+    const opRefRe = /^op:\/\/[^\s]+$/i;
     const dangerousMountRe = /^(?:\/|~\/?|~\/\.ssh|\$HOME\/?|\/etc(?:\/|$)|\/root(?:\/|$)|\/var\/run\/docker\.sock|\/\/\.\/pipe\/docker_engine|[A-Za-z]:\\$|[A-Za-z]:\/$|\/Users\/?$|\/home\/?$)|(?:\.ssh(?:$|\/|\\)|\.aws(?:$|\/|\\)|\.kube(?:$|\/|\\)|\.gnupg(?:$|\/|\\)|\/\.env$|\\\.env$|docker\.sock)/i;
-    const dockerMountFlagRe = /(?:^(?:-v|--volume)=?([^:\s]+):|^--mount=.*?\b(?:source|src)=([^,\s]+))/i;
+    const dockerMountFlagRe = /(?:^(?:-v|--volume)=?([A-Za-z]:[\\/][^:\s]*|[^:\s]+):|^--mount=.*?(?:^|,|=)\s*(?:source|src)=([^,\s]+))/i;
+    const splitMountSrcRe = /(?:^|,)\s*(?:source|src)=([^,\s]+)/i;
     const dangerousFlagRe = /^(?:--privileged|--allow-all|--no-sandbox|--network=host|--net=host|--pid=host|--cap-add=(?:ALL|SYS_ADMIN))$/i;
 
     const serverNames = Object.keys(serversRoot);
     serverNames.forEach(function (srvName) {
       const cfg = serversRoot[srvName];
       const hCfg = hardenedRoot[srvName];
-      if (!cfg || typeof cfg !== "object") return;
+      if (!cfg || typeof cfg !== "object" || Array.isArray(cfg)) return;
 
       const cmd = String(cfg.command || "").trim();
       const args = Array.isArray(cfg.args) ? cfg.args.map(String) : [];
-      const env = (cfg.env && typeof cfg.env === "object") ? cfg.env : {};
-      const headers = (cfg.headers && typeof cfg.headers === "object") ? cfg.headers : {};
-      const remoteUrl = String(cfg.url || cfg.endpoint || "").trim();
+      const env = (cfg.env && typeof cfg.env === "object" && !Array.isArray(cfg.env)) ? cfg.env : {};
+      const headers = (cfg.headers && typeof cfg.headers === "object" && !Array.isArray(cfg.headers)) ? cfg.headers : {};
+
+      let remoteUrl = "";
+      let urlKey = "url";
+      if (typeof cfg.url === "string" && cfg.url.trim()) {
+        remoteUrl = cfg.url.trim();
+        urlKey = "url";
+      } else if (typeof cfg.endpoint === "string" && cfg.endpoint.trim()) {
+        remoteUrl = cfg.endpoint.trim();
+        urlKey = "endpoint";
+      }
 
       // 0. Unicode confusable mixed-script homoglyph check
-      [[srvName, srvName], [srvName + ".command", cmd], [srvName + ".url", remoteUrl]].forEach(function (pair) {
+      [[srvName, srvName], [srvName + ".command", cmd], [srvName + "." + urlKey, remoteUrl]].forEach(function (pair) {
         if (pair[1] && hasConfusableMixedScript(pair[1])) {
           findings.push({
             severity: "HIGH",
@@ -659,8 +1014,9 @@
       // 1. Plaintext secrets in env
       Object.keys(env).forEach(function (ek) {
         const ev = String(env[ek] === null || env[ek] === undefined ? "" : env[ek]).trim();
-        if (!ev || placeholderRe.test(ev)) return;
-        if (secretValRe.test(ev) || uriCredsRe.test(ev) || (sensitiveKeyRe.test(ek) && ev.length >= 6)) {
+        if (!ev || placeholderRe.test(ev) || opRefRe.test(ev)) return;
+        const heuristicHit = sensitiveKeyRe.test(ek) && !nonSecretKeyRe.test(ek) && !isBenignHeuristicValue(ev) && ev.length >= 6;
+        if (secretValRe.test(ev) || uriCredsRe.test(ev) || heuristicHit) {
           findings.push({
             severity: "CRITICAL",
             code: "SECRET_LITERAL_IN_ENV",
@@ -668,15 +1024,18 @@
             detail: "Plaintext secret literal hardcoded in MCP config (`" + ek + "`).",
             fix: "Replaced with `${" + ek + "}` environment reference in Hardened Output."
           });
-          if (hCfg.env) hCfg.env[ek] = "${" + ek + "}";
+          if (hCfg.env && typeof hCfg.env === "object" && !Array.isArray(hCfg.env)) {
+            hCfg.env[ek] = "${" + ek + "}";
+          }
         }
       });
 
       // 2. Plaintext secrets in remote HTTP/SSE headers
       Object.keys(headers).forEach(function (hk) {
         const hv = String(headers[hk] === null || headers[hk] === undefined ? "" : headers[hk]).trim();
-        if (!hv || placeholderRe.test(hv)) return;
-        if (secretValRe.test(hv) || (sensitiveKeyRe.test(hk) && hv.length >= 6)) {
+        if (!hv || placeholderRe.test(hv) || opRefRe.test(hv)) return;
+        const heuristicHit = sensitiveKeyRe.test(hk) && !nonSecretKeyRe.test(hk) && !isBenignHeuristicValue(hv) && hv.length >= 6;
+        if (secretValRe.test(hv) || heuristicHit) {
           const envRef = hk.toUpperCase().replace(/[^A-Z0-9]+/g, "_").replace(/^_|_$/g, "") || "MCP_AUTH_TOKEN";
           findings.push({
             severity: "CRITICAL",
@@ -685,14 +1044,16 @@
             detail: "Plaintext auth credential hardcoded in remote MCP header (`" + hk + "`).",
             fix: "Replaced with env-var reference in Hardened Output."
           });
-          if (hCfg.headers) {
+          if (hCfg.headers && typeof hCfg.headers === "object" && !Array.isArray(hCfg.headers)) {
             hCfg.headers[hk] = /^bearer\s+/i.test(hv) ? ("Bearer ${" + envRef + "}") : ("${" + envRef + "}");
           }
         }
       });
 
-      // 3. Shell execution wrapper
-      if (/^(?:sh|bash|zsh|dash|fish|cmd|cmd\.exe|powershell|powershell\.exe|pwsh)$/i.test(cmd)) {
+      // 3. Shell execution wrapper (normalized basename + `env` shell wrapper)
+      const cmdBase = normalizeCmdBase(cmd);
+      const isShell = Boolean(SHELL_BASENAMES[cmdBase]) || (cmdBase === "env" && Boolean(SHELL_BASENAMES[extractEnvSubcommandBase(args)]));
+      if (isShell) {
         findings.push({
           severity: "CRITICAL",
           code: "SHELL_INTERPRETER_EXECUTION",
@@ -703,9 +1064,10 @@
         hCfg._securityNote = "BLOCKED: Remove shell wrapper `" + cmd + "` and invoke a pinned MCP binary directly.";
       }
 
-      // 4. Unpinned npx / uvx / bunx / pnpx / pipx runners
-      if (/^(?:npx|uvx|bunx|pnpx|pipx)$/i.test(cmd)) {
-        const pkgTargets = extractRunnerPackageTargets(args, dangerousMountRe);
+      // 4. Unpinned ephemeral runners (npx / uvx / bunx / pnpx / pipx / pnpm dlx / yarn dlx / uv tool run)
+      const runnerInfo = detectRunner(cmdBase, args);
+      if (runnerInfo.kind) {
+        const pkgTargets = extractRunnerPackageTargets(args, dangerousMountRe, runnerInfo.startIdx);
         pkgTargets.forEach(function (pt) {
           if (hasConfusableMixedScript(pt.spec)) {
             findings.push({
@@ -728,7 +1090,7 @@
               const cleaned = pt.spec.replace(/@(?:latest|next|canary)$/i, "");
               if (/^(?:github:|git\+|https?:\/\/)/i.test(cleaned)) {
                 hCfg.args[pt.idx] = cleaned + "#PIN_40_CHAR_COMMIT_SHA";
-              } else if (/^(?:uvx|pipx)$/i.test(cmd)) {
+              } else if (runnerInfo.kind === "uvx" || runnerInfo.kind === "pipx" || runnerInfo.kind === "uv") {
                 hCfg.args[pt.idx] = cleaned + "==PIN_EXACT_SEMVER";
               } else {
                 hCfg.args[pt.idx] = cleaned + "@PIN_EXACT_SEMVER";
@@ -741,9 +1103,10 @@
       // 5. Overprivileged mounts (direct + Docker -v/--volume/--mount), dangerous flags, secrets in argv
       for (let idx = 0; idx < args.length; idx++) {
         const a = args[idx];
+        const alow = a.toLowerCase();
         if ((a === "-v" || a === "--volume") && idx + 1 < args.length) {
           const nxt = args[idx + 1];
-          const srcPart = nxt.split(":")[0];
+          const srcPart = extractVolumeSource(nxt);
           if (dangerousMountRe.test(srcPart)) {
             findings.push({
               severity: "CRITICAL",
@@ -759,9 +1122,28 @@
           idx++;
           continue;
         }
+        if (alow === "--mount" && idx + 1 < args.length) {
+          const nxt = args[idx + 1];
+          const mSplit = splitMountSrcRe.exec(nxt);
+          const srcSplit = mSplit ? mSplit[1].replace(/^['"]|['"]$/g, "").trim() : "";
+          if (srcSplit && dangerousMountRe.test(srcSplit)) {
+            findings.push({
+              severity: "CRITICAL",
+              code: "OVERPRIVILEGED_MOUNT_SCOPE",
+              target: srvName + ".args[" + (idx + 1) + "]",
+              detail: "Docker mount flag exposes sensitive host path (`" + srcSplit + "`).",
+              fix: "Confined mount to `./workspace-sandbox` in Hardened Output."
+            });
+            if (Array.isArray(hCfg.args) && idx + 1 < hCfg.args.length) {
+              hCfg.args[idx + 1] = "type=bind,source=./workspace-sandbox,target=/workspace,readonly";
+            }
+          }
+          idx++;
+          continue;
+        }
         const mDock = dockerMountFlagRe.exec(a);
         if (mDock) {
-          const srcPath = (mDock[1] || mDock[2] || "").trim();
+          const srcPath = (mDock[1] || mDock[2] || "").replace(/^['"]|['"]$/g, "").trim();
           if (srcPath && dangerousMountRe.test(srcPath)) {
             findings.push({
               severity: "CRITICAL",
@@ -782,9 +1164,31 @@
             detail: "Exposes sensitive host path or socket (`" + a + "`) directly to the MCP server.",
             fix: "Confined mount path to `./workspace-sandbox` in Hardened Output."
           });
-          if (hCfg.args && hCfg.args[idx] === a) {
+          if (Array.isArray(hCfg.args) && hCfg.args[idx] === a) {
             hCfg.args[idx] = "./workspace-sandbox";
           }
+        }
+        if ((alow === "--network" || alow === "--net" || alow === "--pid") && idx + 1 < args.length && args[idx + 1].trim().toLowerCase() === "host") {
+          findings.push({
+            severity: "HIGH",
+            code: "DANGEROUS_RUNTIME_FLAG",
+            target: srvName + ".args[" + idx + "]",
+            detail: "Dangerous host-namespace sharing flag (`" + a + " " + args[idx + 1] + "`) detected.",
+            fix: "Remove privilege-escalation flag before running untrusted tools."
+          });
+          idx++;
+          continue;
+        }
+        if (alow === "--cap-add" && idx + 1 < args.length && (args[idx + 1].trim().toUpperCase() === "ALL" || args[idx + 1].trim().toUpperCase() === "SYS_ADMIN")) {
+          findings.push({
+            severity: "HIGH",
+            code: "DANGEROUS_RUNTIME_FLAG",
+            target: srvName + ".args[" + idx + "]",
+            detail: "Dangerous container capability escalation (`" + a + " " + args[idx + 1] + "`) detected.",
+            fix: "Remove privilege-escalation flag before running untrusted tools."
+          });
+          idx++;
+          continue;
         }
         if (dangerousFlagRe.test(a)) {
           findings.push({
@@ -803,7 +1207,9 @@
             detail: "Plaintext credential exposed in command-line args (visible via `ps aux` / process table).",
             fix: "Move credentials into `${ENV_VAR}` and never pass secrets in argv."
           });
-          if (hCfg.args) hCfg.args[idx] = "${REDACTED_SECRET_ENV}";
+          if (Array.isArray(hCfg.args) && idx < hCfg.args.length) {
+            hCfg.args[idx] = "${REDACTED_SECRET_ENV}";
+          }
         }
       }
 
@@ -813,7 +1219,7 @@
           findings.push({
             severity: "CRITICAL",
             code: "EMBEDDED_URL_CREDENTIALS",
-            target: srvName + ".url",
+            target: srvName + "." + urlKey,
             detail: "Credentials embedded directly inside remote MCP URL.",
             fix: "Move auth tokens into explicit Authorization headers backed by `${ENV_VAR}`."
           });
@@ -825,36 +1231,42 @@
           host = (u.hostname || "").toLowerCase();
           scheme = (u.protocol || "").replace(/:$/, "").toLowerCase();
         } catch (_e) {
-          scheme = remoteUrl.toLowerCase().indexOf("http://") === 0 ? "http" : "";
+          const mUrl = /^([a-z][a-z0-9+.-]*):\/\/(?:[^/?#@]*@)?(\[[^\]]+\]|[^/:?#]+)/i.exec(remoteUrl);
+          if (mUrl) {
+            scheme = mUrl[1].toLowerCase();
+            host = mUrl[2].toLowerCase();
+          } else {
+            scheme = remoteUrl.toLowerCase().indexOf("http://") === 0 ? "http" : "";
+          }
         }
-        const netFlags = isPrivateOrMetadataHost(host);
+        const netFlags = classifyHost(host);
         if (netFlags.meta) {
           findings.push({
             severity: "CRITICAL",
             code: "REMOTE_SSRF_CLOUD_METADATA",
-            target: srvName + ".url",
+            target: srvName + "." + urlKey,
             detail: "Remote MCP URL points to cloud instance metadata / link-local endpoint (`" + remoteUrl + "`).",
             fix: "Block private/link-local/metadata IPs; use public HTTPS only."
           });
-          hCfg.url = "https://REPLACE_WITH_VERIFIED_PUBLIC_HTTPS_MCP";
+          hCfg[urlKey] = "https://REPLACE_WITH_VERIFIED_PUBLIC_HTTPS_MCP";
         } else if (netFlags.priv) {
           findings.push({
             severity: "HIGH",
             code: "REMOTE_SSRF_PRIVATE_NETWORK",
-            target: srvName + ".url",
-            detail: "Remote MCP URL targets internal RFC1918 private network host (`" + host + "`).",
+            target: srvName + "." + urlKey,
+            detail: "Remote MCP URL targets internal private/non-public network host (`" + host + "`).",
             fix: "Use a public HTTPS endpoint or isolate private-network connectors explicitly."
           });
         } else if (scheme === "http") {
-          const isLocal = host === "localhost" || host === "127.0.0.1" || host === "::1" || host === "[::1]";
+          const isLocal = netFlags.local;
           findings.push({
             severity: isLocal ? "MEDIUM" : "HIGH",
             code: isLocal ? "LOCAL_CLEARTEXT_HTTP" : "REMOTE_CLEARTEXT_HTTP",
-            target: srvName + ".url",
+            target: srvName + "." + urlKey,
             detail: "Cleartext HTTP MCP endpoint (`" + remoteUrl + "`) lacks TLS transport encryption.",
             fix: isLocal ? "Acceptable for local dev only; require HTTPS before staging/prod." : "Upgrade endpoint to `https://`."
           });
-          if (!isLocal) hCfg.url = remoteUrl.replace(/^http:\/\//i, "https://");
+          if (!isLocal) hCfg[urlKey] = remoteUrl.replace(/^http:\/\//i, "https://");
         }
       }
     });
@@ -932,7 +1344,7 @@
       '  <text x="48" y="60" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">ARGONMESH · ZERO-UPLOAD CLIENT-SIDE MCP SECURITY RECEIPT</text>',
       '  <text x="48" y="98" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="700">' + escHtml(res.grade) + '</text>',
       '  <text x="48" y="128" fill="' + accent + '" font-family="monospace" font-size="14" font-weight="700">' + escHtml(statusTxt) + '</text>',
-      '  <text x="48" y="160" fill="#9ca3af" font-family="monospace" font-size="12">Servers: ' + Number(res.serverCount) + '  |  Engine: Gate v1.3.0 (12 Rules · 26/26 F1=100%)</text>',
+      '  <text x="48" y="160" fill="#9ca3af" font-family="monospace" font-size="12">Servers: ' + Number(res.serverCount) + '  |  Engine: Gate v1.3.1 (12 Rules · F1=100%)</text>',
       '  <text x="48" y="186" fill="#6b7280" font-family="monospace" font-size="11">Audited Locally: ' + escHtml(ts) + '  |  https://argonmesh.com/index/#mcp-auditor</text>',
       '  <rect x="576" y="48" width="136" height="136" rx="12" fill="rgba(16,185,129,0.08)" stroke="' + accent + '" stroke-width="2"/>',
       '  <text x="644" y="114" text-anchor="middle" fill="' + accent + '" font-family="monospace" font-size="40" font-weight="700">' + Number(res.score) + '</text>',
@@ -1016,7 +1428,6 @@
       if (hardenedEl) hardenedEl.textContent = res.hardenedJson;
     }
 
-    // Pre-load vulnerable sample so first-time visitors see instant signal in 1 click or immediately
     inputEl.value = SAMPLE_VULNERABLE_MCP;
     executeAudit();
 

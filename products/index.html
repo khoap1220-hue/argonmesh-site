@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products — ArgonMesh B2B, B2A &amp; A2A Security &amp; MCP Infrastructure</title>
-  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.2.0 (GitHub Marketplace + SARIF), ArgonMesh Proxy v1.0.0 (ghcr.io), Security Index, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
+  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.3.1 (GitHub Marketplace + PyPI + SARIF), ArgonMesh Proxy v1.0.1 (ghcr.io), Security Index, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
   <meta name="robots" content="index, follow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev; connect-src 'self' https://a2a-live-node.khoap1220.workers.dev https://*.counter.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://img.shields.io; object-src 'none'; base-uri 'self';">
   <link rel="canonical" href="https://argonmesh.com/products/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -73,8 +74,8 @@
           <article class="product-col" data-model-tags="b2b a2a">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">PYPI + ACTION · v1.3.0 · SARIF</span>
-                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.3.0 ↗</a>
+                <span class="pill pill-ok">PYPI + ACTION · v1.3.1 · SARIF</span>
+                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.3.1 ↗</a>
               </div>
               <h3>ArgonMesh Gate</h3>
               <p>Zero-dependency GitHub Marketplace Action &amp; Python CLI with <code>audit-mcp</code> JSON/JSONC config auditing (12 rules + auto-harden), SARIF 2.1.0 Code Scanning output, pure-Python RFC 8032 Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verification, RFC 8785 JCS canonicalization, and public-HTTPS SSRF boundaries on every PR.</p>
@@ -91,8 +92,8 @@
           <article class="product-col" data-model-tags="b2b b2a a2a">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">RUNTIME · v1.0.0 · GHCR</span>
-                <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.0.0" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.0.0 ↗</a>
+                <span class="pill pill-ok">RUNTIME · v1.0.1 · GHCR</span>
+                <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.0.1" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.0.1 ↗</a>
               </div>
               <h3>ArgonMesh Proxy</h3>
               <p>Zero-dependency self-hosted runtime firewall proxy for MCP &amp; A2A traffic. Enforces fail-closed SSRF egress blocks, prompt-injection &amp; tool-poisoning inspection, pure-Python Ed25519 + SLH-DSA AgentCard verification, Prometheus /metrics, and SHA-256 audit receipts.</p>
@@ -131,9 +132,9 @@ python3 -B scanner.py --out data/security-index.json</pre>
               <p>5-layer MCP tool-poisoning defense and cryptographic manifest signing CLI (plus zero-upload 5-second <a href="/index/#mcp-auditor" style="color:var(--accent-signal);">browser mcp.json auditor ↗</a>). Blocks hidden prompt injections, zero-width obfuscation, credential exfiltration directives, and pins Ed25519 + SLH-DSA-SHA2-128f signatures.</p>
             </div>
             <div class="code-snippet">
-              <pre>pip install "git+https://github.com/khoap1220-hue/mcp-tool-guard.git"
-mcp-tool-guard audit ./mcp.json --strict</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy='pip install "git+https://github.com/khoap1220-hue/mcp-tool-guard.git"&#10;mcp-tool-guard audit ./mcp.json --strict'>Copy CLI</button>
+              <pre>pip install argonmesh-mcp-guard
+mcp-tool-guard scan-local ./mcp.json</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-mcp-guard&#10;mcp-tool-guard scan-local ./mcp.json">Copy CLI</button>
             </div>
           </article>
 
@@ -278,6 +279,6 @@ pytest -q</pre>
     </div>
   </footer>
 
-  <script src="/js/argonmesh.js?v=4" defer></script>
+  <script src="/js/argonmesh.js?v=7" defer></script>
 </body>
 </html>
