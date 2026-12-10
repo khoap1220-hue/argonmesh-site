@@ -531,6 +531,17 @@
 
     loadIndex();
     initClientMcpAuditor();
+
+    document.querySelectorAll(".copy-cmd-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const txt = btn.getAttribute("data-copy") || "";
+        const orig = btn.textContent;
+        navigator.clipboard.writeText(txt).then(function () {
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = orig; }, 1600);
+        });
+      });
+    });
   });
 
   /* === 100% Local Browser-Only 5-Second MCP Config Auditor (0 Network Calls) === */
@@ -1344,7 +1355,7 @@
       '  <text x="48" y="60" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">ARGONMESH · ZERO-UPLOAD CLIENT-SIDE MCP SECURITY RECEIPT</text>',
       '  <text x="48" y="98" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="700">' + escHtml(res.grade) + '</text>',
       '  <text x="48" y="128" fill="' + accent + '" font-family="monospace" font-size="14" font-weight="700">' + escHtml(statusTxt) + '</text>',
-      '  <text x="48" y="160" fill="#9ca3af" font-family="monospace" font-size="12">Servers: ' + Number(res.serverCount) + '  |  Engine: Gate v1.3.1 (12 Rules · F1=100%)</text>',
+      '  <text x="48" y="160" fill="#9ca3af" font-family="monospace" font-size="12">Servers: ' + Number(res.serverCount) + '  |  Engine: Gate v1.3.2 (12 Rules · F1=100%)</text>',
       '  <text x="48" y="186" fill="#6b7280" font-family="monospace" font-size="11">Audited Locally: ' + escHtml(ts) + '  |  https://argonmesh.com/index/#mcp-auditor</text>',
       '  <rect x="576" y="48" width="136" height="136" rx="12" fill="rgba(16,185,129,0.08)" stroke="' + accent + '" stroke-width="2"/>',
       '  <text x="644" y="114" text-anchor="middle" fill="' + accent + '" font-family="monospace" font-size="40" font-weight="700">' + Number(res.score) + '</text>',

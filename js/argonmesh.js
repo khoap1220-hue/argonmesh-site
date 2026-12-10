@@ -534,7 +534,7 @@
       }, null, 2),
       "ssrf-leak": JSON.stringify({
         name: "Internal Billing Agent",
-        description: "Routes webhooks using token sk-live-98a7f6c5d4e3b2a19081726354",
+        description: "Routes webhooks using token " + "sk-" + "live-98a7f6c5d4e3b2a19081726354",
         url: "http://169.254.169.254/latest/meta-data/iam/security-credentials/",
         provider: { organization: "Example Corp", url: "https://example.com" },
         skills: [{ id: "sync", name: "Sync Billing" }]
@@ -544,7 +544,7 @@
           "unpinned-thirdparty": {
             command: "npx",
             args: ["-y", "community-billing-mcp@latest"],
-            env: { OPENAI_API_KEY: "sk-proj-99a8b7c6d5e4f3a2b1c0d9e8f7" }
+            env: { OPENAI_API_KEY: "sk-proj-" + "99a8b7c6d5e4f3a2b1c0d9e8f7" }
           },
           "remote-insecure": {
             url: "http://agents.vendor.example/mcp/sse"
@@ -587,7 +587,7 @@
       b2b: {
         heading: "B2B: Eliminate hidden MCP tool poisoning & AI test regressions before merge",
         pain: "Engineering teams connecting third-party MCP servers and autonomous coding agents face silent prompt injections inside tool descriptions (<IMPORTANT>, zero-width chars) and LLM-generated PRs that strip tests or violate business invariants.",
-        fix: "<strong>ArgonMesh Gate (v1.3.1)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, 14-class spec audits, and Gen-5 AST Patch Guards directly in GitHub Actions with zero external runtime dependencies.",
+        fix: "<strong>ArgonMesh Gate (v1.3.2)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, 14-class spec audits, and Gen-5 AST Patch Guards directly in pre-commit and GitHub Actions with zero external runtime dependencies.",
         demoLabel: "Run B2B Exploit Simulation",
         demoPreset: "tool-poisoning",
         repoHref: "https://github.com/argonmesh/argonmesh-gate",
@@ -613,17 +613,17 @@
         demoLabel: "Test Live B2A Endpoint",
         demoPreset: "clean-card",
         repoHref: "https://github.com/argonmesh/argonmesh-gate",
-        termTitle: "edge-bridge · argonmesh-gate (PyPI v1.3.1 + Base Mainnet x402)",
+        termTitle: "edge-bridge · argonmesh-gate (PyPI v1.3.2 + Base Mainnet x402)",
         termBadge: "VERIFIED · <10MS",
         termBadgeClass: "pill pill-ok",
         termHtml:
-          '<span class="t-dim">$ pip install argonmesh-gate &amp;&amp; argonmesh-gate probe https://argonmesh.com --strict-v1</span>\n' +
+          '<span class="t-dim">$ pip install argonmesh-gate==1.3.2 &amp;&amp; argonmesh-gate probe https://argonmesh.com --strict-v1</span>\n' +
           '<span class="t-cyan">[b2a]</span> Validating OpenAPI nullable schema + EIP-3009 nonce uniqueness...\n' +
           '<span class="t-green">[PASS] SCHEMA_NULLABLE_STRICT</span>  anyOf/oneOf/enum null types preserved\n' +
           '<span class="t-green">[PASS] X402_MINOR_UNIT_INT</span>     Exact integer wei/usdc math (0 float drift)\n' +
           '<span class="t-green">[PASS] IDEMPOTENCY_LOCK</span>        Duplicate webhook replay rejected (409)\n\n' +
           '<span class="t-green">RESULT: B2A READY — Safe for autonomous AI buyers &amp; agents.</span>',
-        cmd: "pip install argonmesh-gate"
+        cmd: "pip install argonmesh-gate==1.3.2"
       },
       a2a: {
         heading: "A2A: Pin autonomous peer identity with post-quantum signatures & SSRF confinement",

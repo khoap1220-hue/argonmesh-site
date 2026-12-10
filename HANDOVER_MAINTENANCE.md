@@ -10,5 +10,5 @@
 
 ```powershell
 $env:PYTHONDONTWRITEBYTECODE="1"
-python -B "y:\Fiverr Job Profile\scripts\a2a_work_remeasurement_engine.py" --sync --strict
+python -B scripts/a2a_work_remeasurement_engine.py --sync --strict
 ```

@@ -212,13 +212,13 @@
                 </div>
                 <div class="fix-block">
                   <span class="block-eyebrow">SHIPPED ARGONMESH PRODUCT</span>
-                  <p id="model-fix"><strong>ArgonMesh Gate (v1.3.1)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, <code>audit-mcp</code> JSONC config auditing, pure-Python Ed25519 + SLH-DSA verification, 14-class spec audits, and Gen-5 AST Patch Guards directly in GitHub Actions with zero external runtime dependencies.</p>
+                  <p id="model-fix"><strong>ArgonMesh Gate (v1.3.2)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, <code>audit-mcp</code> JSONC config auditing, pure-Python Ed25519 + SLH-DSA verification, 14-class spec audits, and Gen-5 AST Patch Guards directly in <code>pre-commit</code> and GitHub Actions with zero external runtime dependencies.</p>
                 </div>
               </div>
             </div>
             <div style="display:flex;gap:10px;flex-wrap:wrap;">
               <button type="button" class="btn btn-white" id="model-demo-btn" data-attack-preset="tool-poisoning">Run B2B Exploit Simulation</button>
-              <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="btn btn-outline" id="model-repo-link">View Product Source ↗</a>
+              <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="btn btn-outline" id="model-repo-link">⭐ Star argonmesh/argonmesh-gate ↗</a>
             </div>
           </div>
 
@@ -372,12 +372,12 @@
           <article class="product-col">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">PYPI + ACTION · v1.3.1</span>
-                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.3.1 ↗</a>
+                <span class="pill pill-ok">PYPI + ACTION · v1.3.2</span>
+                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.3.2 ↗</a>
               </div>
               <h3>ArgonMesh Gate</h3>
               <p>
-                GitHub Action and Python CLI enforcing A2A v1.0.1 conformance, <code>audit-mcp</code> JSON/JSONC config hardening (12 rules, 26-vector 100% F1 parity), RFC 8785 JCS, pure-Python Ed25519 + SLH-DSA-SHA2-128f verification, SARIF 2.1.0 upload, and SSRF confinement in CI.
+                GitHub Action, 5-line <code>pre-commit</code> hook, and Python CLI enforcing A2A v1.0.1 conformance, <code>audit-mcp</code> JSON/JSONC config hardening (12 rules, 26-vector 100% F1 parity), RFC 8785 JCS, pure-Python Ed25519 + SLH-DSA-SHA2-128f verification, <code>$GITHUB_STEP_SUMMARY</code> PR tables, SARIF 2.1.0 upload, and SSRF confinement in CI.
               </p>
             </div>
             <div class="code-snippet">
@@ -401,9 +401,9 @@
               </p>
             </div>
             <div class="code-snippet">
-              <pre>pip install argonmesh-gate
+              <pre>pip install argonmesh-gate==1.3.2
 argonmesh-gate probe https://argonmesh.com --strict-v1</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate&#10;argonmesh-gate probe https://argonmesh.com --strict-v1">Copy Install Cmd</button>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.3.2&#10;argonmesh-gate probe https://argonmesh.com --strict-v1">Copy Install Cmd</button>
             </div>
           </article>
 
@@ -626,8 +626,11 @@ pytest -q</pre>
           </div>
 
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;">
-            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Also approved 4/4 consecutive PRs on <a href="https://github.com/datalayer/fasta2a/pull/72#pullrequestreview-6236192733" target="_blank" rel="noopener" style="color:var(--accent-signal);">datalayer/fasta2a (#69–#72) ↗</a> by @echarles.</span>
-            <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+ArgonMesh+Gate+%2F+MCP+Auditor+Experience" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Tried ArgonMesh? Leave a Public GitHub Review ↗</a>
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Empirical Research: <a href="https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm" target="_blank" rel="noopener" style="color:var(--accent-signal);">Why 56.0% of 505 Public MCP &amp; A2A Endpoints Land in Advisory (Supply-Chain &amp; CWE-347 Study) ↗</a></span>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.45);color:#38bdf8;">⭐ Star argonmesh/argonmesh-gate on GitHub ↗</a>
+              <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+ArgonMesh+Gate+%2F+MCP+Auditor+Experience" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Tried ArgonMesh? Leave a Public GitHub Review ↗</a>
+            </div>
           </div>
         </div>
       </div>
@@ -744,6 +747,6 @@ pytest -q</pre>
     </div>
   </div>
 
-  <script src="/js/argonmesh.js?v=7" defer></script>
+  <script src="/js/argonmesh.js?v=8" defer></script>
 </body>
 </html>

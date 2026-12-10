@@ -8,16 +8,19 @@
 > Security & Cryptography Trust Center: https://argonmesh.com/security/
 > Official GitHub Organization: https://github.com/argonmesh
 > Principal Architect Hub: https://khoaphan.dev
+> Empirical Supply-Chain & CWE-347 Research (505 Public MCP & A2A Endpoints): https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm
 > Live Edge RPC & Verification Engine: https://a2a-live-node.khoap1220.workers.dev
 > Operating Charter: 100% Asynchronous Written-First Engineering (GitHub Issues/PRs, OpenAPI/A2A Specs, Cryptographic Proofs — Zero Synchronous Meetings)
 
 ## Core Infrastructure Products
 
-1. **ArgonMesh Gate (`v1.3.1` — A2A v1.0.1 & MCP Security / Conformance Scanner)**
+1. **ArgonMesh Gate (`v1.3.2` — A2A v1.0.1 & MCP Security / Conformance Scanner)**
    - Web Console: https://argonmesh.com/#workbench
-   - Live PyPI CLI (`pip install argonmesh-gate` · `v1.3.1`): `argonmesh-gate probe https://argonmesh.com --strict-v1` / `argonmesh-gate audit-mcp ./mcp.json`
+   - 5-Second Zero-Upload Browser `mcp.json` Auditor: https://argonmesh.com/index/#mcp-auditor
+   - Live PyPI CLI (`pip install argonmesh-gate==1.3.2` · `v1.3.2`): `argonmesh-gate scan-repo` / `argonmesh-gate probe https://argonmesh.com --strict-v1` / `argonmesh-gate audit-mcp ./mcp.json`
+   - 5-Line `.pre-commit-config.yaml` Hook (`rev: v1.3.2`, `id: argonmesh-gate-mcp` / `argonmesh-gate-auto`): https://github.com/argonmesh/argonmesh-gate
+   - Official GitHub Action (`uses: argonmesh/argonmesh-gate@v1`, `target: .`, auto-renders `$GITHUB_STEP_SUMMARY` PR table + SARIF 2.1.0): https://github.com/argonmesh/argonmesh-gate
    - Live Edge API: `POST https://a2a-live-node.khoap1220.workers.dev/iq/probe-live` (`{"url": "https://<domain>/.well-known/agent-card.json", "rpcProbe": true}`)
-   - Official GitHub Action (`uses: argonmesh/argonmesh-gate@v1`): https://github.com/argonmesh/argonmesh-gate
    - Companion Cryptographic & MCP Guard CLI (`pip install argonmesh-mcp-guard` · `v1.0.0` · CLI `mcp-tool-guard`): https://github.com/khoap1220-hue/mcp-tool-guard (NIST FIPS 205 `SLH-DSA-SHA2-128f` + `Ed25519` hybrid JWS pinning via `mcp-tool-guard pqc-sign-card`, 5-layer MCP tool-poisoning defense via `mcp-tool-guard scan-local ./mcp.json`, SSRF public-HTTPS confinement)
    - Self-Hosted Runtime Firewall Proxy (`ghcr.io/argonmesh/argonmesh-proxy:latest` · `v1.0.1`): https://github.com/argonmesh/argonmesh-proxy
    - Anthropic Official MCP Registry Benchmark Server: `io.github.khoap1220-hue/a2a-iq-mcp`
@@ -32,6 +35,11 @@
 3. **ArgonMesh Protocol Lab (Embedded GitHub-Native Protocol Engineering)**
    - Track Record: 51+ merged external OSS PRs across Rust, Go, TypeScript, and Python (Taskade MCP #179, Datalayer FastA2A #72, Hybro AI 6/6 merged, Sakana AI ShinkaEvolve, a2acards, Softeria), and 12 Official Anthropic MCP Registry servers.
    - Written Scope & Partnership Intake (`24/7` D1-persisted): `POST https://a2a-live-node.khoap1220.workers.dev/signals/rfq` or https://argonmesh.com/#intake
+
+## Empirical Research & Benchmarks
+
+- Why 56.0% of 505 Public MCP & A2A Endpoints Land in Advisory — An Empirical Supply-Chain & CWE-347 Study: https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm
+- Open Deterministic Rubric v2.0.0 (`0` Pay-to-Score): https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md
 
 ## Machine-Readable Discovery Endpoints
 
