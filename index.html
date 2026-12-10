@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/argonmesh.css?v=5">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -56,26 +56,26 @@
             ArgonMesh protects <strong>B2B</strong> engineering pipelines from poisoned MCP tools, turns enterprise APIs into resilient <strong>B2A</strong> machine-callable endpoints, and pins <strong>A2A</strong> agent networks with post-quantum cryptography — verified live in CI in under 60 seconds.
           </p>
           <div class="hero-cta-row">
-            <a href="/exchange/" class="btn btn-white">Open Verified Exchange</a>
+            <a href="/index/#mcp-auditor" class="btn btn-white">Audit mcp.json (5-Sec Local)</a>
             <button type="button" class="btn btn-danger-outline" data-attack-preset="tool-poisoning">Simulate Real Exploit</button>
-            <a href="https://github.com/argonmesh" target="_blank" rel="noopener" class="btn btn-outline">GitHub · @argonmesh</a>
+            <a href="/index/" class="btn btn-outline">Security Index (437 Audited)</a>
           </div>
           <div class="hero-meta-strip" aria-label="Verified Production Telemetry">
+            <div>
+              <div class="meta-stat-val">437</div>
+              <div class="meta-stat-label">Audited MCP &amp; A2A Nodes</div>
+            </div>
+            <div>
+              <div class="meta-stat-val">54+</div>
+              <div class="meta-stat-label">Merged Upstream PRs</div>
+            </div>
             <div>
               <div class="meta-stat-val">12/12</div>
               <div class="meta-stat-label">Anthropic Registry MCPs</div>
             </div>
             <div>
-              <div class="meta-stat-val">760+</div>
-              <div class="meta-stat-label">Verified Installs</div>
-            </div>
-            <div>
-              <div class="meta-stat-val">48+</div>
-              <div class="meta-stat-label">Merged Upstream PRs</div>
-            </div>
-            <div>
-              <div class="meta-stat-val" id="metric-peers">14+</div>
-              <div class="meta-stat-label">Signed A2A Peers</div>
+              <div class="meta-stat-val" id="metric-peers">15</div>
+              <div class="meta-stat-label">Live A2A Peers</div>
             </div>
           </div>
         </div>
@@ -151,6 +151,104 @@
             </div>
           </div>
         </div>
+
+        <!-- Verbatim Public Maintainer & Security Reviews (100% Verifiable GitHub Permalinks) -->
+        <div id="reviews" style="margin-top:44px;">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="section-kicker">Verbatim Public Engineering Reviews · 100% Independently Verifiable</div>
+              <h2 class="section-title" style="font-size:1.65rem;">What upstream maintainers wrote in public PR reviews</h2>
+            </div>
+            <p class="section-desc">
+              Zero fabricated testimonials. Every quote below is reproduced verbatim from public GitHub Pull Request reviews and merges — click any permalink to verify directly on GitHub.
+            </p>
+          </div>
+
+          <div class="review-grid" aria-label="Verbatim public GitHub maintainer reviews">
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Verified the CLI locally (clean install, full a2a-audit/a2a-sca subcommand set); the cross-SDK JCS divergence detection and lockfile CVE scanning fill a real gap in the Security section.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@ai-boost</div>
+                  <div class="review-role">Owner · ai-boost/awesome-a2a (#310 &amp; #314)</div>
+                </div>
+                <a href="https://github.com/ai-boost/awesome-a2a/pull/310#issuecomment-7406560720" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM. Extracting <code>_run_fenced_deletion</code> keeps normal and stale-deletion recovery on one canonical sequence while preserving <code>room_files</code> module boundaries... failing closed when unbound, and keeping the epoch tombstone intact.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">Core Maintainer · Hybro AI (6/6 PRs Approved)</div>
+                </div>
+                <a href="https://github.com/hybroai/hybro/pull/324#pullrequestreview-6232575385" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “It's our first external connector and it's really solid: clean token handling (header only, redacted from errors), no new dependencies, and thorough tests... Unit tests (31/31) and CI are green... Thanks for the quick and thorough fix!”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@AlexRastello</div>
+                  <div class="review-role">Maintainer · getrunbase/runbase (#145)</div>
+                </div>
+                <a href="https://github.com/getrunbase/runbase/pull/145#issuecomment-7256081789" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thank you for this starter, it is clear and easy to follow.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@johnxie</div>
+                  <div class="review-role">Co-Founder &amp; CEO · Taskade (integrations#68 &amp; mcp#179)</div>
+                </div>
+                <a href="https://github.com/taskade/integrations/pull/68#issuecomment-7543889251" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thanks a lot for picking this up so quickly! I went through the description and it covers our case from #861 exactly: opt-in via flag or env var, rejection before any Graph call... and no parameter values in logs or responses.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@SwDevOp72 &amp; @eirikb</div>
+                  <div class="review-role">Softeria/ms-365-mcp-server (#868 Merged)</div>
+                </div>
+                <a href="https://github.com/Softeria/ms-365-mcp-server/pull/868#issuecomment-7273210874" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM — correct generalization of the option-terminator rejection across CLI-backed adapters, with matching constructor guards and tests.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">hybroai/a2a-adapter (#113 &amp; #115 Security Guards)</div>
+                </div>
+                <a href="https://github.com/hybroai/a2a-adapter/pull/113#pullrequestreview-6186588787" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;">
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Also approved 4/4 consecutive PRs on <a href="https://github.com/datalayer/fasta2a/pull/72#pullrequestreview-6236192733" target="_blank" rel="noopener" style="color:var(--accent-signal);">datalayer/fasta2a (#69–#72) ↗</a> by @echarles.</span>
+            <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+ArgonMesh+Gate+%2F+MCP+Auditor+Experience" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Tried ArgonMesh? Leave a Public GitHub Review ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -210,7 +308,7 @@
                 </div>
                 <div class="fix-block">
                   <span class="block-eyebrow">SHIPPED ARGONMESH PRODUCT</span>
-                  <p id="model-fix"><strong>ArgonMesh Gate (v1.0.0)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, 14-class spec audits, and Gen-5 AST Patch Guards directly in GitHub Actions with zero external runtime dependencies.</p>
+                  <p id="model-fix"><strong>ArgonMesh Gate (v1.2.0)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, pure-Python Ed25519 + SLH-DSA verification, 14-class spec audits, and Gen-5 AST Patch Guards directly in GitHub Actions with zero external runtime dependencies.</p>
                 </div>
               </div>
             </div>
@@ -241,6 +339,104 @@
               <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);" id="model-install-cmd">uses: argonmesh/argonmesh-gate@v1</span>
               <button type="button" class="preset-chip copy-cmd-btn" id="model-copy-btn" data-copy="uses: argonmesh/argonmesh-gate@v1">Copy Config</button>
             </div>
+          </div>
+        </div>
+
+        <!-- Verbatim Public Maintainer & Security Reviews (100% Verifiable GitHub Permalinks) -->
+        <div id="reviews" style="margin-top:44px;">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="section-kicker">Verbatim Public Engineering Reviews · 100% Independently Verifiable</div>
+              <h2 class="section-title" style="font-size:1.65rem;">What upstream maintainers wrote in public PR reviews</h2>
+            </div>
+            <p class="section-desc">
+              Zero fabricated testimonials. Every quote below is reproduced verbatim from public GitHub Pull Request reviews and merges — click any permalink to verify directly on GitHub.
+            </p>
+          </div>
+
+          <div class="review-grid" aria-label="Verbatim public GitHub maintainer reviews">
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Verified the CLI locally (clean install, full a2a-audit/a2a-sca subcommand set); the cross-SDK JCS divergence detection and lockfile CVE scanning fill a real gap in the Security section.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@ai-boost</div>
+                  <div class="review-role">Owner · ai-boost/awesome-a2a (#310 &amp; #314)</div>
+                </div>
+                <a href="https://github.com/ai-boost/awesome-a2a/pull/310#issuecomment-7406560720" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM. Extracting <code>_run_fenced_deletion</code> keeps normal and stale-deletion recovery on one canonical sequence while preserving <code>room_files</code> module boundaries... failing closed when unbound, and keeping the epoch tombstone intact.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">Core Maintainer · Hybro AI (6/6 PRs Approved)</div>
+                </div>
+                <a href="https://github.com/hybroai/hybro/pull/324#pullrequestreview-6232575385" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “It's our first external connector and it's really solid: clean token handling (header only, redacted from errors), no new dependencies, and thorough tests... Unit tests (31/31) and CI are green... Thanks for the quick and thorough fix!”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@AlexRastello</div>
+                  <div class="review-role">Maintainer · getrunbase/runbase (#145)</div>
+                </div>
+                <a href="https://github.com/getrunbase/runbase/pull/145#issuecomment-7256081789" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thank you for this starter, it is clear and easy to follow.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@johnxie</div>
+                  <div class="review-role">Co-Founder &amp; CEO · Taskade (integrations#68 &amp; mcp#179)</div>
+                </div>
+                <a href="https://github.com/taskade/integrations/pull/68#issuecomment-7543889251" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thanks a lot for picking this up so quickly! I went through the description and it covers our case from #861 exactly: opt-in via flag or env var, rejection before any Graph call... and no parameter values in logs or responses.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@SwDevOp72 &amp; @eirikb</div>
+                  <div class="review-role">Softeria/ms-365-mcp-server (#868 Merged)</div>
+                </div>
+                <a href="https://github.com/Softeria/ms-365-mcp-server/pull/868#issuecomment-7273210874" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM — correct generalization of the option-terminator rejection across CLI-backed adapters, with matching constructor guards and tests.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">hybroai/a2a-adapter (#113 &amp; #115 Security Guards)</div>
+                </div>
+                <a href="https://github.com/hybroai/a2a-adapter/pull/113#pullrequestreview-6186588787" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;">
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Also approved 4/4 consecutive PRs on <a href="https://github.com/datalayer/fasta2a/pull/72#pullrequestreview-6236192733" target="_blank" rel="noopener" style="color:var(--accent-signal);">datalayer/fasta2a (#69–#72) ↗</a> by @echarles.</span>
+            <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+ArgonMesh+Gate+%2F+MCP+Auditor+Experience" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Tried ArgonMesh? Leave a Public GitHub Review ↗</a>
           </div>
         </div>
       </div>
@@ -348,6 +544,104 @@
             </div>
           </div>
         </div>
+
+        <!-- Verbatim Public Maintainer & Security Reviews (100% Verifiable GitHub Permalinks) -->
+        <div id="reviews" style="margin-top:44px;">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="section-kicker">Verbatim Public Engineering Reviews · 100% Independently Verifiable</div>
+              <h2 class="section-title" style="font-size:1.65rem;">What upstream maintainers wrote in public PR reviews</h2>
+            </div>
+            <p class="section-desc">
+              Zero fabricated testimonials. Every quote below is reproduced verbatim from public GitHub Pull Request reviews and merges — click any permalink to verify directly on GitHub.
+            </p>
+          </div>
+
+          <div class="review-grid" aria-label="Verbatim public GitHub maintainer reviews">
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Verified the CLI locally (clean install, full a2a-audit/a2a-sca subcommand set); the cross-SDK JCS divergence detection and lockfile CVE scanning fill a real gap in the Security section.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@ai-boost</div>
+                  <div class="review-role">Owner · ai-boost/awesome-a2a (#310 &amp; #314)</div>
+                </div>
+                <a href="https://github.com/ai-boost/awesome-a2a/pull/310#issuecomment-7406560720" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM. Extracting <code>_run_fenced_deletion</code> keeps normal and stale-deletion recovery on one canonical sequence while preserving <code>room_files</code> module boundaries... failing closed when unbound, and keeping the epoch tombstone intact.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">Core Maintainer · Hybro AI (6/6 PRs Approved)</div>
+                </div>
+                <a href="https://github.com/hybroai/hybro/pull/324#pullrequestreview-6232575385" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “It's our first external connector and it's really solid: clean token handling (header only, redacted from errors), no new dependencies, and thorough tests... Unit tests (31/31) and CI are green... Thanks for the quick and thorough fix!”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@AlexRastello</div>
+                  <div class="review-role">Maintainer · getrunbase/runbase (#145)</div>
+                </div>
+                <a href="https://github.com/getrunbase/runbase/pull/145#issuecomment-7256081789" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thank you for this starter, it is clear and easy to follow.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@johnxie</div>
+                  <div class="review-role">Co-Founder &amp; CEO · Taskade (integrations#68 &amp; mcp#179)</div>
+                </div>
+                <a href="https://github.com/taskade/integrations/pull/68#issuecomment-7543889251" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thanks a lot for picking this up so quickly! I went through the description and it covers our case from #861 exactly: opt-in via flag or env var, rejection before any Graph call... and no parameter values in logs or responses.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@SwDevOp72 &amp; @eirikb</div>
+                  <div class="review-role">Softeria/ms-365-mcp-server (#868 Merged)</div>
+                </div>
+                <a href="https://github.com/Softeria/ms-365-mcp-server/pull/868#issuecomment-7273210874" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM — correct generalization of the option-terminator rejection across CLI-backed adapters, with matching constructor guards and tests.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">hybroai/a2a-adapter (#113 &amp; #115 Security Guards)</div>
+                </div>
+                <a href="https://github.com/hybroai/a2a-adapter/pull/113#pullrequestreview-6186588787" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;">
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Also approved 4/4 consecutive PRs on <a href="https://github.com/datalayer/fasta2a/pull/72#pullrequestreview-6236192733" target="_blank" rel="noopener" style="color:var(--accent-signal);">datalayer/fasta2a (#69–#72) ↗</a> by @echarles.</span>
+            <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+ArgonMesh+Gate+%2F+MCP+Auditor+Experience" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Tried ArgonMesh? Leave a Public GitHub Review ↗</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -368,12 +662,12 @@
           <article class="product-col">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">B2B + A2A · v1.1.1</span>
-                <a href="https://github.com/argonmesh/argonmesh-gate/releases/tag/v1.1.1" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.1.1 ↗</a>
+                <span class="pill pill-ok">B2B + A2A · v1.2.0</span>
+                <a href="https://github.com/argonmesh/argonmesh-gate/releases/tag/v1.2.0" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.2.0 ↗</a>
               </div>
               <h3>ArgonMesh Gate</h3>
               <p>
-                GitHub Action and Python CLI enforcing A2A v1.0.1 conformance, RFC 8785 JCS canonicalization, hybrid Ed25519 + SLH-DSA-SHA2-128f verification, and SSRF confinement in CI.
+                GitHub Action and Python CLI enforcing A2A v1.0.1 conformance, RFC 8785 JCS canonicalization, pure-Python Ed25519 + SLH-DSA-SHA2-128f cryptographic verification, SARIF 2.1.0 upload, and SSRF confinement in CI.
               </p>
             </div>
             <div class="code-snippet">
@@ -389,17 +683,17 @@
             <div>
               <div class="product-head">
                 <span class="pill pill-ok">B2A · 12/12 LIVE</span>
-                <a href="https://github.com/argonmesh" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">@argonmesh ↗</a>
+                <a href="/index/#mcp-auditor" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">5-Sec Web Auditor ↗</a>
               </div>
-              <h3>MCP Registry &amp; x402 Suite</h3>
+              <h3>MCP Config Guard &amp; Registry Suite</h3>
               <p>
-                12 production servers published on the Official Anthropic MCP Registry (760+ verified installs) covering tool-poisoning guards, MCP↔A2A JSON-RPC bridges, and Base Mainnet x402 replay protection.
+                Zero-upload browser <code>mcp.json</code> auditor + 12 MCP servers published on the Official Anthropic MCP Registry covering tool-poisoning guards, MCP↔A2A JSON-RPC bridges, and Base Mainnet x402 replay protection.
               </p>
             </div>
             <div class="code-snippet">
-              <pre>pip install mcp-tool-guard
+              <pre>pip install "git+https://github.com/khoap1220-hue/mcp-tool-guard.git"
 npx -y a2a-x402-guard-mcp</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install mcp-tool-guard&#10;npx -y a2a-x402-guard-mcp">Copy Install Cmd</button>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy='pip install "git+https://github.com/khoap1220-hue/mcp-tool-guard.git"&#10;npx -y a2a-x402-guard-mcp'>Copy Install Cmd</button>
             </div>
           </article>
 
@@ -463,7 +757,7 @@ pytest -q</pre>
         <div class="proof-grid">
           <div class="proof-table-wrap">
             <div class="panel-subbar">
-              <h3>Verified Production Patches (48+ Merged Upstream)</h3>
+              <h3>Verified Production Patches (54+ Merged Upstream)</h3>
               <a href="https://github.com/khoap1220-hue" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">GitHub History ↗</a>
             </div>
             <table class="proof-table">
@@ -526,6 +820,104 @@ pytest -q</pre>
                 <div class="mono" style="font-size:0.72rem;color:var(--text-secondary);">https://a2a-live-node.khoap1220.workers.dev</div>
               </li>
             </ul>
+          </div>
+        </div>
+
+        <!-- Verbatim Public Maintainer & Security Reviews (100% Verifiable GitHub Permalinks) -->
+        <div id="reviews" style="margin-top:44px;">
+          <div class="section-head" style="margin-bottom:0;">
+            <div>
+              <div class="section-kicker">Verbatim Public Engineering Reviews · 100% Independently Verifiable</div>
+              <h2 class="section-title" style="font-size:1.65rem;">What upstream maintainers wrote in public PR reviews</h2>
+            </div>
+            <p class="section-desc">
+              Zero fabricated testimonials. Every quote below is reproduced verbatim from public GitHub Pull Request reviews and merges — click any permalink to verify directly on GitHub.
+            </p>
+          </div>
+
+          <div class="review-grid" aria-label="Verbatim public GitHub maintainer reviews">
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Verified the CLI locally (clean install, full a2a-audit/a2a-sca subcommand set); the cross-SDK JCS divergence detection and lockfile CVE scanning fill a real gap in the Security section.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@ai-boost</div>
+                  <div class="review-role">Owner · ai-boost/awesome-a2a (#310 &amp; #314)</div>
+                </div>
+                <a href="https://github.com/ai-boost/awesome-a2a/pull/310#issuecomment-7406560720" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM. Extracting <code>_run_fenced_deletion</code> keeps normal and stale-deletion recovery on one canonical sequence while preserving <code>room_files</code> module boundaries... failing closed when unbound, and keeping the epoch tombstone intact.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">Core Maintainer · Hybro AI (6/6 PRs Approved)</div>
+                </div>
+                <a href="https://github.com/hybroai/hybro/pull/324#pullrequestreview-6232575385" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “It's our first external connector and it's really solid: clean token handling (header only, redacted from errors), no new dependencies, and thorough tests... Unit tests (31/31) and CI are green... Thanks for the quick and thorough fix!”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@AlexRastello</div>
+                  <div class="review-role">Maintainer · getrunbase/runbase (#145)</div>
+                </div>
+                <a href="https://github.com/getrunbase/runbase/pull/145#issuecomment-7256081789" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thank you for this starter, it is clear and easy to follow.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@johnxie</div>
+                  <div class="review-role">Co-Founder &amp; CEO · Taskade (integrations#68 &amp; mcp#179)</div>
+                </div>
+                <a href="https://github.com/taskade/integrations/pull/68#issuecomment-7543889251" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “Thanks a lot for picking this up so quickly! I went through the description and it covers our case from #861 exactly: opt-in via flag or env var, rejection before any Graph call... and no parameter values in logs or responses.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@SwDevOp72 &amp; @eirikb</div>
+                  <div class="review-role">Softeria/ms-365-mcp-server (#868 Merged)</div>
+                </div>
+                <a href="https://github.com/Softeria/ms-365-mcp-server/pull/868#issuecomment-7273210874" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <blockquote class="review-quote">
+                “LGTM — correct generalization of the option-terminator rejection across CLI-backed adapters, with matching constructor guards and tests.”
+              </blockquote>
+              <div class="review-meta">
+                <div>
+                  <div class="review-author">@kevinlu310</div>
+                  <div class="review-role">hybroai/a2a-adapter (#113 &amp; #115 Security Guards)</div>
+                </div>
+                <a href="https://github.com/hybroai/a2a-adapter/pull/113#pullrequestreview-6186588787" target="_blank" rel="noopener" class="mono" style="color:var(--accent-signal);white-space:nowrap;">Verify ↗</a>
+              </div>
+            </article>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-top:16px;">
+            <span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">Also approved 4/4 consecutive PRs on <a href="https://github.com/datalayer/fasta2a/pull/72#pullrequestreview-6236192733" target="_blank" rel="noopener" style="color:var(--accent-signal);">datalayer/fasta2a (#69–#72) ↗</a> by @echarles.</span>
+            <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+ArgonMesh+Gate+%2F+MCP+Auditor+Experience" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Tried ArgonMesh? Leave a Public GitHub Review ↗</a>
           </div>
         </div>
       </div>

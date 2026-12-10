@@ -1284,9 +1284,130 @@ code, pre, .mono {
   display: block;
 }
 
+/* Verified Public Maintainer Reviews & Client-Side MCP Config Auditor */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  background: var(--bg-panel);
+  overflow: hidden;
+  margin-top: 28px;
+}
+
+.review-card {
+  padding: 24px;
+  border-right: 1px solid var(--border-hairline);
+  border-bottom: 1px solid var(--border-hairline);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.review-card:nth-child(3n) {
+  border-right: none;
+}
+
+.review-card:nth-last-child(-n+3) {
+  border-bottom: none;
+}
+
+.review-quote {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.62;
+  color: var(--text-primary);
+}
+
+.review-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-hairline);
+  font-size: 0.75rem;
+}
+
+.review-author {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.review-role {
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  color: var(--text-secondary);
+}
+
+.mcp-auditor-shell {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  background: var(--bg-panel);
+  overflow: hidden;
+}
+
+.mcp-auditor-pane {
+  padding: 24px;
+}
+
+.mcp-auditor-pane + .mcp-auditor-pane {
+  border-left: 1px solid var(--border-hairline);
+  background: var(--bg-terminal);
+}
+
+.finding-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 14px 0;
+  max-height: 250px;
+  overflow-y: auto;
+}
+
+.finding-row {
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-hairline);
+  background: rgba(15, 18, 24, 0.9);
+  font-size: 0.8rem;
+}
+
+.finding-row.sev-critical {
+  border-color: rgba(244, 63, 94, 0.48);
+  background: rgba(244, 63, 94, 0.07);
+}
+
+.finding-row.sev-high {
+  border-color: rgba(245, 158, 11, 0.45);
+  background: rgba(245, 158, 11, 0.07);
+}
+
+.finding-row.sev-medium {
+  border-color: rgba(56, 189, 248, 0.35);
+  background: rgba(56, 189, 248, 0.06);
+}
+
 @media (max-width: 1040px) {
-  .hero-layout, .model-stage, .workbench-shell, .proof-grid, .intake-grid {
+  .hero-layout, .model-stage, .workbench-shell, .proof-grid, .intake-grid, .mcp-auditor-shell {
     grid-template-columns: 1fr;
+  }
+  .mcp-auditor-pane + .mcp-auditor-pane {
+    border-left: none;
+    border-top: 1px solid var(--border-hairline);
+  }
+  .review-grid {
+    grid-template-columns: 1fr;
+  }
+  .review-card {
+    border-right: none;
+    border-bottom: 1px solid var(--border-hairline);
+  }
+  .review-card:last-child {
+    border-bottom: none;
   }
   .model-narrative, .workbench-controls {
     border-right: none;

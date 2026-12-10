@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Global MCP &amp; A2A Security Index — ArgonMesh Open Deterministic Audits</title>
-  <meta name="description" content="Empirical, 100% passive read-only security index auditing 437 public Official Anthropic MCP Registry servers and live A2A AgentCards using ArgonMesh Open Deterministic Rubric v1.0.0.">
+  <meta name="description" content="Empirical, 100% passive read-only security index auditing 437 public Official Anthropic MCP Registry servers and live A2A AgentCards using ArgonMesh Open Deterministic Rubric v2.0.0, plus an instant zero-upload browser mcp.json auditor.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://argonmesh.com/index/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/argonmesh.css?v=5">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -30,8 +30,8 @@
         <a href="/security/">Security &amp; Trust</a>
       </nav>
       <div class="nav-actions">
-        <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" class="nav-pill">Open Rubric v1.0</a>
-        <a href="/#intake" class="nav-primary">Certify Stack</a>
+        <a href="#mcp-auditor" class="nav-pill">5-Sec mcp.json Auditor</a>
+        <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" class="nav-primary">Open Rubric v2.0</a>
       </div>
     </div>
   </header>
@@ -48,11 +48,12 @@
           Global MCP &amp; A2A <span>Security Index.</span>
         </h1>
         <p class="hero-lead">
-          Independent, deterministic supply-chain metadata audit across the <strong>Official Anthropic MCP Registry</strong> and live <strong>A2A v1.0.1</strong> peers. Every score is reproducible locally via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">Open Rubric v1.0.0 ↗</a> — reaching <strong>Verified A+</strong> is always 100% free.
+          Independent, deterministic supply-chain metadata audit across the <strong>Official Anthropic MCP Registry</strong> and live <strong>A2A v1.0.1</strong> peers. Every score is reproducible locally via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">Open Rubric v2.0.0 ↗</a> — tightened from community AppSec review so triple-miss manifests land in <strong>Advisory (254 / 58.1%)</strong> and <strong>Standard A / A+</strong> strictly require an actual artifact digest or signature.
         </p>
 
         <div class="filter-bar" style="margin-top:20px;gap:10px;" aria-label="Open-Source ArgonMesh Stack">
-          <a href="https://github.com/argonmesh/security-index" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">1. Security Index Repo (Daily Cron &amp; Rescan) ↗</a>
+          <a href="#mcp-auditor" class="preset-chip active" style="text-decoration:none;">0. Try 5-Sec Zero-Upload mcp.json Auditor ↓</a>
+          <a href="https://github.com/argonmesh/security-index" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">1. Security Index Repo (Rubric v2.0) ↗</a>
           <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">2. GitHub Marketplace · Gate v1.2.0 (SARIF) ↗</a>
           <a href="https://github.com/argonmesh/argonmesh-proxy" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">3. Runtime Proxy v1.0.0 (ghcr.io Public) ↗</a>
         </div>
@@ -94,9 +95,79 @@
             <div class="standard-note">Clean HTTPS; metadata/provenance gaps</div>
           </div>
           <div class="standard-cell">
-            <div class="standard-code">ADVISORY SIGNALS</div>
+            <div class="standard-code">ADVISORY SIGNALS (v2.0)</div>
             <div class="meta-stat-val" style="color:#fbbf24;" id="idx-stat-adv">--</div>
-            <div class="standard-note">Free self-remediation via Gate v1</div>
+            <div class="standard-note">Triple-miss provenance or critical gap</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instant 5-Second Client-Side mcp.json / claude_desktop_config.json Auditor -->
+    <section class="section" id="mcp-auditor">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">100% Local Browser Execution · 0 Bytes Sent To Any Server</div>
+            <h2 class="section-title">5-Second MCP Config Auditor &amp; Auto-Hardener</h2>
+          </div>
+          <p class="section-desc">
+            Paste your <code>claude_desktop_config.json</code>, <code>.cursor/mcp.json</code>, or VS Code <code>mcp.json</code> to catch plaintext API keys, unpinned <code>npx</code>/<code>uvx</code> runners, overprivileged filesystem/Docker mounts, and Trojan-Source bidi injections — and copy a hardened config in one click.
+          </p>
+        </div>
+
+        <div class="mcp-auditor-shell" aria-label="Client-side zero-upload MCP config auditor">
+          <div class="mcp-auditor-pane">
+            <div class="panel-header" style="margin-bottom:10px;">
+              <h3 class="panel-title" style="margin:0;">
+                <span>Input Config JSON</span>
+                <span class="pill pill-ok">0 NETWORK CALLS</span>
+              </h3>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" id="mcp-load-sample" class="preset-chip preset-danger">Load Vulnerable Sample</button>
+                <button type="button" id="mcp-load-clean" class="preset-chip">Load Hardened Sample</button>
+              </div>
+            </div>
+            <textarea
+              id="mcp-config-input"
+              class="textarea-field mono"
+              rows="14"
+              spellcheck="false"
+              aria-label="Paste claude_desktop_config.json or mcp.json"
+              placeholder='{"mcpServers": {"filesystem": {"command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem@0.6.2", "./workspace"]}}}'
+            ></textarea>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px;align-items:center;">
+              <button type="button" id="mcp-run-audit" class="btn btn-white">Run 5-Second Audit</button>
+              <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+MCP+Config+Auditor+Feedback" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Leave Public Review / Report Bug on GitHub ↗</a>
+            </div>
+            <p class="mono" style="font-size:0.71rem;color:var(--text-muted);margin:10px 0 0;">
+              Privacy Guarantee: Audited strictly in local JavaScript inside your browser tab (verify via DevTools Network tab — 0 outbound requests).
+            </p>
+          </div>
+
+          <div class="mcp-auditor-pane">
+            <div class="panel-header" style="margin-bottom:10px;">
+              <div>
+                <div class="mono" style="font-size:0.72rem;color:var(--text-secondary);" id="mcp-audit-meta">Ready · Paste any mcp.json or click Load Vulnerable Sample</div>
+                <h3 style="margin:4px 0 0;font-size:1.08rem;color:#ffffff;" id="mcp-audit-verdict">Awaiting Config Input</h3>
+              </div>
+              <span class="pill pill-info" id="mcp-audit-grade">-- / 100</span>
+            </div>
+
+            <div class="finding-list" id="mcp-audit-findings">
+              <div class="finding-row">
+                <span class="mono" style="color:var(--text-secondary);">Checks: Plaintext secret literals · Unpinned npx/uvx/github refs · Root/SSH/Docker mounts · Shell-exec flags · Cleartext HTTP / SSRF metadata IPs · Prompt injection &amp; Unicode bidi chars.</span>
+              </div>
+            </div>
+
+            <div class="panel-header" style="margin:12px 0 8px;">
+              <span class="mono" style="font-size:0.74rem;color:var(--accent-signal);">AUTO-HARDENED CONFIG OUTPUT</span>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <button type="button" id="mcp-copy-hardened" class="btn btn-white" style="padding:6px 12px;font-size:0.76rem;">Copy Hardened Config</button>
+                <button type="button" id="mcp-copy-badge" class="preset-chip">Copy Audit Badge</button>
+              </div>
+            </div>
+            <pre id="mcp-hardened-output" class="mono" style="white-space:pre-wrap;font-size:0.75rem;line-height:1.5;color:#cbd5e1;background:#050608;border:1px solid var(--border-hairline);border-radius:8px;padding:12px;max-height:215px;overflow-y:auto;margin:0;">{}</pre>
           </div>
         </div>
       </div>
@@ -262,6 +333,6 @@
     </div>
   </footer>
 
-  <script src="/js/index-board.js?v=6" defer></script>
+  <script src="/js/index-board.js?v=7" defer></script>
 </body>
 </html>

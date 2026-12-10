@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/argonmesh.css?v=5">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=6">
 </head>
 <body>
   <header class="site-header">
@@ -116,24 +116,24 @@
             </div>
             <div class="code-snippet">
               <pre>git clone https://github.com/argonmesh/security-index
-python scanner.py --output data/security-index.json</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="git clone https://github.com/argonmesh/security-index&#10;python scanner.py --output data/security-index.json">Copy Scanner Cmd</button>
+python3 -B scanner.py --out data/security-index.json</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="git clone https://github.com/argonmesh/security-index&#10;python3 -B scanner.py --out data/security-index.json">Copy Scanner Cmd</button>
             </div>
           </article>
 
           <article class="product-col" data-model-tags="b2b b2a a2a">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">B2B + B2A · PYPI + MCP</span>
+                <span class="pill pill-ok">B2B + B2A · CLI + WEB</span>
                 <a href="https://github.com/khoap1220-hue/mcp-tool-guard" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
               </div>
               <h3>mcp-tool-guard</h3>
-              <p>5-layer MCP tool-poisoning defense and cryptographic manifest signing CLI. Blocks hidden prompt injections, zero-width obfuscation, credential exfiltration directives, and pins Ed25519 + SLH-DSA-SHA2-128f signatures.</p>
+              <p>5-layer MCP tool-poisoning defense and cryptographic manifest signing CLI (plus zero-upload 5-second <a href="/index/#mcp-auditor" style="color:var(--accent-signal);">browser mcp.json auditor ↗</a>). Blocks hidden prompt injections, zero-width obfuscation, credential exfiltration directives, and pins Ed25519 + SLH-DSA-SHA2-128f signatures.</p>
             </div>
             <div class="code-snippet">
-              <pre>pip install mcp-tool-guard
+              <pre>pip install "git+https://github.com/khoap1220-hue/mcp-tool-guard.git"
 mcp-tool-guard audit ./mcp.json --strict</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install mcp-tool-guard&#10;mcp-tool-guard audit ./mcp.json --strict">Copy CLI</button>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy='pip install "git+https://github.com/khoap1220-hue/mcp-tool-guard.git"&#10;mcp-tool-guard audit ./mcp.json --strict'>Copy CLI</button>
             </div>
           </article>
 
@@ -164,7 +164,7 @@ pytest -q</pre>
             <div class="section-kicker">Official Anthropic MCP Registry · 12/12 Live</div>
             <h2 class="section-title">Published MCP Server Suite</h2>
           </div>
-          <p class="section-desc">All 12 servers are indexed live on <code>registry.modelcontextprotocol.io</code> with 760+ verified package installs across B2B, B2A, and A2A workflows.</p>
+          <p class="section-desc">All 12 servers are indexed live on <code>registry.modelcontextprotocol.io</code> alongside 437 audited MCP &amp; A2A endpoints on <a href="/index/" style="color:var(--accent-signal);">ArgonMesh Security Index (Rubric v2.0.0) ↗</a>.</p>
         </div>
 
         <div class="proof-table-wrap">
