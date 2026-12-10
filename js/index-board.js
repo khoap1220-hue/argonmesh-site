@@ -892,6 +892,56 @@
     };
   }
 
+  function buildMcpPrAuditMarkdown(res) {
+    const badgeColor = res.score >= 95 ? "10b981" : (res.score >= 80 ? "0ea5e9" : "f59e0b");
+    const lines = [
+      "### ArgonMesh MCP Config Security Audit (`0` Bytes Uploaded · 12 Deterministic Rules)",
+      "",
+      "[![ArgonMesh MCP Audit](https://img.shields.io/badge/ArgonMesh_MCP_Audit-" + res.score + "%2F100-" + badgeColor + "?style=flat-square)](https://argonmesh.com/index/#mcp-auditor)",
+      "",
+      "| Metric | Result |",
+      "| :--- | :--- |",
+      "| **Score & Grade** | **`" + res.score + "/100`** · `" + res.grade + "` |",
+      "| **Servers Audited** | `" + res.serverCount + "` |",
+      "| **Findings** | `" + res.critCount + "` Critical · `" + res.highCount + "` High · `" + res.medCount + "` Medium |",
+      "| **Reproduce in CI** | `argonmesh-gate audit-mcp .cursor/mcp.json --sarif-file mcp.sarif` |"
+    ];
+    if (res.findings && res.findings.length > 0) {
+      lines.push("", "| Severity | Rule | Target | Finding |", "| :---: | :--- | :--- | :--- |");
+      res.findings.slice(0, 12).forEach(function (f) {
+        const cleanDetail = String(f.detail || "").replace(/\|/g, "\\|").replace(/\n/g, " ");
+        lines.push("| `" + f.severity + "` | `" + f.code + "` | `" + f.target + "` | " + cleanDetail + " |");
+      });
+    } else {
+      lines.push("", "> PASS: `0` static supply-chain, secret-leak, or overprivileged-mount findings detected.");
+    }
+    lines.push("", "_Audited locally via [ArgonMesh 5-Second MCP Auditor](https://argonmesh.com/index/#mcp-auditor) · Open Source: `argonmesh/argonmesh-gate@v1`_");
+    return lines.join("\n");
+  }
+
+  function buildMcpSvgReceipt(res) {
+    const accent = res.score >= 95 ? "#10b981" : (res.score >= 80 ? "#38bdf8" : "#f59e0b");
+    const ts = new Date().toISOString().slice(0, 19).replace("T", " ") + " UTC";
+    const statusTxt = res.findings.length === 0
+      ? "PASS · 0 STATIC SUPPLY-CHAIN GAPS DETECTED"
+      : (res.critCount + " CRITICAL · " + res.highCount + " HIGH · " + res.medCount + " MEDIUM");
+    return [
+      '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="240" viewBox="0 0 760 240" role="img" aria-label="ArgonMesh MCP Security Audit Receipt">',
+      '  <rect width="760" height="240" rx="14" fill="#050608" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>',
+      '  <rect x="24" y="24" width="712" height="192" rx="10" fill="#0a0c10" stroke="rgba(255,255,255,0.09)"/>',
+      '  <text x="48" y="60" fill="#38bdf8" font-family="monospace" font-size="12" font-weight="700">ARGONMESH · ZERO-UPLOAD CLIENT-SIDE MCP SECURITY RECEIPT</text>',
+      '  <text x="48" y="98" fill="#f8fafc" font-family="sans-serif" font-size="24" font-weight="700">' + escHtml(res.grade) + '</text>',
+      '  <text x="48" y="128" fill="' + accent + '" font-family="monospace" font-size="14" font-weight="700">' + escHtml(statusTxt) + '</text>',
+      '  <text x="48" y="160" fill="#9ca3af" font-family="monospace" font-size="12">Servers: ' + Number(res.serverCount) + '  |  Engine: Gate v1.3.0 (12 Rules · 26/26 F1=100%)</text>',
+      '  <text x="48" y="186" fill="#6b7280" font-family="monospace" font-size="11">Audited Locally: ' + escHtml(ts) + '  |  https://argonmesh.com/index/#mcp-auditor</text>',
+      '  <rect x="576" y="48" width="136" height="136" rx="12" fill="rgba(16,185,129,0.08)" stroke="' + accent + '" stroke-width="2"/>',
+      '  <text x="644" y="114" text-anchor="middle" fill="' + accent + '" font-family="monospace" font-size="40" font-weight="700">' + Number(res.score) + '</text>',
+      '  <text x="644" y="142" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="12">/ 100</text>',
+      '  <text x="644" y="166" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="10">0 BYTES SENT</text>',
+      "</svg>"
+    ].join("\n");
+  }
+
   function initClientMcpAuditor() {
     const inputEl = document.getElementById("mcp-config-input");
     const runBtn = document.getElementById("mcp-run-audit");
@@ -903,14 +953,18 @@
     const findingsEl = document.getElementById("mcp-audit-findings");
     const hardenedEl = document.getElementById("mcp-hardened-output");
     const copyHardenedBtn = document.getElementById("mcp-copy-hardened");
+    const copyPrTableBtn = document.getElementById("mcp-copy-pr-table");
+    const downloadSvgBtn = document.getElementById("mcp-download-svg");
     const copyBadgeBtn = document.getElementById("mcp-copy-badge");
     if (!inputEl || !runBtn) return;
 
     let lastScore = 0;
+    let lastResult = null;
 
     function executeAudit() {
       const res = auditMcpConfigLocal(inputEl.value);
       if (!res.ok) {
+        lastResult = null;
         if (metaEl) metaEl.textContent = "Local parse error · 0 network requests (" + res.elapsedMs.toFixed(1) + " ms)";
         if (verdictEl) verdictEl.textContent = "Could Not Parse MCP Config";
         if (gradeEl) {
@@ -925,6 +979,7 @@
       }
 
       lastScore = res.score;
+      lastResult = res;
       if (metaEl) {
         metaEl.textContent = "Audited " + res.serverCount + " server(s) locally in " + res.elapsedMs.toFixed(1) + " ms · 0 bytes uploaded";
       }
@@ -986,13 +1041,39 @@
         });
       });
     }
+    if (copyPrTableBtn) {
+      copyPrTableBtn.addEventListener("click", function () {
+        if (!lastResult) return;
+        navigator.clipboard.writeText(buildMcpPrAuditMarkdown(lastResult)).then(function () {
+          copyPrTableBtn.textContent = "Copied PR Table!";
+          setTimeout(function () { copyPrTableBtn.textContent = "Copy PR Audit Table"; }, 1800);
+        });
+      });
+    }
+    if (downloadSvgBtn) {
+      downloadSvgBtn.addEventListener("click", function () {
+        if (!lastResult) return;
+        const svg = buildMcpSvgReceipt(lastResult);
+        const blob = new Blob([svg], { type: "image/svg+xml;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "argonmesh-mcp-audit-receipt-" + lastResult.score + ".svg";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        downloadSvgBtn.textContent = "Downloaded SVG!";
+        setTimeout(function () { downloadSvgBtn.textContent = "Download SVG Receipt"; }, 1800);
+      });
+    }
     if (copyBadgeBtn) {
       copyBadgeBtn.addEventListener("click", function () {
         const color = lastScore >= 95 ? "10b981" : (lastScore >= 80 ? "0ea5e9" : "f59e0b");
         const md = "[![MCP Config Audited by ArgonMesh](https://img.shields.io/badge/ArgonMesh_MCP_Audit-" + lastScore + "%2F100-" + color + "?style=flat-square)](https://argonmesh.com/index/#mcp-auditor)";
         navigator.clipboard.writeText(md).then(function () {
           copyBadgeBtn.textContent = "Copied Badge MD!";
-          setTimeout(function () { copyBadgeBtn.textContent = "Copy Audit Badge"; }, 1800);
+          setTimeout(function () { copyBadgeBtn.textContent = "Copy Badge"; }, 1800);
         });
       });
     }
