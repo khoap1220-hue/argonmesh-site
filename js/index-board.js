@@ -455,6 +455,129 @@
     2
   );
 
+  function stripJsoncCommentsAndCommas(text) {
+    let out = "";
+    let inStr = false;
+    let esc = false;
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (inStr) {
+        out += ch;
+        if (esc) { esc = false; }
+        else if (ch === "\\") { esc = true; }
+        else if (ch === '"') { inStr = false; }
+        continue;
+      }
+      if (ch === '"') { inStr = true; out += ch; continue; }
+      if (ch === "/" && i + 1 < text.length && text[i + 1] === "/") {
+        i += 2;
+        while (i < text.length && text[i] !== "\n" && text[i] !== "\r") i++;
+        if (i < text.length) out += text[i];
+        continue;
+      }
+      if (ch === "/" && i + 1 < text.length && text[i + 1] === "*") {
+        i += 2;
+        while (i + 1 < text.length && !(text[i] === "*" && text[i + 1] === "/")) i++;
+        i++;
+        continue;
+      }
+      out += ch;
+    }
+    // Strip trailing commas outside strings
+    let cleaned = "";
+    inStr = false;
+    esc = false;
+    for (let j = 0; j < out.length; j++) {
+      const ch = out[j];
+      if (inStr) {
+        cleaned += ch;
+        if (esc) { esc = false; }
+        else if (ch === "\\") { esc = true; }
+        else if (ch === '"') { inStr = false; }
+        continue;
+      }
+      if (ch === '"') { inStr = true; cleaned += ch; continue; }
+      if (ch === ",") {
+        let k = j + 1;
+        while (k < out.length && (out[k] === " " || out[k] === "\t" || out[k] === "\r" || out[k] === "\n")) k++;
+        if (k < out.length && (out[k] === "}" || out[k] === "]")) continue;
+      }
+      cleaned += ch;
+    }
+    return cleaned;
+  }
+
+  function hasConfusableMixedScript(val) {
+    return /[A-Za-z]/.test(val) && /[\u0400-\u04ff\u0370-\u03ff]/.test(val);
+  }
+
+  function isPrivateOrMetadataHost(host) {
+    const h = String(host || "").trim().toLowerCase().replace(/^\[|\]$/g, "").replace(/\.$/, "");
+    if (h === "169.254.169.254" || h === "metadata.google.internal" || h === "100.100.100.200" || h === "fd00:ec2::254") {
+      return { meta: true, priv: false };
+    }
+    if (/^169\.254\.\d+\.\d+$/.test(h)) return { meta: true, priv: false };
+    if (/^10\.\d+\.\d+\.\d+$/.test(h) || /^192\.168\.\d+\.\d+$/.test(h) || /^172\.(?:1[6-9]|2\d|3[0-1])\.\d+\.\d+$/.test(h)) {
+      return { meta: false, priv: true };
+    }
+    return { meta: false, priv: false };
+  }
+
+  function extractRunnerPackageTargets(args, dangerousMountRe) {
+    const flagsWithVal = { "--python": 1, "-p": 1, "--index-url": 1, "-i": 1, "--extra-index-url": 1, "--registry": 1, "--package": 1 };
+    const targets = [];
+    let seenPrimary = false;
+    for (let i = 0; i < args.length; i++) {
+      const a = args[i];
+      if (a === "--") break;
+      if (a === "--from") {
+        if (i + 1 < args.length) {
+          targets.push({ idx: i + 1, spec: args[i + 1] });
+          seenPrimary = true;
+          i++;
+        }
+        continue;
+      }
+      if (a === "--with") {
+        if (i + 1 < args.length) {
+          targets.push({ idx: i + 1, spec: args[i + 1] });
+          i++;
+        }
+        continue;
+      }
+      if (a.indexOf("--from=") === 0) {
+        const val = a.slice(a.indexOf("=") + 1);
+        if (val) {
+          targets.push({ idx: i, spec: val });
+          seenPrimary = true;
+        }
+        continue;
+      }
+      if (a.indexOf("--with=") === 0) {
+        const val = a.slice(a.indexOf("=") + 1);
+        if (val) targets.push({ idx: i, spec: val });
+        continue;
+      }
+      if (flagsWithVal[a]) { i++; continue; }
+      if (a.indexOf("-") === 0) continue;
+      if (!seenPrimary) {
+        seenPrimary = true;
+        if (!(/^(?:\.\/|\.\.\/|\/|~)/.test(a) || dangerousMountRe.test(a))) {
+          targets.push({ idx: i, spec: a });
+        }
+      }
+    }
+    return targets;
+  }
+
+  function isPinnedPackageSpec(spec) {
+    const low = String(spec || "").trim().toLowerCase();
+    if (!low) return true;
+    if (/@(?:latest|next|canary)$/.test(low)) return false;
+    if (/^(?:github:|git\+|https?:\/\/)/.test(low)) return /#[0-9a-f]{40}$/.test(low);
+    return /(?:@\d+\.\d+\.\d+|==\d+\.\d+\.\d+|#[0-9a-f]{40}$)/.test(low);
+  }
+
   function auditMcpConfigLocal(rawText) {
     const t0 = performance.now();
     const findings = [];
@@ -474,11 +597,12 @@
 
     let parsed;
     try {
-      parsed = JSON.parse(text.replace(/[\u202a-\u202e\u2066-\u2069\u200b-\u200f\ufeff]/g, ""));
+      const sanitized = stripJsoncCommentsAndCommas(text.replace(/[\u202a-\u202e\u2066-\u2069\u200b-\u200f\ufeff]/g, ""));
+      parsed = JSON.parse(sanitized);
     } catch (err) {
       return {
         ok: false,
-        error: "Invalid JSON: " + err.message,
+        error: "Invalid JSON/JSONC: " + err.message,
         elapsedMs: Math.max(0.1, performance.now() - t0)
       };
     }
@@ -498,11 +622,14 @@
     const hardened = JSON.parse(JSON.stringify(parsed));
     const hardenedRoot = hardened.mcpServers || hardened.servers;
 
-    const secretValRe = /(?:^sk-[A-Za-z0-9_-]{16,}|^(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|^AKIA[0-9A-Z]{16}|^xox[baprs]-[A-Za-z0-9-]{12,}|^Bearer\s+\S{12,}|-----BEGIN\s+(?:RSA\s+|EC\s+|OPENSSH\s+|PRIVATE\s+)?PRIVATE KEY-----)/;
-    const sensitiveKeyRe = /(?:API_?KEY|SECRET|TOKEN|PASSWORD|PRIVATE_?KEY|ACCESS_?KEY|AUTH)/i;
-    const placeholderRe = /^\$\{[A-Z0-9_]+\}$|^<[A-Z0-9_-]+>$|^REPLACE_ME$/i;
-    const dangerousMountRe = /^(?:\/|~\/?|~\/\.ssh|\/etc|\/root|\/var\/run\/docker\.sock|C:\\|C:\/|\/Users\/?$|\/home\/?$)|(?:\.ssh|\.aws|\.kube|\.gnupg|docker\.sock)/i;
-    const semverPinRe = /@\d+\.\d+\.\d+|==\d+\.\d+\.\d+|#[0-9a-f]{40}$/i;
+    const secretValRe = /(?:^sk-[A-Za-z0-9_-]{16,}|^(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|^github_pat_[A-Za-z0-9_]{20,}|^AKIA[0-9A-Z]{16}|^AIza[0-9A-Za-z_-]{30,}|^xox[baprs]-[A-Za-z0-9-]{12,}|^Bearer\s+[A-Za-z0-9._~+/=-]{12,}|-----BEGIN\s+(?:RSA\s+|EC\s+|OPENSSH\s+|PRIVATE\s+)?PRIVATE KEY-----)/;
+    const inlineSecretRe = /(?:\bsk-[A-Za-z0-9_-]{16,}|\b(?:ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{16,}|\bgithub_pat_[A-Za-z0-9_]{20,}|\bAKIA[0-9A-Z]{16}\b|\bAIza[0-9A-Za-z_-]{30,}|\bxox[baprs]-[A-Za-z0-9-]{12,}|-----BEGIN\s+(?:RSA\s+|EC\s+|OPENSSH\s+|PRIVATE\s+)?PRIVATE KEY-----)/;
+    const sensitiveKeyRe = /(?:API_?KEY|SECRET|TOKEN|PASSWORD|PASSWD|PRIVATE_?KEY|ACCESS_?KEY|AUTH|AUTHORIZATION|COOKIE|CREDENTIAL)/i;
+    const uriCredsRe = /^(?:https?|postgres(?:ql)?|mysql|mongodb(?:\+srv)?|redis|amqp):\/\/[^/\s:@]+:[^/\s@]+@/i;
+    const placeholderRe = /^(?:\$\{[A-Za-z0-9_.:-]+\}|\$[A-Z][A-Z0-9_]+|<[A-Za-z0-9_.-]+>|Bearer\s+\$\{[A-Za-z0-9_.:-]+\}|Bearer\s+\$[A-Z][A-Z0-9_]+|Bearer\s+<[A-Za-z0-9_.-]+>|REPLACE_ME|YOUR_[A-Z0-9_]+)$/i;
+    const dangerousMountRe = /^(?:\/|~\/?|~\/\.ssh|\$HOME\/?|\/etc(?:\/|$)|\/root(?:\/|$)|\/var\/run\/docker\.sock|\/\/\.\/pipe\/docker_engine|[A-Za-z]:\\$|[A-Za-z]:\/$|\/Users\/?$|\/home\/?$)|(?:\.ssh(?:$|\/|\\)|\.aws(?:$|\/|\\)|\.kube(?:$|\/|\\)|\.gnupg(?:$|\/|\\)|\/\.env$|\\\.env$|docker\.sock)/i;
+    const dockerMountFlagRe = /(?:^(?:-v|--volume)=?([^:\s]+):|^--mount=.*?\b(?:source|src)=([^,\s]+))/i;
+    const dangerousFlagRe = /^(?:--privileged|--allow-all|--no-sandbox|--network=host|--net=host|--pid=host|--cap-add=(?:ALL|SYS_ADMIN))$/i;
 
     const serverNames = Object.keys(serversRoot);
     serverNames.forEach(function (srvName) {
@@ -513,12 +640,27 @@
       const cmd = String(cfg.command || "").trim();
       const args = Array.isArray(cfg.args) ? cfg.args.map(String) : [];
       const env = (cfg.env && typeof cfg.env === "object") ? cfg.env : {};
+      const headers = (cfg.headers && typeof cfg.headers === "object") ? cfg.headers : {};
+      const remoteUrl = String(cfg.url || cfg.endpoint || "").trim();
+
+      // 0. Unicode confusable mixed-script homoglyph check
+      [[srvName, srvName], [srvName + ".command", cmd], [srvName + ".url", remoteUrl]].forEach(function (pair) {
+        if (pair[1] && hasConfusableMixedScript(pair[1])) {
+          findings.push({
+            severity: "HIGH",
+            code: "UNICODE_CONFUSABLE_HOMOGLYPH",
+            target: pair[0],
+            detail: "Mixed-script Unicode homoglyph detected in `" + pair[1] + "` (possible typosquatting/spoofing).",
+            fix: "Replace with pure-ASCII canonical server name, command, or domain."
+          });
+        }
+      });
 
       // 1. Plaintext secrets in env
       Object.keys(env).forEach(function (ek) {
         const ev = String(env[ek] === null || env[ek] === undefined ? "" : env[ek]).trim();
         if (!ev || placeholderRe.test(ev)) return;
-        if (secretValRe.test(ev) || (sensitiveKeyRe.test(ek) && ev.length >= 6)) {
+        if (secretValRe.test(ev) || uriCredsRe.test(ev) || (sensitiveKeyRe.test(ek) && ev.length >= 6)) {
           findings.push({
             severity: "CRITICAL",
             code: "SECRET_LITERAL_IN_ENV",
@@ -530,8 +672,27 @@
         }
       });
 
-      // 2. Shell execution or dangerous privilege flags
-      if (/^(?:sh|bash|zsh|cmd|cmd\.exe|powershell|pwsh)$/i.test(cmd)) {
+      // 2. Plaintext secrets in remote HTTP/SSE headers
+      Object.keys(headers).forEach(function (hk) {
+        const hv = String(headers[hk] === null || headers[hk] === undefined ? "" : headers[hk]).trim();
+        if (!hv || placeholderRe.test(hv)) return;
+        if (secretValRe.test(hv) || (sensitiveKeyRe.test(hk) && hv.length >= 6)) {
+          const envRef = hk.toUpperCase().replace(/[^A-Z0-9]+/g, "_").replace(/^_|_$/g, "") || "MCP_AUTH_TOKEN";
+          findings.push({
+            severity: "CRITICAL",
+            code: "SECRET_LITERAL_IN_HEADERS",
+            target: srvName + ".headers." + hk,
+            detail: "Plaintext auth credential hardcoded in remote MCP header (`" + hk + "`).",
+            fix: "Replaced with env-var reference in Hardened Output."
+          });
+          if (hCfg.headers) {
+            hCfg.headers[hk] = /^bearer\s+/i.test(hv) ? ("Bearer ${" + envRef + "}") : ("${" + envRef + "}");
+          }
+        }
+      });
+
+      // 3. Shell execution wrapper
+      if (/^(?:sh|bash|zsh|dash|fish|cmd|cmd\.exe|powershell|powershell\.exe|pwsh)$/i.test(cmd)) {
         findings.push({
           severity: "CRITICAL",
           code: "SHELL_INTERPRETER_EXECUTION",
@@ -542,34 +703,78 @@
         hCfg._securityNote = "BLOCKED: Remove shell wrapper `" + cmd + "` and invoke a pinned MCP binary directly.";
       }
 
-      // 3. Unpinned npx / uvx / bunx / floating github refs
-      const isEphemeralRunner = /^(?:npx|uvx|bunx|pnpx)$/i.test(cmd);
-      if (isEphemeralRunner) {
-        const pkgArgs = args.filter(function (a) { return a && a.indexOf("-") !== 0 && !dangerousMountRe.test(a) && a.indexOf("/") !== 0 && a.indexOf("./") !== 0; });
-        pkgArgs.forEach(function (pa, idx) {
-          const isFloating = /@latest$/i.test(pa) || /^github:/i.test(pa) || !semverPinRe.test(pa);
-          if (isFloating) {
+      // 4. Unpinned npx / uvx / bunx / pnpx / pipx runners
+      if (/^(?:npx|uvx|bunx|pnpx|pipx)$/i.test(cmd)) {
+        const pkgTargets = extractRunnerPackageTargets(args, dangerousMountRe);
+        pkgTargets.forEach(function (pt) {
+          if (hasConfusableMixedScript(pt.spec)) {
+            findings.push({
+              severity: "HIGH",
+              code: "UNICODE_CONFUSABLE_HOMOGLYPH",
+              target: srvName + ".args[" + pt.idx + "]",
+              detail: "Mixed-script Unicode homoglyph detected in package `" + pt.spec + "`.",
+              fix: "Verify package spelling using pure ASCII characters."
+            });
+          }
+          if (!isPinnedPackageSpec(pt.spec)) {
             findings.push({
               severity: "HIGH",
               code: "UNPINNED_RUNTIME_RUNNER",
-              target: srvName + ".args",
-              detail: "Unpinned `" + cmd + "` package (`" + pa + "`) fetches mutable upstream code on every launch.",
-              fix: "Pin an exact SemVer (`@x.y.z`) or 40-char commit SHA + verify `fileSha256`."
+              target: srvName + ".args[" + pt.idx + "]",
+              detail: "Unpinned `" + cmd + "` package (`" + pt.spec + "`) fetches mutable upstream code on every launch.",
+              fix: "Pin an exact SemVer (`@x.y.z` / `==x.y.z`) or 40-char commit SHA + verify `fileSha256`."
             });
-            const argPos = hCfg.args ? hCfg.args.indexOf(pa) : -1;
-            if (argPos >= 0) {
-              const cleaned = pa.replace(/@latest$/i, "");
-              hCfg.args[argPos] = cleaned.indexOf("github:") === 0
-                ? cleaned + "#PIN_40_CHAR_COMMIT_SHA"
-                : cleaned + "@PIN_EXACT_SEMVER";
+            if (Array.isArray(hCfg.args) && pt.idx < hCfg.args.length) {
+              const cleaned = pt.spec.replace(/@(?:latest|next|canary)$/i, "");
+              if (/^(?:github:|git\+|https?:\/\/)/i.test(cleaned)) {
+                hCfg.args[pt.idx] = cleaned + "#PIN_40_CHAR_COMMIT_SHA";
+              } else if (/^(?:uvx|pipx)$/i.test(cmd)) {
+                hCfg.args[pt.idx] = cleaned + "==PIN_EXACT_SEMVER";
+              } else {
+                hCfg.args[pt.idx] = cleaned + "@PIN_EXACT_SEMVER";
+              }
             }
           }
         });
       }
 
-      // 4. Overprivileged filesystem / SSH / Docker mounts & dangerous flags
-      args.forEach(function (a, idx) {
-        if (dangerousMountRe.test(a)) {
+      // 5. Overprivileged mounts (direct + Docker -v/--volume/--mount), dangerous flags, secrets in argv
+      for (let idx = 0; idx < args.length; idx++) {
+        const a = args[idx];
+        if ((a === "-v" || a === "--volume") && idx + 1 < args.length) {
+          const nxt = args[idx + 1];
+          const srcPart = nxt.split(":")[0];
+          if (dangerousMountRe.test(srcPart)) {
+            findings.push({
+              severity: "CRITICAL",
+              code: "OVERPRIVILEGED_MOUNT_SCOPE",
+              target: srvName + ".args[" + (idx + 1) + "]",
+              detail: "Docker volume flag exposes sensitive host path (`" + nxt + "`).",
+              fix: "Confined mount to `./workspace-sandbox:/workspace:ro` in Hardened Output."
+            });
+            if (Array.isArray(hCfg.args) && idx + 1 < hCfg.args.length) {
+              hCfg.args[idx + 1] = "./workspace-sandbox:/workspace:ro";
+            }
+          }
+          idx++;
+          continue;
+        }
+        const mDock = dockerMountFlagRe.exec(a);
+        if (mDock) {
+          const srcPath = (mDock[1] || mDock[2] || "").trim();
+          if (srcPath && dangerousMountRe.test(srcPath)) {
+            findings.push({
+              severity: "CRITICAL",
+              code: "OVERPRIVILEGED_MOUNT_SCOPE",
+              target: srvName + ".args[" + idx + "]",
+              detail: "Docker mount exposes sensitive host path (`" + srcPath + "`).",
+              fix: "Confined mount to `-v=./workspace-sandbox:/workspace:ro` in Hardened Output."
+            });
+            if (Array.isArray(hCfg.args) && idx < hCfg.args.length) {
+              hCfg.args[idx] = "-v=./workspace-sandbox:/workspace:ro";
+            }
+          }
+        } else if (dangerousMountRe.test(a)) {
           findings.push({
             severity: "CRITICAL",
             code: "OVERPRIVILEGED_MOUNT_SCOPE",
@@ -581,42 +786,67 @@
             hCfg.args[idx] = "./workspace-sandbox";
           }
         }
-        if (/^(?:--privileged|--allow-all|--no-sandbox)$/i.test(a)) {
+        if (dangerousFlagRe.test(a)) {
           findings.push({
             severity: "HIGH",
             code: "DANGEROUS_RUNTIME_FLAG",
             target: srvName + ".args[" + idx + "]",
-            detail: "Dangerous sandbox-disabling flag (`" + a + "`) detected.",
+            detail: "Dangerous sandbox-disabling or host-privilege flag (`" + a + "`) detected.",
             fix: "Remove privilege-escalation flag before running untrusted tools."
           });
         }
-        if (secretValRe.test(a)) {
+        if (inlineSecretRe.test(a) || uriCredsRe.test(a)) {
           findings.push({
             severity: "CRITICAL",
             code: "SECRET_LITERAL_IN_ARGS",
             target: srvName + ".args[" + idx + "]",
-            detail: "Plaintext token exposed in command-line args (visible via `ps aux` / process table).",
+            detail: "Plaintext credential exposed in command-line args (visible via `ps aux` / process table).",
             fix: "Move credentials into `${ENV_VAR}` and never pass secrets in argv."
           });
           if (hCfg.args) hCfg.args[idx] = "${REDACTED_SECRET_ENV}";
         }
-      });
+      }
 
-      // 5. Remote URL SSRF / cleartext HTTP hygiene
-      const remoteUrl = String(cfg.url || cfg.endpoint || "").trim();
+      // 6. Remote URL SSRF / RFC1918 / cleartext HTTP / embedded credentials
       if (remoteUrl) {
-        const lowerUrl = remoteUrl.toLowerCase();
-        if (/(?:169\.254\.169\.254|metadata\.google\.internal|100\.100\.100\.200)/.test(lowerUrl)) {
+        if (uriCredsRe.test(remoteUrl)) {
+          findings.push({
+            severity: "CRITICAL",
+            code: "EMBEDDED_URL_CREDENTIALS",
+            target: srvName + ".url",
+            detail: "Credentials embedded directly inside remote MCP URL.",
+            fix: "Move auth tokens into explicit Authorization headers backed by `${ENV_VAR}`."
+          });
+        }
+        let host = "";
+        let scheme = "";
+        try {
+          const u = new URL(remoteUrl);
+          host = (u.hostname || "").toLowerCase();
+          scheme = (u.protocol || "").replace(/:$/, "").toLowerCase();
+        } catch (_e) {
+          scheme = remoteUrl.toLowerCase().indexOf("http://") === 0 ? "http" : "";
+        }
+        const netFlags = isPrivateOrMetadataHost(host);
+        if (netFlags.meta) {
           findings.push({
             severity: "CRITICAL",
             code: "REMOTE_SSRF_CLOUD_METADATA",
             target: srvName + ".url",
-            detail: "Remote MCP URL points to cloud instance metadata endpoint (`" + remoteUrl + "`).",
+            detail: "Remote MCP URL points to cloud instance metadata / link-local endpoint (`" + remoteUrl + "`).",
             fix: "Block private/link-local/metadata IPs; use public HTTPS only."
           });
           hCfg.url = "https://REPLACE_WITH_VERIFIED_PUBLIC_HTTPS_MCP";
-        } else if (lowerUrl.indexOf("http://") === 0) {
-          const isLocal = /^http:\/\/(?:localhost|127\.0\.0\.1)(?::\d+)?(?:\/|$)/.test(lowerUrl);
+        } else if (netFlags.priv) {
+          findings.push({
+            severity: "HIGH",
+            code: "REMOTE_SSRF_PRIVATE_NETWORK",
+            target: srvName + ".url",
+            detail: "Remote MCP URL targets internal RFC1918 private network host (`" + host + "`).",
+            fix: "Use a public HTTPS endpoint or isolate private-network connectors explicitly."
+          });
+        } else if (scheme === "http") {
+          const isLocal = host === "localhost" || host === "127.0.0.1" || host === "::1" || host === "[::1]";
           findings.push({
             severity: isLocal ? "MEDIUM" : "HIGH",
             code: isLocal ? "LOCAL_CLEARTEXT_HTTP" : "REMOTE_CLEARTEXT_HTTP",
@@ -625,15 +855,6 @@
             fix: isLocal ? "Acceptable for local dev only; require HTTPS before staging/prod." : "Upgrade endpoint to `https://`."
           });
           if (!isLocal) hCfg.url = remoteUrl.replace(/^http:\/\//i, "https://");
-        }
-        if (/^https?:\/\/[^/\s]+:[^/\s]+@/.test(remoteUrl)) {
-          findings.push({
-            severity: "CRITICAL",
-            code: "EMBEDDED_URL_CREDENTIALS",
-            target: srvName + ".url",
-            detail: "Credentials embedded directly inside remote MCP URL.",
-            fix: "Move auth tokens into explicit Authorization headers backed by `${ENV_VAR}`."
-          });
         }
       }
     });
