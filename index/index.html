@@ -76,12 +76,22 @@
               <button type="submit" class="btn btn-white" style="padding:9px 16px;white-space:nowrap;">Run Live Audit ↗</button>
             </div>
           </form>
-          <form id="idx-quick-rfq-form" class="intake-card" style="padding:16px;margin:0;">
-            <div class="standard-code" style="color:#34d399;margin-bottom:6px;">WRITTEN-ONLY 48H HARDENING RFQ · 2 FIELDS · 0 CALLS</div>
+          <form id="idx-quick-rfq-form" class="intake-card" data-rfq-mode="2-field-zero-friction" style="padding:16px;margin:0;">
+            <div id="checkout" class="standard-code" style="color:#34d399;margin-bottom:6px;">WRITTEN-ONLY 48H HARDENING RFQ · 2 FIELDS · 0 CALLS</div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
-              <input type="text" id="idx-rfq-repo" class="input-field" required maxlength="180" placeholder="Repo or Endpoint URL *" aria-label="Repository or endpoint URL" style="flex:1 1 140px;min-width:0;">
+              <input type="text" id="idx-rfq-repo" class="input-field" required maxlength="180" placeholder="Repo URL (github.com/org/repo) *" aria-label="Repository URL" style="flex:1 1 140px;min-width:0;">
               <input type="email" id="idx-rfq-email" class="input-field" required maxlength="160" placeholder="Work Email *" aria-label="Work email" style="flex:1 1 140px;min-width:0;">
               <button type="submit" class="btn btn-primary" style="padding:9px 14px;white-space:nowrap;">Request Written Quote</button>
+            </div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-top:8px;">
+              <label for="idx-rfq-tier" class="mono" style="font-size:0.7rem;color:var(--text-muted);display:inline-flex;align-items:center;gap:6px;">
+                <span>Scope (optional):</span>
+                <select id="idx-rfq-tier" aria-label="Optional hardening scope" style="background:#050608;color:var(--text-secondary);border:1px solid var(--border-hairline);border-radius:6px;padding:2px 6px;font-size:0.7rem;font-family:inherit;">
+                  <option value="b2b_hardening_490" selected>Pre-Audit ($490 · 48h)</option>
+                  <option value="b2b_cert_pack_2500">Certification Pack ($2,500 · 72h)</option>
+                </select>
+              </label>
+              <span class="mono" style="font-size:0.69rem;color:var(--text-muted);">Written reply &lt;12h · 100% async</span>
             </div>
             <div id="idx-rfq-status" class="mono" style="font-size:0.72rem;margin-top:6px;min-height:14px;"></div>
           </form>
@@ -422,31 +432,31 @@ argonmesh-gate scan-repo</pre>
             </div>
             <div class="step-item">
               <div class="step-code">NEED ENTERPRISE SPEED (48H / 72H DONE-FOR-YOU)?</div>
-              <p>Optional written-only <a href="/#intake" style="color:var(--accent-signal);">Pre-Audit ($490 / 48h) or Security Certification Pack ($2,500 / 72h)</a> for teams facing immediate CISO/SOC2 vendor reviews — zero live meetings.</p>
+              <p>Optional written-only <a href="#checkout" style="color:var(--accent-signal);">Pre-Audit ($490 / 48h) or Security Certification Pack ($2,500 / 72h)</a> — submit just your Repo URL + Work Email above, zero live meetings.</p>
             </div>
           </div>
         </div>
 
         <div class="intake-card">
-          <span class="pill pill-ok">MAINTAINER CONTROL · &lt;5 MIN QUEUE</span>
+          <span class="pill pill-ok">MAINTAINER CONTROL · 2 FIELDS · &lt;5 MIN QUEUE</span>
           <h3>Request Instant Re-Scan or Opt-Out</h3>
-          <p>Maintainer of an indexed server? Submit your package name or domain to trigger an updated passive scan or remove your listing from public view.</p>
+          <p>Maintainer of an indexed server? Enter your Repo URL and Work Email to trigger a free passive re-scan or opt-out.</p>
           <form id="idx-optout-form">
             <div class="form-group">
-              <label for="opt-target">Indexed Server Name or Domain *</label>
-              <input type="text" id="opt-target" class="input-field" required maxlength="140" placeholder="e.g. io.github.org/my-mcp-server">
+              <label for="opt-target">Repo URL or Indexed Server *</label>
+              <input type="text" id="opt-target" class="input-field" required maxlength="140" placeholder="https://github.com/org/my-mcp-server">
             </div>
             <div class="form-group">
-              <label for="opt-action">Action *</label>
-              <select id="opt-action" class="select-field">
-                <option value="rescan">Re-Scan Updated Public Manifest (Free)</option>
-                <option value="claim-badge">Claim Verified A+ Shield Badge</option>
-                <option value="opt-out">Opt-Out / Remove From Public Index</option>
+              <label for="opt-contact">Work Email or GitHub Handle *</label>
+              <input type="text" id="opt-contact" class="input-field" required maxlength="160" placeholder="security@org.com or @maintainer">
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 12px;">
+              <label for="opt-action" class="mono" style="font-size:0.72rem;color:var(--text-secondary);">Action (default Re-Scan):</label>
+              <select id="opt-action" class="select-field" style="width:auto;padding:5px 10px;font-size:0.76rem;">
+                <option value="rescan" selected>Re-Scan Manifest (Free)</option>
+                <option value="claim-badge">Claim A+ Shield Badge</option>
+                <option value="opt-out">Opt-Out From Index</option>
               </select>
-            </div>
-            <div class="form-group">
-              <label for="opt-contact">Maintainer GitHub Handle or Email *</label>
-              <input type="text" id="opt-contact" class="input-field" required maxlength="160" placeholder="@maintainer or security@org.com">
             </div>
             <button type="submit" class="btn btn-white" style="width:100%;">Submit Maintainer Request</button>
             <div id="opt-status" class="mono" style="font-size:0.75rem;margin-top:10px;min-height:18px;"></div>
@@ -472,6 +482,6 @@ argonmesh-gate scan-repo</pre>
     </div>
   </footer>
 
-  <script src="/js/index-board.js?v=12" defer></script>
+  <script src="/js/index-board.js?v=13" defer></script>
 </body>
 </html>
