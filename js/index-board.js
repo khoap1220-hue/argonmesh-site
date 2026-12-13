@@ -502,6 +502,11 @@
         const statusEl = document.getElementById("idx-rfq-status");
         const repoVal = (document.getElementById("idx-rfq-repo").value || "").trim();
         const emailVal = (document.getElementById("idx-rfq-email").value || "").trim();
+        const tierEl = document.getElementById("idx-rfq-tier");
+        const tierVal = (tierEl && tierEl.value ? tierEl.value : "b2b_hardening_490").trim();
+        const normalizedRepoUrl = /^https?:\/\//i.test(repoVal)
+          ? safeHttpUrl(repoVal)
+          : (/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repoVal) ? ("https://github.com/" + repoVal) : "");
         if (statusEl) {
           statusEl.style.color = "var(--accent-signal)";
           statusEl.textContent = "Submitting written RFQ to Cloudflare Edge D1...";
@@ -514,21 +519,21 @@
               senderAgentOrOrg: repoVal,
               contactChannel: emailVal,
               scopeType: "security-audit",
-              repoOrCardUrl: /^https:\/\//i.test(repoVal) ? repoVal : "",
-              summary: "[INDEX_QUICK_2FIELD_RFQ] tier=b2b_hardening_490 | repo=" + repoVal + " | email=" + emailVal
+              repoOrCardUrl: normalizedRepoUrl,
+              summary: "[INDEX_QUICK_2FIELD_RFQ] tier=" + tierVal + " | repo=" + repoVal + " | email=" + emailVal
             })
           });
           const data = await resp.json();
           if (!resp.ok || data.ok === false) throw new Error(data.error || "HTTP " + resp.status);
           if (statusEl) {
             statusEl.style.color = "#34d399";
-            statusEl.textContent = "Logged (" + (data.signalId || "confirmed") + "). Written technical brief reply < 12h.";
+            statusEl.textContent = "Logged (" + String(data.signalId || "confirmed") + "). Written technical brief reply < 12h.";
           }
           quickRfqForm.reset();
         } catch (err) {
           if (statusEl) {
             statusEl.style.color = "#fb7185";
-            statusEl.textContent = "Error: " + err.message;
+            statusEl.textContent = "Error: " + String(err && err.message ? err.message : "submit failed");
           }
         }
       });
