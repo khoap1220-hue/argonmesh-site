@@ -49,11 +49,18 @@
           Global MCP &amp; A2A <span>Security Index.</span>
         </h1>
         <p class="hero-lead">
-          Independent, deterministic supply-chain metadata audit across the <strong>Official Anthropic MCP Registry</strong> and live <strong>A2A v1.0.1</strong> peers. Every score is reproducible locally via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">Open Rubric v2.0.0 ↗</a> — tightened from community AppSec review so triple-miss manifests land in <strong>Advisory (254 / 58.1%)</strong> and <strong>Standard A / A+</strong> strictly require an actual artifact digest or signature.
+          Independent, deterministic supply-chain metadata audit across the <strong>Official Anthropic MCP Registry</strong> and live <strong>A2A v1.0.1</strong> peers. Every score is reproducible locally via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">Open Rubric v2.0.0 ↗</a> — tightened from community AppSec review so triple-miss manifests land in <strong>Advisory (283 / 56.0%)</strong> and <strong>Standard A / A+</strong> strictly require an actual artifact digest or signature.
         </p>
 
-        <div class="filter-bar" style="margin-top:20px;gap:10px;" aria-label="Open-Source ArgonMesh Stack">
-          <a href="#mcp-auditor" class="preset-chip active" style="text-decoration:none;">0. Try 5-Sec Zero-Upload mcp.json Auditor ↓</a>
+        <!-- Elevated 1-Click Primary CTAs Above The Fold -->
+        <div id="idx-hero-cta-strip" style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px;">
+          <a href="#mcp-auditor" class="btn btn-white" style="text-decoration:none;">Run 5-Second Browser MCP Auditor (0 Bytes Sent) ↓</a>
+          <a href="#badge-generator" class="btn btn-primary" style="text-decoration:none;">Copy README Security Badge (SVG) ↓</a>
+          <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.55);color:#38bdf8;padding:9px 14px;">⭐ Star argonmesh/argonmesh-gate ↗</a>
+        </div>
+
+        <div class="filter-bar" style="margin-top:16px;gap:10px;" aria-label="Open-Source ArgonMesh Stack">
+          <a href="#cohort-transparency" class="preset-chip active" style="text-decoration:none;">0. Cohort Convergence &amp; Transparency ↓</a>
           <a href="https://github.com/argonmesh/security-index" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">1. Security Index Repo (Rubric v2.0) ↗</a>
           <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">2. GitHub Marketplace · Gate v1.3.2 (SARIF) ↗</a>
           <a href="https://github.com/argonmesh/argonmesh-proxy" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">3. Runtime Proxy v1.0.1 (ghcr.io Public) ↗</a>
@@ -255,6 +262,72 @@ argonmesh-gate scan-repo</pre>
         <div class="standards-bar" id="idx-signal-cards" style="margin-bottom:0;">
           <div class="standard-cell"><div class="standard-code">LOADING TELEMETRY</div><div class="standard-name">Computing...</div></div>
         </div>
+
+        <!-- Empirical Cohort Convergence & Transparency Card (v2.1) -->
+        <div id="cohort-transparency" class="intake-card" style="margin-top:20px;padding:22px;" aria-label="Empirical Cohort Convergence and Methodology Transparency">
+          <div class="panel-header" style="margin-bottom:14px;">
+            <div>
+              <div class="standard-code" style="color:var(--accent-signal);">METHODOLOGY TRANSPARENCY · RUBRIC v2.0.0 EMPIRICAL DISCLOSURE</div>
+              <h3 style="margin:4px 0 0;font-size:1.12rem;color:#ffffff;">Empirical Cohort Convergence &amp; Affiliated-Entry Disclosure</h3>
+            </div>
+            <span class="pill pill-ok">100% REPRODUCIBLE SNAPSHOT</span>
+          </div>
+          <div class="hairline-grid-3" style="gap:14px;">
+            <article class="product-col" style="padding:16px;">
+              <div class="standard-code" style="color:#fbbf24;">CROSS-ECOSYSTEM CONVERGENCE</div>
+              <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">95.0% A2A vs. 96.9% MCP Unsigned</h4>
+              <p style="font-size:0.82rem;margin:0;line-height:1.55;color:var(--text-secondary);">
+                <strong>95.0% (19/20)</strong> of external A2A peers lack verified detached JWS signatures — only <code>https://ainumbers.co</code> ships classical <code>Ed25519</code> alongside <code>argonmesh.com</code> &amp; <code>khoaphan.dev</code>. In parallel, <strong>96.9% (468/483)</strong> of MCP registry manifests lack cryptographic digests.
+              </p>
+            </article>
+            <article class="product-col" style="padding:16px;">
+              <div class="standard-code" style="color:#38bdf8;">AFFILIATED VS. THIRD-PARTY DIGEST SPLIT</div>
+              <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">12/15 ArgonMesh · 3/15 Third-Party</h4>
+              <p style="font-size:0.82rem;margin:0;line-height:1.55;color:var(--text-secondary);">
+                Full disclosure: of the <strong>15</strong> digest-publishing MCP entries in this snapshot, <strong>12/15</strong> are ArgonMesh <code>.mcpb</code> bundles and <strong>3/15</strong> are independent third-party manifests. Every score is computed deterministically from public metadata via <code>RUBRIC.md</code>.
+              </p>
+            </article>
+            <article class="product-col" style="padding:16px;">
+              <div class="standard-code" style="color:#34d399;">AUTH-ONLY VS. TRIPLE-MISS &amp; v2.0 MIGRATION</div>
+              <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">283/283 Advisory = Triple-Misses</h4>
+              <p style="font-size:0.82rem;margin:0;line-height:1.55;color:var(--text-secondary);">
+                <strong>1</strong> entry failed remote auth alone &rarr; <strong>94/100 Standard A</strong> (never misclassified). All <strong>283/283</strong> <code>Advisory</code> entries are triple-misses. Under <code>v1.0.0 &rarr; v2.0.0</code> migration: <strong>253</strong> moved from <code>Standard B</code> + <strong>30</strong> newly scanned.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Viral 1-Click Copy README Security Badge (SVG) Generator -->
+        <div id="badge-generator" class="intake-card" style="margin-top:18px;padding:22px;" aria-label="README Security Badge SVG Generator">
+          <div class="panel-header" style="margin-bottom:12px;">
+            <div>
+              <div class="standard-code" style="color:#34d399;">VIRAL README PROOF · SHIELDS.IO SVG · ZERO-XSS</div>
+              <h3 style="margin:4px 0 0;font-size:1.12rem;color:#ffffff;">1-Click README Security Badge (SVG) Generator</h3>
+            </div>
+            <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.55);color:#38bdf8;">⭐ Star argonmesh/argonmesh-gate ↗</a>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;align-items:end;">
+            <div>
+              <label for="badge-gen-repo" class="mono" style="display:block;font-size:0.72rem;color:var(--text-secondary);margin-bottom:6px;">Repo or MCP/A2A Endpoint (optional)</label>
+              <input type="text" id="badge-gen-repo" class="input-field" maxlength="100" placeholder="e.g. org/my-mcp-server">
+            </div>
+            <div>
+              <label for="badge-gen-grade" class="mono" style="display:block;font-size:0.72rem;color:var(--text-secondary);margin-bottom:6px;">Badge Tier / Verification Status</label>
+              <select id="badge-gen-grade" class="select-field">
+                <option value="Verified A+">Verified A+ (95-100 · Emerald)</option>
+                <option value="Standard A">Standard A (Sky Blue)</option>
+                <option value="Audited by ArgonMesh Gate">Audited by ArgonMesh Gate (Cyan)</option>
+              </select>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+              <button type="button" id="badge-gen-copy" class="btn btn-white" style="padding:9px 14px;white-space:nowrap;">Copy README Security Badge (SVG)</button>
+            </div>
+          </div>
+          <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:14px;padding:12px;background:#050608;border:1px solid var(--border-hairline);border-radius:8px;">
+            <img id="badge-gen-preview" src="https://img.shields.io/badge/ArgonMesh-Verified_A%2B-10b981?style=flat-square" alt="ArgonMesh Security Badge Preview" height="22" style="display:block;">
+            <code id="badge-gen-markdown" class="mono" style="font-size:0.74rem;color:#cbd5e1;word-break:break-all;flex:1 1 280px;">[![ArgonMesh Verified A+](https://img.shields.io/badge/ArgonMesh-Verified_A%2B-10b981?style=flat-square)](https://argonmesh.com/index/)</code>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -399,6 +472,6 @@ argonmesh-gate scan-repo</pre>
     </div>
   </footer>
 
-  <script src="/js/index-board.js?v=11" defer></script>
+  <script src="/js/index-board.js?v=12" defer></script>
 </body>
 </html>

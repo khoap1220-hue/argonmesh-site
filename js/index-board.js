@@ -268,8 +268,8 @@
         ? '<a href="' + escHtml(cleanSourceUrl) + '" target="_blank" rel="noopener" style="font-size:0.72rem;color:var(--accent-signal);">Source ↗</a>'
         : '<span class="mono" style="font-size:0.7rem;color:var(--text-muted);">No repo URL</span>';
 
-      const badgeOrFix = entry.grade === "Verified A+"
-        ? '<button type="button" class="preset-chip idx-copy-badge" data-idx="' + idx + '">Copy A+ Badge</button>'
+      const badgeOrFix = (entry.grade === "Verified A+" || entry.grade === "Standard A")
+        ? '<button type="button" class="preset-chip idx-copy-badge" data-idx="' + idx + '">Copy ' + escHtml(entry.grade === "Verified A+" ? "A+" : "A") + " Badge</button>"
         : '<a href="' + escHtml(RUBRIC_URL) + '" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Free Fix Guide</a>';
 
       const bridgeBtn = entry.kind === "a2a"
@@ -337,10 +337,15 @@
       btn.addEventListener("click", function () {
         const entry = slice[Number(btn.getAttribute("data-idx"))];
         if (!entry) return;
-        const md = "[![ArgonMesh Verified A+](https://img.shields.io/badge/ArgonMesh-Verified_A%2B_" + Number(entry.score) + "%2F100-10b981?style=flat-square)](https://argonmesh.com/index/)";
+        const isAPlus = entry.grade === "Verified A+";
+        const origLabel = isAPlus ? "Copy A+ Badge" : "Copy A Badge";
+        const badgeColor = isAPlus ? "10b981" : "0ea5e9";
+        const badgeMsg = encodeURIComponent((isAPlus ? "Verified_A+_" : "Standard_A_") + Number(entry.score) + "/100");
+        const altTxt = "ArgonMesh " + (isAPlus ? "Verified A+" : "Standard A");
+        const md = "[![" + altTxt + "](https://img.shields.io/badge/ArgonMesh-" + badgeMsg + "-" + badgeColor + "?style=flat-square)](https://argonmesh.com/index/)";
         navigator.clipboard.writeText(md).then(function () {
           btn.textContent = "Copied!";
-          setTimeout(function () { btn.textContent = "Copy A+ Badge"; }, 1600);
+          setTimeout(function () { btn.textContent = origLabel; }, 1600);
         });
       });
     });
@@ -531,6 +536,7 @@
 
     loadIndex();
     initClientMcpAuditor();
+    initReadmeBadgeGenerator();
 
     document.querySelectorAll(".copy-cmd-btn").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -1499,5 +1505,59 @@
         });
       });
     }
+  }
+
+  function initReadmeBadgeGenerator() {
+    const repoInput = document.getElementById("badge-gen-repo");
+    const gradeSelect = document.getElementById("badge-gen-grade");
+    const previewImg = document.getElementById("badge-gen-preview");
+    const mdOut = document.getElementById("badge-gen-markdown");
+    const copyBtn = document.getElementById("badge-gen-copy");
+    if (!gradeSelect || !mdOut || !copyBtn) return;
+
+    const GRADE_SPECS = {
+      "Verified A+": { label: "ArgonMesh", msg: "Verified A+", color: "10b981" },
+      "Standard A": { label: "ArgonMesh", msg: "Standard A", color: "0ea5e9" },
+      "Audited by ArgonMesh Gate": { label: "ArgonMesh Gate", msg: "Audited", color: "38bdf8" }
+    };
+
+    function sanitizeShieldsToken(raw) {
+      return String(raw || "")
+        .trim()
+        .replace(/[^A-Za-z0-9._/+\s-]/g, "")
+        .slice(0, 48)
+        .replace(/-/g, "--")
+        .replace(/_/g, "__")
+        .replace(/\s+/g, "_");
+    }
+
+    function computeBadge() {
+      const tier = gradeSelect.value || "Verified A+";
+      const spec = GRADE_SPECS[tier] || GRADE_SPECS["Verified A+"];
+      const rawRepo = repoInput ? String(repoInput.value || "").trim().replace(/[^A-Za-z0-9._/-]/g, "").slice(0, 64) : "";
+      const safeLabel = encodeURIComponent(sanitizeShieldsToken(spec.label));
+      const msgBase = rawRepo ? (spec.msg + " · " + rawRepo) : spec.msg;
+      const safeMsg = encodeURIComponent(sanitizeShieldsToken(msgBase));
+      const imgUrl = "https://img.shields.io/badge/" + safeLabel + "-" + safeMsg + "-" + spec.color + "?style=flat-square";
+      const altText = rawRepo ? ("ArgonMesh " + tier + " (" + rawRepo + ")") : ("ArgonMesh " + tier);
+      const md = "[![" + altText + "](" + imgUrl + ")](https://argonmesh.com/index/)";
+      if (previewImg) {
+        previewImg.src = imgUrl;
+        previewImg.alt = altText;
+      }
+      mdOut.textContent = md;
+      return md;
+    }
+
+    computeBadge();
+    gradeSelect.addEventListener("change", computeBadge);
+    if (repoInput) repoInput.addEventListener("input", computeBadge);
+    copyBtn.addEventListener("click", function () {
+      const md = computeBadge();
+      navigator.clipboard.writeText(md).then(function () {
+        copyBtn.textContent = "Copied README Badge!";
+        setTimeout(function () { copyBtn.textContent = "Copy README Security Badge (SVG)"; }, 1800);
+      });
+    });
   }
 })();
