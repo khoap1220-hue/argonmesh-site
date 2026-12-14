@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArgonMesh AI Security Voice Assistant (24/7 Live) — argonmesh.com/talk</title>
+  <meta name="description" content="Speak live in English or Vietnamese with ArgonMesh's public AI Security &amp; Solutions Assistant (Gemini 4 Live API) to scope MCP/A2A security audits, CI gates, or x402 integration.">
+  <meta name="robots" content="index, follow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://a2a-live-node.khoap1220.workers.dev wss://generativelanguage.googleapis.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self';">
+  <link rel="canonical" href="https://argonmesh.com/talk/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=6">
+  <style>
+    .vl-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 22px; margin-top: 24px; align-items: start; }
+    .vl-panel { background: rgba(15, 23, 42, 0.72); border: 1px solid rgba(148, 163, 184, 0.22); border-radius: 16px; padding: 22px; }
+    .vl-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding-bottom: 14px; border-bottom: 1px solid rgba(148, 163, 184, 0.18); }
+    .vl-status-wrap { display: inline-flex; align-items: center; gap: 8px; font-family: 'JetBrains Mono', monospace; font-size: 0.78rem; color: #94a3b8; }
+    #vl-status-dot { width: 10px; height: 10px; border-radius: 50%; background: #64748b; display: inline-block; }
+    #vl-status-dot[data-state="connecting"] { background: #f59e0b; }
+    #vl-status-dot[data-state="live"] { background: #10b981; box-shadow: 0 0 10px rgba(16, 185, 129, 0.8); }
+    .vl-controls { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; align-items: center; }
+    .vl-feed { margin-top: 16px; height: 280px; overflow-y: auto; padding: 14px; border-radius: 12px; background: rgba(2, 6, 23, 0.75); border: 1px solid rgba(148, 163, 184, 0.2); display: flex; flex-direction: column; gap: 10px; }
+    .vl-msg { padding: 10px 12px; border-radius: 10px; font-size: 0.88rem; line-height: 1.5; max-width: 92%; color: #e2e8f0; }
+    .vl-msg-user { align-self: flex-end; background: rgba(56, 189, 248, 0.14); border: 1px solid rgba(56, 189, 248, 0.35); }
+    .vl-msg-ai { align-self: flex-start; background: rgba(16, 185, 129, 0.12); border: 1px solid rgba(16, 185, 129, 0.35); }
+    .vl-msg-system { align-self: center; font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: #94a3b8; border: 1px dashed rgba(148, 163, 184, 0.3); }
+    .vl-msg-who { display: block; font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; margin-bottom: 4px; }
+    .vl-msg-body { margin: 0; white-space: pre-wrap; word-break: break-word; }
+    .vl-text-row { display: flex; gap: 8px; margin-top: 12px; }
+    .vl-input, .vl-textarea, .vl-select { width: 100%; background: rgba(2, 6, 23, 0.75); border: 1px solid rgba(148, 163, 184, 0.28); border-radius: 10px; padding: 10px 12px; color: #f8fafc; font-size: 0.88rem; font-family: 'Inter', sans-serif; }
+    .vl-field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+    .vl-field label { font-size: 0.8rem; font-weight: 600; color: #cbd5e1; }
+    .vl-disclosure { margin-top: 16px; padding: 12px 14px; border-radius: 10px; border: 1px solid rgba(56, 189, 248, 0.25); background: rgba(56, 189, 248, 0.06); font-size: 0.82rem; color: #94a3b8; line-height: 1.5; }
+    @media (max-width: 900px) { .vl-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand-link" aria-label="ArgonMesh Home">
+        <span class="brand-mark"><img src="/favicon.svg" alt="" width="20" height="20"></span>
+        <span>ArgonMesh</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">B2B · B2A · A2A</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/index/">Security Index</a>
+        <a href="/exchange/">Exchange</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security &amp; Trust</a>
+        <a href="/talk/" style="color:#ffffff;">AI Voice Assistant</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/index/#mcp-auditor" class="nav-pill">5-Sec mcp.json Auditor</a>
+        <a href="/index/#checkout" class="nav-primary">Pre-Audit ($490)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container" id="voice-assistant-root" data-brand="argonmesh" data-default-lang="auto">
+        <div class="hero-kicker">
+          <span class="status-dot"></span>
+          <span>PUBLIC AI SECURITY ASSISTANT · GEMINI 4 LIVE API · 24/7 ENGLISH &amp; VIETNAMESE</span>
+        </div>
+        <h1 class="hero-title" style="max-width:26ch;">
+          Speak Live With ArgonMesh's <span>AI Security Assistant.</span>
+        </h1>
+        <p class="hero-lead">
+          Transparently powered by AI (not a human engineer on call). Ask live voice questions about <strong>argonmesh-gate</strong>, MCP tool-poisoning audits, <strong>Pre-Audit ($490 / 48h)</strong>, <strong>Security Certification Pack ($2,500 / 72h)</strong>, or <strong>x402</strong> integration — and automatically generate a structured technical brief for our engineering team to answer in writing within <strong>12 hours</strong>.
+        </p>
+
+        <div class="vl-grid">
+          <section class="vl-panel" aria-label="Live Voice Console">
+            <div class="vl-bar">
+              <div class="vl-status-wrap">
+                <span id="vl-status-dot" data-state="idle"></span>
+                <span id="vl-status-text">Ready · Click Start Voice Session</span>
+              </div>
+              <div style="display:flex;align-items:center;gap:10px;">
+                <select id="vl-lang-select" class="vl-select" aria-label="Language" style="width:auto;padding:6px 10px;font-size:0.8rem;">
+                  <option value="auto">Auto (Eng / Viet)</option>
+                  <option value="en">English</option>
+                  <option value="vi">Tiếng Việt</option>
+                </select>
+                <span id="vl-timer-text" style="font-family:'JetBrains Mono',monospace;font-size:0.84rem;color:#94a3b8;">05:00</span>
+              </div>
+            </div>
+
+            <div class="vl-controls">
+              <button type="button" id="vl-start-btn" class="btn btn-white">🎙️ Start Voice Session</button>
+              <button type="button" id="vl-mute-btn" class="btn btn-primary" disabled>Mute Mic</button>
+              <button type="button" id="vl-stop-btn" class="preset-chip" style="padding:10px 14px;" disabled>End Session</button>
+            </div>
+
+            <div id="vl-transcript-feed" class="vl-feed" aria-live="polite">
+              <div class="vl-msg vl-msg-system">
+                <span class="vl-msg-who">System</span>
+                <p class="vl-msg-body">Click "Start Voice Session" and allow microphone access (or type live below once connected). Headphones recommended. Max 5 minutes per session.</p>
+              </div>
+            </div>
+
+            <form id="vl-text-form" class="vl-text-row">
+              <input id="vl-text-input" class="vl-input" type="text" placeholder="No mic? Type directly to ArgonMesh AI Assistant here..." disabled>
+              <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+
+            <div class="vl-disclosure">
+              <strong>Security &amp; Privacy:</strong> Connects directly via a single-use, server-locked <em>Ephemeral Token</em> (5-minute TTL). Never share API keys, passwords, private keys, or customer PII in this public session.
+            </div>
+          </section>
+
+          <section class="vl-panel" aria-label="Structured Technical Brief">
+            <h2 style="font-size:1.15rem;margin:0 0 6px;color:#f8fafc;">Structured Technical Brief</h2>
+            <p style="font-size:0.84rem;color:#94a3b8;margin:0 0 16px;">
+              Populated automatically during your voice session — edit or submit manually anytime.
+            </p>
+            <form id="vl-brief-form">
+              <div class="vl-field">
+                <label for="vl-f-name">Name / Organization</label>
+                <input id="vl-f-name" class="vl-input" type="text" placeholder="e.g. Alex Chen / Acme AI">
+              </div>
+              <div class="vl-field">
+                <label for="vl-f-email">Work Email / GitHub Handle</label>
+                <input id="vl-f-email" class="vl-input" type="text" placeholder="e.g. security@company.com or @handle">
+              </div>
+              <div class="vl-field">
+                <label for="vl-f-stack">Repository URL / MCP or A2A Stack</label>
+                <input id="vl-f-stack" class="vl-input" type="text" placeholder="e.g. https://github.com/org/mcp-server">
+              </div>
+              <div class="vl-field">
+                <label for="vl-f-budget">Target Package &amp; Timeline</label>
+                <input id="vl-f-budget" class="vl-input" type="text" placeholder="e.g. Pre-Audit ($490 / 48h) or Cert Pack ($2,500)">
+              </div>
+              <div class="vl-field">
+                <label for="vl-f-summary">Technical Scope / Security Goal *</label>
+                <textarea id="vl-f-summary" class="vl-textarea" style="min-height:92px;" placeholder="Describe the MCP server, A2A agent, or CI security gate you want audited or integrated..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-white" style="width:100%;">Submit Technical Brief</button>
+              <p id="vl-brief-status" style="font-family:'JetBrains Mono',monospace;font-size:0.78rem;color:#34d399;margin:10px 0 0;"></p>
+            </form>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:28px 0;border-top:1px solid rgba(148,163,184,0.15);margin-top:40px;">
+    <div class="container" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:0.84rem;color:#94a3b8;">
+      <span>&copy; 2026 ArgonMesh · Open Deterministic MCP &amp; A2A Security</span>
+      <span>Direct written contact: <code>khoa@khoaphan.dev</code> · <a href="/index/" style="color:#38bdf8;">Security Index</a></span>
+    </div>
+  </footer>
+
+  <script src="/js/voice-live.js?v=1" defer></script>
+</body>
+</html>
