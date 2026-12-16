@@ -310,6 +310,44 @@ argonmesh-gate scan-repo</pre>
           </div>
         </div>
 
+        <!-- Live Global A2A Network Security Posture Snapshot (Q4 2026 · 164 B2B Endpoints · Anonymized Aggregate) -->
+        <div id="a2a-network-snapshot" class="intake-card" style="margin-top:18px;padding:22px;" aria-label="Global A2A AgentCard Security Posture Snapshot Q4 2026">
+          <div class="panel-header" style="margin-bottom:14px;">
+            <div>
+              <div class="standard-code" style="color:#38bdf8;">LIVE GLOBAL A2A NETWORK POSTURE · Q4 2026 SNAPSHOT · ANONYMIZED AGGREGATE</div>
+              <h3 style="margin:4px 0 0;font-size:1.12rem;color:#ffffff;">164 Live B2B A2A Endpoints Across 51 Countries: 53.0% Carry P1 Crypto Gaps</h3>
+            </div>
+            <a href="/data/a2a-network-posture-snapshot.json" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.55);color:#38bdf8;">Download Raw Snapshot JSON ↗</a>
+          </div>
+          <div class="hairline-grid-3" style="gap:14px;">
+            <article class="product-col" style="padding:16px;">
+              <div class="standard-code" style="color:#fbbf24;">P1 CRYPTOGRAPHIC &amp; IDENTITY GAPS</div>
+              <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">87 / 164 Endpoints (53.0%)</h4>
+              <p style="font-size:0.82rem;margin:0;line-height:1.55;color:var(--text-secondary);">
+                Among <strong>93</strong> live <code>/.well-known/agent-card.json</code> hosts (<strong>16</strong> with <code>jwks.json</code>), passive audits found <strong>85</strong> unsigned cards (<code>A2A_UNSIGNED_CARD</code>), <strong>79</strong> missing <code>securitySchemes</code>, <strong>59</strong> RFC 8785 JCS cross-SDK divergences, <strong>9</strong> issuer-domain mismatches, and <strong>6</strong> remote-key JWS header risks.
+              </p>
+            </article>
+            <article class="product-col" style="padding:16px;">
+              <div class="standard-code" style="color:#38bdf8;">DISCOVERY &amp; PROTOCOL HYGIENE</div>
+              <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">77 / 164 Missing Discovery (47.0%)</h4>
+              <p style="font-size:0.82rem;margin:0;line-height:1.55;color:var(--text-secondary);">
+                <strong>73</strong> commercial A2A domains lack a standard <code>/.well-known/agent-card.json</code> discovery manifest, <strong>6</strong> ship invalid <code>protocolVersion</code> fields, and <strong>3</strong> publish invalid classical signatures. Zero domain shaming: all findings are reported responsibly to security contacts.
+              </p>
+            </article>
+            <article class="product-col" style="padding:16px;">
+              <div class="standard-code" style="color:#34d399;">SELF-CHECK OR 48H WRITTEN FIX</div>
+              <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">Verify Your Endpoint in 5 Seconds</h4>
+              <p style="font-size:0.82rem;margin:0 0 10px;line-height:1.55;color:var(--text-secondary);">
+                Run our open-source deterministic verifier locally (<code>pip install argonmesh-gate==1.3.2</code>) or request a written-only 48h PR fixing JCS + Ed25519/ML-DSA-65 signing &amp; CI gates.
+              </p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <a href="#idx-live-audit-url" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.55);color:#38bdf8;">Test Your AgentCard Free ↑</a>
+                <a href="#checkout" class="preset-chip" style="text-decoration:none;border-color:rgba(16,185,129,0.55);color:#34d399;">48h Written Fix ($490) ↑</a>
+              </div>
+            </article>
+          </div>
+        </div>
+
         <!-- Viral 1-Click Copy README Security Badge (SVG) Generator -->
         <div id="badge-generator" class="intake-card" style="margin-top:18px;padding:22px;" aria-label="README Security Badge SVG Generator">
           <div class="panel-header" style="margin-bottom:12px;">
