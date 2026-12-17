@@ -164,6 +164,7 @@
         <div class="trust-label">Verified Code &amp; Packages Live Across</div>
         <div class="trust-logos">
           <div class="trust-entity">Anthropic MCP Registry <span>12/12 LIVE</span></div>
+          <div class="trust-entity">x402-conformance <span>10/10 VERIFIED (#294)</span></div>
           <div class="trust-entity">Taskade MCP <span>PR #179 MERGED</span></div>
           <div class="trust-entity">Datalayer FastA2A <span>PR #72 MERGED</span></div>
           <div class="trust-entity">Hybro AI <span>6/6 MERGED</span></div>
@@ -214,7 +215,7 @@
                 </div>
                 <div class="fix-block">
                   <span class="block-eyebrow">SHIPPED ARGONMESH PRODUCT</span>
-                  <p id="model-fix"><strong>ArgonMesh Gate (v1.3.2)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, <code>audit-mcp</code> JSONC config auditing, pure-Python Ed25519 + SLH-DSA verification, 14-class spec audits, and Gen-5 AST Patch Guards directly in <code>pre-commit</code> and GitHub Actions with zero external runtime dependencies.</p>
+                  <p id="model-fix"><strong>ArgonMesh Gate (v1.4.0)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, <code>audit-mcp</code> JSONC config auditing, pure-Python Ed25519 + SLH-DSA verification, signed <code>fulfillment-receipt/1</code> &amp; <code>quote-lock/1</code> CLI proofs, 14-class spec audits, and Gen-5 AST Patch Guards directly in <code>pre-commit</code> and GitHub Actions with zero external runtime dependencies.</p>
                 </div>
               </div>
             </div>
@@ -374,12 +375,12 @@
           <article class="product-col">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">PYPI + ACTION · v1.3.2</span>
-                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.3.2 ↗</a>
+                <span class="pill pill-ok">PYPI + ACTION · v1.4.0</span>
+                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.4.0 ↗</a>
               </div>
               <h3>ArgonMesh Gate</h3>
               <p>
-                GitHub Action, 5-line <code>pre-commit</code> hook, and Python CLI enforcing A2A v1.0.1 conformance, <code>audit-mcp</code> JSON/JSONC config hardening (12 rules, 26-vector 100% F1 parity), RFC 8785 JCS, pure-Python Ed25519 + SLH-DSA-SHA2-128f verification, <code>$GITHUB_STEP_SUMMARY</code> PR tables, SARIF 2.1.0 upload, and SSRF confinement in CI.
+                GitHub Action, 5-line <code>pre-commit</code> hook, and zero-dep Python CLI enforcing A2A v1.0.1 conformance, <code>audit-mcp</code> JSON/JSONC config hardening (12 rules, 26-vector 100% F1 parity), Ed25519 <code>fulfillment-receipt/1</code> &amp; <code>quote-lock/1</code> CLI proofs, RFC 8785 JCS, pure-Python Ed25519 + SLH-DSA-SHA2-128f verification, <code>$GITHUB_STEP_SUMMARY</code> PR tables, SARIF 2.1.0 upload, and SSRF confinement in CI.
               </p>
             </div>
             <div class="code-snippet">
@@ -403,9 +404,9 @@
               </p>
             </div>
             <div class="code-snippet">
-              <pre>pip install argonmesh-gate==1.3.2
+              <pre>pip install argonmesh-gate==1.4.0
 argonmesh-gate probe https://argonmesh.com --strict-v1</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.3.2&#10;argonmesh-gate probe https://argonmesh.com --strict-v1">Copy Install Cmd</button>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.4.0&#10;argonmesh-gate probe https://argonmesh.com --strict-v1">Copy Install Cmd</button>
             </div>
           </article>
 
@@ -483,6 +484,12 @@ pytest -q</pre>
               </thead>
               <tbody>
                 <tr>
+                  <td><a href="https://github.com/atsp-protocol/x402-conformance/pull/294" target="_blank" rel="noopener">atsp-protocol/x402-conformance#294</a></td>
+                  <td class="mono">B2A / A2A</td>
+                  <td>Live <code>a2a-live-node v1.9.0</code> Cloudflare Edge verification: <code>x402-conformance</code> 10/10 Maintainer-Verified, HSTS green, <code>/trust/score</code> &amp; <code>/notary/receipt</code>.</td>
+                  <td><span class="pill pill-ok">10/10 VERIFIED</span></td>
+                </tr>
+                <tr>
                   <td><a href="https://github.com/taskade/mcp/pull/179" target="_blank" rel="noopener">taskade/mcp#179</a></td>
                   <td class="mono">B2A</td>
                   <td>Preserved <code>nullable</code> schemas across <code>anyOf</code>/<code>oneOf</code>/<code>enum</code> in OpenAPI-to-Zod codegen (111/111 tests).</td>
@@ -527,9 +534,9 @@ pytest -q</pre>
                 <div class="mono" style="font-size:0.72rem;color:var(--text-secondary);">https://khoaphan.dev/.well-known/agent-card.json</div>
               </li>
               <li class="feed-item">
-                <div class="feed-meta"><span>VERIFIED_EDDSA</span><span>JSON-RPC + SSE</span></div>
-                <div style="font-weight:600;color:#ffffff;">a2a-live-node Cloudflare Edge Gateway</div>
-                <div class="mono" style="font-size:0.72rem;color:var(--text-secondary);">https://a2a-live-node.khoap1220.workers.dev</div>
+                <div class="feed-meta"><span>x402 10/10 (#294) · HSTS</span><span>v1.9.0</span></div>
+                <div style="font-weight:600;color:#ffffff;">a2a-live-node v1.9.0 Cloudflare Edge Gateway</div>
+                <div class="mono" style="font-size:0.72rem;color:var(--text-secondary);">https://a2a-live-node.khoap1220.workers.dev · /trust/score · /notary/receipt</div>
               </li>
             </ul>
           </div>
@@ -749,6 +756,6 @@ pytest -q</pre>
     </div>
   </div>
 
-  <script src="/js/argonmesh.js?v=8" defer></script>
+  <script src="/js/argonmesh.js?v=9" defer></script>
 </body>
 </html>

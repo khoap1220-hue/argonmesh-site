@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Products — ArgonMesh B2B, B2A &amp; A2A Security &amp; MCP Infrastructure</title>
-  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.3.2 (GitHub Marketplace + PyPI + pre-commit + SARIF), ArgonMesh Proxy v1.0.1 (ghcr.io), Security Index, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
+  <meta name="description" content="Explore ArgonMesh's shipped product catalog for B2B CI security, B2A machine-callable APIs, and A2A federated networks: ArgonMesh Gate v1.4.0 (PyPI + Ed25519 receipts/quote-lock + pre-commit + SARIF), ArgonMesh Proxy v1.1.0 (ghcr.io Two-Way Mandate Firewall), a2a-live-node v1.9.0 (x402-conformance 10/10 #294), Security Index, 12 Official Anthropic Registry MCP servers, and Agent Human Trainer.">
   <meta name="robots" content="index, follow">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev; connect-src 'self' https://a2a-live-node.khoap1220.workers.dev https://*.counter.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://img.shields.io; object-src 'none'; base-uri 'self';">
   <link rel="canonical" href="https://argonmesh.com/products/">
@@ -52,7 +52,7 @@
           Every ArgonMesh product is open to inspect, versioned with GPG-signed releases, and designed to drop directly into existing GitHub Actions, IDE/MCP runtimes, and autonomous agent fleets.
         </p>
         <div class="filter-bar" role="tablist" aria-label="Filter products by model">
-          <button type="button" class="preset-chip filter-chip active" data-catalog-filter="all">All Models (17)</button>
+          <button type="button" class="preset-chip filter-chip active" data-catalog-filter="all">All Models (18)</button>
           <button type="button" class="preset-chip filter-chip" data-catalog-filter="b2b">B2B · Engineering &amp; CI</button>
           <button type="button" class="preset-chip filter-chip" data-catalog-filter="b2a">B2A · Business-to-Agent</button>
           <button type="button" class="preset-chip filter-chip" data-catalog-filter="a2a">A2A · Agent-to-Agent</button>
@@ -77,18 +77,18 @@
           <article class="product-col" data-model-tags="b2b a2a">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">PYPI + ACTION · v1.3.2 · SARIF</span>
-                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.3.2 ↗</a>
+                <span class="pill pill-ok">PYPI + ACTION · v1.4.0 · SARIF</span>
+                <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">PyPI v1.4.0 ↗</a>
               </div>
               <h3>ArgonMesh Gate</h3>
-              <p>Zero-dependency GitHub Marketplace Action, 5-line <code>pre-commit</code> hook &amp; Python CLI (<code>pip install argonmesh-gate==1.3.2</code>) with <code>audit-mcp</code> JSON/JSONC config auditing (12 rules + auto-harden), <code>$GITHUB_STEP_SUMMARY</code> PR tables, SARIF 2.1.0 Code Scanning output, pure-Python RFC 8032 Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verification, and SSRF boundaries on every PR.</p>
+              <p>Zero-dependency GitHub Marketplace Action, 5-line <code>pre-commit</code> hook &amp; Python CLI (<code>pip install argonmesh-gate==1.4.0</code>) with <code>audit-mcp</code> JSON/JSONC config auditing (12 rules + auto-harden), zero-dep Ed25519 <code>fulfillment-receipt/1</code> &amp; <code>quote-lock/1</code> CLI verification, <code>$GITHUB_STEP_SUMMARY</code> PR tables, SARIF 2.1.0 Code Scanning output, pure-Python RFC 8032 Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f verification, and SSRF boundaries on every PR.</p>
             </div>
             <div class="code-snippet">
-              <pre>pip install argonmesh-gate==1.3.2
+              <pre>pip install argonmesh-gate==1.4.0
 argonmesh-gate scan-repo</pre>
               <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
                 <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.5);color:#38bdf8;">⭐ Star on GitHub ↗</a>
-                <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.3.2&#10;argonmesh-gate scan-repo">Copy PyPI CLI</button>
+                <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.4.0&#10;argonmesh-gate scan-repo">Copy PyPI CLI</button>
               </div>
             </div>
           </article>
@@ -96,17 +96,18 @@ argonmesh-gate scan-repo</pre>
           <article class="product-col" data-model-tags="b2b b2a a2a">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">RUNTIME · v1.0.1 · GHCR</span>
-                <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.0.1" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.0.1 ↗</a>
+                <span class="pill pill-ok">RUNTIME · v1.1.0 · GHCR</span>
+                <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.1.0" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Release v1.1.0 ↗</a>
               </div>
               <h3>ArgonMesh Proxy</h3>
-              <p>Zero-dependency self-hosted runtime firewall proxy for MCP &amp; A2A traffic. Enforces fail-closed SSRF egress blocks, prompt-injection &amp; tool-poisoning inspection, pure-Python Ed25519 + SLH-DSA AgentCard verification, Prometheus /metrics, and SHA-256 audit receipts.</p>
+              <p>Zero-dependency self-hosted runtime firewall &amp; Two-Way Buyer/Seller Mandate Firewall for MCP, A2A &amp; <code>x402 v2</code> traffic. Enforces persistent SQLite WAL spend/nonce caps, server-side <code>--trust-api-url</code> checks, fail-closed SSRF egress blocks, prompt-injection &amp; tool-poisoning inspection, pure-Python Ed25519 + SLH-DSA AgentCard verification, Prometheus <code>/metrics</code>, and SHA-256 audit receipts.</p>
             </div>
             <div class="code-snippet">
               <pre>docker run --rm -p 8080:8080 \
   ghcr.io/argonmesh/argonmesh-proxy:latest \
-  --upstream https://argonmesh.com --require-agent-card</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="docker run --rm -p 8080:8080 ghcr.io/argonmesh/argonmesh-proxy:latest --upstream https://argonmesh.com --require-agent-card">Copy Docker Cmd</button>
+  --upstream https://a2a-live-node.khoap1220.workers.dev \
+  --trust-api-url https://a2a-live-node.khoap1220.workers.dev/trust/score</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="docker run --rm -p 8080:8080 ghcr.io/argonmesh/argonmesh-proxy:latest --upstream https://a2a-live-node.khoap1220.workers.dev --trust-api-url https://a2a-live-node.khoap1220.workers.dev/trust/score">Copy Docker Cmd</button>
             </div>
           </article>
 
@@ -157,14 +158,33 @@ pytest -q</pre>
               <button type="button" class="preset-chip copy-cmd-btn" data-copy="git clone https://github.com/khoap1220-hue/agent-human-trainer&#10;pytest -q">Copy Clone Cmd</button>
             </div>
           </article>
+
+          <article class="product-col" data-model-tags="b2a a2a">
+            <div>
+              <div class="product-head">
+                <span class="pill pill-ok">EDGE LIVE · v1.9.0 · x402 10/10</span>
+                <a href="https://github.com/atsp-protocol/x402-conformance/pull/294" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">x402 #294 ↗</a>
+              </div>
+              <h3>a2a-live-node (Cloudflare Edge)</h3>
+              <p>Stateless Cloudflare Edge A2A v1.0.1 &amp; <code>x402 v2</code> verification node — <strong>x402-conformance 10/10 Maintainer-Verified (#294)</strong> with HSTS green, behavioral trust scoring (<code>GET /trust/score</code>), Ed25519 receipt notarization (<code>POST /notary/receipt</code>), and hybrid PQC AgentCard probing.</p>
+            </div>
+            <div class="code-snippet">
+              <pre>curl -sS "https://a2a-live-node.khoap1220.workers.dev/health"
+curl -sS "https://a2a-live-node.khoap1220.workers.dev/trust/score?domain=argonmesh.com"</pre>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
+                <a href="https://github.com/khoap1220-hue/a2a-live-node/releases/tag/v1.9.0" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(16,185,129,0.5);color:#34d399;">Release v1.9.0 ↗</a>
+                <button type="button" class="preset-chip copy-cmd-btn" data-copy="curl -sS &quot;https://a2a-live-node.khoap1220.workers.dev/health&quot;&#10;curl -sS &quot;https://a2a-live-node.khoap1220.workers.dev/trust/score?domain=argonmesh.com&quot;">Copy Curl Cmd</button>
+              </div>
+            </div>
+          </article>
         </div>
 
         <!-- Quick-Copy 5-Line pre-commit + 6-Line GitHub Action + Star & Empirical Research Strip -->
-        <div class="hairline-grid-3" style="margin-top:22px;" aria-label="Quick-copy pre-commit and GitHub Action configurations for ArgonMesh Gate v1.3.2">
+        <div class="hairline-grid-3" style="margin-top:22px;" aria-label="Quick-copy pre-commit and GitHub Action configurations for ArgonMesh Gate v1.4.0">
           <article class="product-col" data-model-tags="b2b b2a a2a" style="padding:24px;">
             <div>
               <div class="product-head">
-                <span class="pill pill-ok">5-LINE PRE-COMMIT · v1.3.2</span>
+                <span class="pill pill-ok">5-LINE PRE-COMMIT · v1.4.0</span>
                 <span class="mono" style="font-size:0.72rem;color:var(--text-secondary);">.pre-commit-config.yaml</span>
               </div>
               <h3>5-Line <code>.pre-commit-config.yaml</code></h3>
@@ -173,10 +193,10 @@ pytest -q</pre>
             <div class="code-snippet">
               <pre>repos:
   - repo: https://github.com/argonmesh/argonmesh-gate
-    rev: v1.3.2
+    rev: v1.4.0
     hooks:
       - id: argonmesh-gate-mcp # or argonmesh-gate-auto</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="repos:&#10;  - repo: https://github.com/argonmesh/argonmesh-gate&#10;    rev: v1.3.2&#10;    hooks:&#10;      - id: argonmesh-gate-mcp # or argonmesh-gate-auto">Copy 5-Line pre-commit</button>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="repos:&#10;  - repo: https://github.com/argonmesh/argonmesh-gate&#10;    rev: v1.4.0&#10;    hooks:&#10;      - id: argonmesh-gate-mcp # or argonmesh-gate-auto">Copy 5-Line pre-commit</button>
             </div>
           </article>
 
@@ -340,6 +360,6 @@ pytest -q</pre>
     </div>
   </footer>
 
-  <script src="/js/argonmesh.js?v=8" defer></script>
+  <script src="/js/argonmesh.js?v=9" defer></script>
 </body>
 </html>
