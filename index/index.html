@@ -65,10 +65,10 @@
         <div class="filter-bar" style="margin-top:16px;gap:10px;" aria-label="Open-Source ArgonMesh Stack">
           <a href="#cohort-transparency" class="preset-chip active" style="text-decoration:none;">0. Cohort Convergence &amp; Transparency ↓</a>
           <a href="https://github.com/argonmesh/security-index" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">1. Security Index Repo (Rubric v2.0) ↗</a>
-          <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">2. GitHub Marketplace · Gate v1.4.0 (SARIF) ↗</a>
-          <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.1.0" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">3. Runtime Proxy v1.1.0 (ghcr.io Mandate Firewall) ↗</a>
+          <a href="https://github.com/marketplace/actions/argonmesh-gate-a2a-hybrid-pqc-conformance" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">2. GitHub Marketplace · Gate v1.5.0 (SARIF) ↗</a>
+          <a href="https://github.com/argonmesh/argonmesh-proxy/releases/tag/v1.2.0" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">3. Runtime Proxy v1.2.0 (ghcr.io Mandate Firewall) ↗</a>
           <a href="https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.45);color:#38bdf8;">4. Research: 56.0% of 505 Endpoints in Advisory (CWE-347) ↗</a>
-          <a href="https://github.com/atsp-protocol/x402-conformance/pull/294" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(16,185,129,0.5);color:#34d399;">5. Edge Node v1.9.0 · x402 10/10 Verified (#294) ↗</a>
+          <a href="https://github.com/atsp-protocol/x402-conformance/pull/294" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;border-color:rgba(16,185,129,0.5);color:#34d399;">5. Edge Node v1.10.0 · x402 10/10 Verified (#294) ↗</a>
         </div>
 
         <!-- Above-The-Fold Live Audit & 2-Field Written RFQ Bar -->
@@ -165,7 +165,7 @@
               <a href="https://github.com/argonmesh/argonmesh-gate/issues/new?title=%5BReview%5D+MCP+Config+Auditor+Feedback" target="_blank" rel="noopener" class="preset-chip" style="text-decoration:none;">Leave Public Review / Report Bug on GitHub ↗</a>
             </div>
             <p class="mono" style="font-size:0.71rem;color:var(--text-muted);margin:10px 0 0;">
-              Privacy Guarantee: Audited strictly in local JavaScript inside your browser tab (JSON &amp; VS Code JSONC supported · 0 outbound requests). Need CI enforcement with SARIF 2.1.0? Run <code>pip install argonmesh-gate==1.4.0 &amp;&amp; argonmesh-gate audit-mcp .cursor/mcp.json --sarif-file mcp.sarif</code>.
+              Privacy Guarantee: Audited strictly in local JavaScript inside your browser tab (JSON &amp; VS Code JSONC supported · 0 outbound requests). Need CI enforcement with SARIF 2.1.0? Run <code>pip install argonmesh-gate==1.5.0 &amp;&amp; argonmesh-gate audit-mcp .cursor/mcp.json --sarif-file mcp.sarif</code>.
             </p>
           </div>
 
@@ -198,11 +198,11 @@
         </div>
 
         <!-- Zero-Friction Web-to-CI Conversion Strip: 5-Line pre-commit + 6-Line GitHub Action + Star CTA -->
-        <div class="hairline-grid-3" style="margin-top:20px;" aria-label="Drop-in CI and pre-commit enforcement for ArgonMesh Gate v1.4.0">
+        <div class="hairline-grid-3" style="margin-top:20px;" aria-label="Drop-in CI and pre-commit enforcement for ArgonMesh Gate v1.5.0">
           <article class="product-col" style="padding:22px;">
             <div>
               <div class="product-head" style="margin-bottom:10px;">
-                <span class="pill pill-ok">5-LINE PRE-COMMIT · v1.4.0</span>
+                <span class="pill pill-ok">5-LINE PRE-COMMIT · v1.5.0</span>
                 <span class="mono" style="font-size:0.71rem;color:var(--text-secondary);">.pre-commit-config.yaml</span>
               </div>
               <h3 style="font-size:1.05rem;">Block Leaked MCP Secrets Before Commit</h3>
@@ -211,10 +211,10 @@
             <div class="code-snippet">
               <pre>repos:
   - repo: https://github.com/argonmesh/argonmesh-gate
-    rev: v1.4.0
+    rev: v1.5.0
     hooks:
       - id: argonmesh-gate-mcp # or argonmesh-gate-auto</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="repos:&#10;  - repo: https://github.com/argonmesh/argonmesh-gate&#10;    rev: v1.4.0&#10;    hooks:&#10;      - id: argonmesh-gate-mcp # or argonmesh-gate-auto">Copy 5-Line pre-commit</button>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="repos:&#10;  - repo: https://github.com/argonmesh/argonmesh-gate&#10;    rev: v1.5.0&#10;    hooks:&#10;      - id: argonmesh-gate-mcp # or argonmesh-gate-auto">Copy 5-Line pre-commit</button>
             </div>
           </article>
 
@@ -241,18 +241,18 @@
           <article class="product-col" style="padding:22px;">
             <div>
               <div class="product-head" style="margin-bottom:10px;">
-                <span class="pill pill-ok">PYPI v1.4.0 · 0 RUNTIME DEPS</span>
+                <span class="pill pill-ok">PYPI v1.5.0 · 0 RUNTIME DEPS</span>
                 <a href="https://pypi.org/project/argonmesh-gate/" target="_blank" rel="noopener" class="mono" style="font-size:0.72rem;color:var(--accent-signal);">PyPI ↗</a>
               </div>
               <h3 style="font-size:1.05rem;">Install CLI &amp; Star on GitHub</h3>
               <p style="font-size:0.83rem;">Run 12-rule <code>mcp.json</code>, CWE-347 Hybrid PQC, and Ed25519 <code>fulfillment-receipt/1</code> &amp; <code>quote-lock/1</code> CLI checks locally in &lt;50ms.</p>
             </div>
             <div class="code-snippet">
-              <pre>pip install argonmesh-gate==1.4.0
+              <pre>pip install argonmesh-gate==1.5.0
 argonmesh-gate scan-repo</pre>
               <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;align-items:center;">
                 <a href="https://github.com/argonmesh/argonmesh-gate" target="_blank" rel="noopener" class="btn btn-white" style="min-height:34px;padding:0 13px;font-size:0.78rem;">⭐ Star argonmesh/argonmesh-gate on GitHub</a>
-                <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.4.0&#10;argonmesh-gate scan-repo">Copy PyPI CLI</button>
+                <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-gate==1.5.0&#10;argonmesh-gate scan-repo">Copy PyPI CLI</button>
               </div>
             </div>
           </article>
@@ -339,7 +339,7 @@ argonmesh-gate scan-repo</pre>
               <div class="standard-code" style="color:#34d399;">SELF-CHECK OR 48H WRITTEN FIX</div>
               <h4 style="margin:6px 0 8px;font-size:0.98rem;color:#ffffff;">Verify Your Endpoint in 5 Seconds</h4>
               <p style="font-size:0.82rem;margin:0 0 10px;line-height:1.55;color:var(--text-secondary);">
-                Run our open-source deterministic verifier locally (<code>pip install argonmesh-gate==1.4.0</code>) or request a written-only 48h PR fixing JCS + Ed25519/ML-DSA-65 signing &amp; CI gates.
+                Run our open-source deterministic verifier locally (<code>pip install argonmesh-gate==1.5.0</code>) or request a written-only 48h PR fixing JCS + Ed25519/ML-DSA-65 signing &amp; CI gates.
               </p>
               <div style="display:flex;gap:8px;flex-wrap:wrap;">
                 <a href="#idx-live-audit-url" class="preset-chip" style="text-decoration:none;border-color:rgba(56,189,248,0.55);color:#38bdf8;">Test Your AgentCard Free ↑</a>
@@ -524,6 +524,6 @@ argonmesh-gate scan-repo</pre>
     </div>
   </footer>
 
-  <script src="/js/index-board.js?v=14" defer></script>
+  <script src="/js/index-board.js?v=15" defer></script>
 </body>
 </html>

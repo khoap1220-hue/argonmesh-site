@@ -32,10 +32,10 @@
     "PQC_EMPTY_JWKS": 1
   },
   "verification_tool": {
-    "cli": "pip install argonmesh-gate==1.4.0 && argonmesh-gate scan-repo",
-    "gate_version": "1.4.0",
-    "proxy_version": "1.1.0",
-    "edge_node_version": "1.9.0",
+    "cli": "pip install argonmesh-gate==1.5.0 && argonmesh-gate scan-repo",
+    "gate_version": "1.5.0",
+    "proxy_version": "1.2.0",
+    "edge_node_version": "1.10.0",
     "x402_conformance": "10/10 Maintainer-Verified (https://github.com/atsp-protocol/x402-conformance/pull/294)",
     "trust_score_api": "https://a2a-live-node.khoap1220.workers.dev/trust/score",
     "notary_receipt_api": "https://a2a-live-node.khoap1220.workers.dev/notary/receipt",
