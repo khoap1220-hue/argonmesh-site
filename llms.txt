@@ -2,6 +2,8 @@
 
 > Canonical Origin: https://argonmesh.com
 > Global MCP & A2A Security Index (437+ Live Audits · Open Rubric v2.0.0): https://argonmesh.com/index/
+> Sample 48h Async Security Audit Deliverable ($490 Tier 1 · Zero Meetings): https://argonmesh.com/sample-audit/
+> Agency White-Label Overnight Overflow ($150 Pay-on-PR-Pass Trial): https://khoaphan.dev/whitelabel/
 > Security Index JSON Dataset: https://argonmesh.com/data/security-index.json
 > Verified B2B · B2A · A2A Exchange: https://argonmesh.com/exchange/
 > Product Catalog (18 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
@@ -33,11 +35,13 @@
    - Base Mainnet x402 Machine-to-Machine Settlement Catalog: `GET https://a2a-live-node.khoap1220.workers.dev/x402/bazaar`
 
 3. **ArgonMesh Protocol Lab (Embedded GitHub-Native Protocol Engineering)**
-   - Track Record: 51+ merged external OSS PRs across Rust, Go, TypeScript, and Python (Taskade MCP #179, Datalayer FastA2A #72, Hybro AI 6/6 merged, Sakana AI ShinkaEvolve, a2acards, Softeria), and 12 Official Anthropic MCP Registry servers.
+   - Track Record: 57+ merged external OSS PRs across Rust, Go, TypeScript, and Python (Taskade MCP #179, Datalayer FastA2A #72, Hybro AI 6/6 merged, Sakana AI ShinkaEvolve, a2acards, Softeria), `10/10` Maintainer-Verified `x402-conformance#294`, and 12 Official Anthropic MCP Registry servers.
+   - Sample 48h Audit Specimen: https://argonmesh.com/sample-audit/
    - Written Scope & Partnership Intake (`24/7` D1-persisted): `POST https://a2a-live-node.khoap1220.workers.dev/signals/rfq` or https://argonmesh.com/#intake
 
 ## Empirical Research & Benchmarks
 
+- AI Agents With Raw Wallets Have No Spending Cap (164 Live A2A Endpoints & Non-Custodial x402 Firewall): https://dev.to/khoap1220hue/ai-agents-with-raw-wallets-have-no-spending-cap-auditing-164-a2a-endpoints-a-3-minute-2kjd
 - Why 56.0% of 505 Public MCP & A2A Endpoints Land in Advisory — An Empirical Supply-Chain & CWE-347 Study: https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm
 - Open Deterministic Rubric v2.0.0 (`0` Pay-to-Score): https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md
 

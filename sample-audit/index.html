@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sample 48h Async Security Audit Deliverable — ArgonMesh</title>
+  <meta name="description" content="Inspect an actual redacted 48h ArgonMesh async security audit deliverable for an AI Agent / MCP / x402 payment stack: file:line findings, unified patch diff, pytest verification, and SHA-256 attestation — delivered in writing with zero live calls.">
+  <meta name="robots" content="index, follow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.counter.dev; connect-src 'self' https://a2a-live-node.khoap1220.workers.dev https://*.counter.dev; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://img.shields.io; object-src 'none'; base-uri 'self';">
+  <link rel="canonical" href="https://argonmesh.com/sample-audit/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sample 48h Async Security Audit Deliverable — ArgonMesh">
+  <meta property="og:description" content="Redacted specimen of a 48h ArgonMesh AI Agent / MCP / x402 security audit: 4 critical/high findings, tested unified patch diff, and zero-meeting written delivery ($490 Tier 1).">
+  <meta property="og:url" content="https://argonmesh.com/sample-audit/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/argonmesh.css?v=6">
+  <script src="https://cdn.counter.dev/script.js" data-id="3b1708c7-4d79-4e25-ae15-eb63a3c45224" data-utcoffset="7" defer></script>
+  <style>
+    .specimen-banner {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+    .specimen-banner strong { color: #f8fafc; }
+    .audit-table-wrap { overflow-x: auto; margin: 18px 0 28px; border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; }
+    .audit-table { width: 100%; border-collapse: collapse; font-size: 0.86rem; text-align: left; }
+    .audit-table th, .audit-table td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.08); vertical-align: top; }
+    .audit-table th { background: rgba(15, 23, 42, 0.85); color: #94a3b8; font-family: 'JetBrains Mono', monospace; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .sev-crit { color: #fb7185; font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+    .sev-high { color: #fbbf24; font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+    .sev-pass { color: #34d399; font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+    .code-panel {
+      background: #0b0f17;
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 10px;
+      padding: 16px 18px;
+      overflow-x: auto;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      line-height: 1.55;
+      color: #e2e8f0;
+      margin: 14px 0 24px;
+    }
+    .diff-del { color: #fb7185; }
+    .diff-add { color: #34d399; }
+    .diff-hdr { color: #38bdf8; }
+    .deliverable-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 22px 0; }
+    .deliverable-card { background: rgba(15, 23, 42, 0.65); border: 1px solid rgba(255,255,255,0.12); border-radius: 10px; padding: 18px; }
+    .deliverable-card h3 { font-size: 0.96rem; margin: 0 0 8px; color: #f8fafc; }
+    .deliverable-card p { font-size: 0.84rem; color: var(--text-secondary); margin: 0; line-height: 1.55; }
+    .cta-strip {
+      background: linear-gradient(135deg, rgba(14,165,233,0.14), rgba(16,185,129,0.12));
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      border-radius: 12px;
+      padding: 24px;
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="/" class="brand-link" aria-label="ArgonMesh Home">
+        <span class="brand-mark"><img src="/favicon.svg" alt="" width="20" height="20"></span>
+        <span>ArgonMesh</span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-sub">SAMPLE 48H DELIVERABLE</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="/index/">Security Index</a>
+        <a href="/sample-audit/" aria-current="page" style="color:#38bdf8;">Sample 48h Audit</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security &amp; Trust</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="/#intake" class="nav-primary">Request 48h Scope ($490)</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding: 48px 20px 80px; max-width: 1040px;">
+    <div class="hero-kicker" style="margin-bottom: 14px;">
+      <span class="status-dot"></span>
+      <span>REDACTED SPECIMEN · TIER 1 ASYNC SECURITY AUDIT ($490 · 48H SLA · ZERO MEETINGS)</span>
+    </div>
+    <h1 class="hero-title" style="font-size: clamp(1.85rem, 3.6vw, 2.75rem); margin-bottom: 14px;">
+      What You Actually Receive in <span>48 Hours</span> (Without a Single Zoom Call)
+    </h1>
+    <p class="hero-lead" style="max-width: 78ch; margin-bottom: 24px;">
+      Every <strong>Tier 1 Pre-Audit + Critical Fix PR ($490)</strong> ships as a written, line-grounded engineering package: verified <code>file:line</code> vulnerability findings, a merge-ready GPG-signed Pull Request with failing-to-passing unit tests, and an offline verification receipt. Below is a redacted specimen modeled on real flaws observed across our 164-endpoint A2A survey and <code>x402</code> production deployments.
+    </p>
+
+    <div class="specimen-banner">
+      <strong>Specimen Metadata:</strong> Target: <code>redacted-fintech-agent-gateway</code> (Python 3.12 + TypeScript MCP Server + Base <code>x402 v2</code> Seller/Buyer) · Audit Window: <code>36h</code> async · Independent Verification Baseline: <code>argonmesh-gate v1.5.0</code> + <code>argonmesh-proxy v1.2.0</code> + <code>atsp-protocol/x402-conformance#294</code> (<code>10/10</code> Maintainer-Verified) · Fund Custody: <code>0% (Non-Custodial)</code>.
+    </div>
+
+    <section aria-labelledby="sec-findings">
+      <h2 id="sec-findings" class="section-title" style="font-size: 1.4rem;">1. Verified Findings Summary (<code>file:line</code> Grounded)</h2>
+      <div class="audit-table-wrap">
+        <table class="audit-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Severity</th>
+              <th>Coordinate</th>
+              <th>Mechanism &amp; Exploit Impact</th>
+              <th>Status in PR</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>AM-F01</code></td>
+              <td><span class="sev-crit">CRITICAL</span></td>
+              <td><code>src/auth/jws_verify.py:42</code></td>
+              <td><strong>CWE-347 Inline Key &amp; <code>alg: none</code> Bypass:</strong> Verifier extracts <code>jwk</code> directly from the untrusted JWS header instead of pinning the issuer's HTTPS JWKS, allowing forged A2A AgentCards and payment receipts.</td>
+              <td><span class="sev-pass">PATCHED + 6 TESTS</span></td>
+            </tr>
+            <tr>
+              <td><code>AM-F02</code></td>
+              <td><span class="sev-crit">CRITICAL</span></td>
+              <td><code>src/x402/mandate.py:118</code></td>
+              <td><strong>SPEC_CLASS_09 Float Spend &amp; Unbounded Retry Drain:</strong> Uses IEEE-754 <code>float</code> for USDC caps and lacks persistent nonce replay tracking; concurrent retries drain the agent wallet past the daily limit.</td>
+              <td><span class="sev-pass">PATCHED + 8 TESTS</span></td>
+            </tr>
+            <tr>
+              <td><code>AM-F03</code></td>
+              <td><span class="sev-high">HIGH</span></td>
+              <td><code>src/mcp/tools_registry.ts:89</code></td>
+              <td><strong>Indirect Prompt Injection &amp; SSRF Pivot:</strong> Tool description forwards unsanitized external text into shell/HTTP fetcher without RFC1918 / metadata IP (<code>169.254.169.254</code>) egress blocking.</td>
+              <td><span class="sev-pass">PATCHED + 5 TESTS</span></td>
+            </tr>
+            <tr>
+              <td><code>AM-F04</code></td>
+              <td><span class="sev-high">HIGH</span></td>
+              <td><code>src/http/x402_challenge.ts:54</code></td>
+              <td><strong>x402-P6 Header Overflow &amp; Missing HSTS:</strong> Base64 <code>PAYMENT-REQUIRED</code> header reaches <code>8,680 B</code> (&gt; <code>8,192 B</code> nginx / <code>aiohttp</code> limit) and omits <code>Strict-Transport-Security</code> on HTTPS <code>402</code> responses.</td>
+              <td><span class="sev-pass">PATCHED + CI GATE</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="sec-diff">
+      <h2 id="sec-diff" class="section-title" style="font-size: 1.4rem;">2. Sample Merge-Ready Patch Diff Included in Delivery</h2>
+      <pre class="code-panel"><code><span class="diff-hdr">--- a/src/x402/mandate.py</span>
+<span class="diff-hdr">+++ b/src/x402/mandate.py</span>
+<span class="diff-hdr">@@ -115,9 +115,21 @@ class BuyerMandateGuard:</span>
+<span class="diff-del">-    def approve(self, amount_usd: float, nonce: str) -&gt; bool:</span>
+<span class="diff-del">-        if amount_usd &gt; self.max_tx_usd:</span>
+<span class="diff-del">-            return False</span>
+<span class="diff-del">-        self.daily_spent += amount_usd</span>
+<span class="diff-del">-        return True</span>
+<span class="diff-add">+    def approve(self, amount_minor: int, nonce: str) -&gt; MandateDecision:</span>
+<span class="diff-add">+        # SPEC_CLASS_09: Reject bool/float/negative values fail-closed</span>
+<span class="diff-add">+        if isinstance(amount_minor, bool) or not isinstance(amount_minor, int) or amount_minor &lt;= 0:</span>
+<span class="diff-add">+            return MandateDecision.deny("INVALID_MINOR_UNIT", daily_remaining=self.remaining_minor())</span>
+<span class="diff-add">+        with self._wal_tx():</span>
+<span class="diff-add">+            if self._nonce_exists(nonce):</span>
+<span class="diff-add">+                return MandateDecision.deny("MANDATE_NONCE_REPLAY_BLOCKED", daily_remaining=self.remaining_minor())</span>
+<span class="diff-add">+            if amount_minor &gt; self.max_tx_minor:</span>
+<span class="diff-add">+                return MandateDecision.deny("MANDATE_TX_LIMIT_EXCEEDED", daily_remaining=self.remaining_minor())</span>
+<span class="diff-add">+            if self._spent_today() + amount_minor &gt; self.max_daily_minor:</span>
+<span class="diff-add">+                return MandateDecision.deny("MANDATE_DAILY_BUDGET_EXCEEDED", daily_remaining=self.remaining_minor())</span>
+<span class="diff-add">+            self._reserve_and_record_nonce(nonce, amount_minor)</span>
+<span class="diff-add">+            return MandateDecision.allow(daily_remaining=self.remaining_minor())</span></code></pre>
+    </section>
+
+    <section aria-labelledby="sec-proof">
+      <h2 id="sec-proof" class="section-title" style="font-size: 1.4rem;">3. Deterministic CI &amp; Offline Verification Proof</h2>
+      <pre class="code-panel"><code>$ PYTHONDONTWRITEBYTECODE=1 pytest -q tests/test_mandate_invariants.py tests/test_jws_cwe347.py
+...................                                                      [100%]
+19 passed in 0.41s
+
+$ argonmesh-gate probe-x402 "https://staging.redacted-target.example/x402/audit"
+[ArgonMesh Gate] probe-x402 PASS | 100/100 (6/6 checks) | HSTS=OK | P6=5788B&lt;=8192B | R24=OK
+
+Attestation Seal: sha256:7069dc2d34614cceb61a257e1366f9d1... (0 runtime deps · GPG Verified)</code></pre>
+    </section>
+
+    <section aria-labelledby="sec-what-included">
+      <h2 id="sec-what-included" class="section-title" style="font-size: 1.4rem;">4. Delivery Mechanics (Built for CTOs &amp; Boutique Agencies)</h2>
+      <div class="deliverable-grid">
+        <div class="deliverable-card">
+          <h3>Zero Live Meetings</h3>
+          <p>All intake, clarifying questions, PR review comments, and final handoff stay in writing (GitHub PRs, Linear, Email) plus silent terminal/CI captures. NDA-ready from day one.</p>
+        </div>
+        <div class="deliverable-card">
+          <h3>Fixed Scope &amp; Fast Settlement</h3>
+          <p><strong>Tier 1 ($490 · 48h):</strong> Full written audit + 1 critical fix PR with unit tests (100% credited toward Tier 2). Direct Wise / Payoneer / Invoice or Base USDC.</p>
+        </div>
+        <div class="deliverable-card">
+          <h3>Agency White-Label Ready</h3>
+          <p>Running an AI / AppSec agency and need overnight UTC+7 async overflow? Start with a <a href="https://khoaphan.dev/whitelabel/" target="_blank" rel="noopener" style="color:#38bdf8;">$150 Pay-on-PR-Pass Trial Ticket ↗</a> (zero client contact, unbranded commits).</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-strip">
+      <div>
+        <div class="mono" style="font-size:0.76rem;color:#34d399;margin-bottom:4px;">READY FOR YOUR REPO OR CLIENT STACK?</div>
+        <h2 style="margin:0 0 6px;font-size:1.3rem;color:#ffffff;">Send a repo URL or spec — written scope reply in &lt; 12h</h2>
+        <p style="margin:0;font-size:0.88rem;color:var(--text-secondary);">Non-custodial · NDA-ready · 57+ merged external OSS PRs · 10/10 independent x402 conformance verified.</p>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="/#intake" class="btn btn-white">Start Tier 1 Audit ($490)</a>
+        <a href="https://khoaphan.dev/whitelabel/" target="_blank" rel="noopener" class="btn btn-outline">Agency White-Label ($150 Trial) ↗</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">ArgonMesh</strong> · Non-Custodial AI Agent Security · Principal Architect: <a href="https://khoaphan.dev" style="color:var(--text-secondary);">Khoa Phan</a> (<code>khoa@khoaphan.dev</code>)
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/index/">Security Index</a>
+        <a href="/sample-audit/">Sample 48h Audit</a>
+        <a href="/products/">Products</a>
+        <a href="/security/">Security Center</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
