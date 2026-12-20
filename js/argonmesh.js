@@ -587,7 +587,7 @@
       b2b: {
         heading: "B2B: Eliminate hidden MCP tool poisoning & AI test regressions before merge",
         pain: "Engineering teams connecting third-party MCP servers and autonomous coding agents face silent prompt injections inside tool descriptions (<IMPORTANT>, zero-width chars) and LLM-generated PRs that strip tests or violate business invariants.",
-        fix: "<strong>ArgonMesh Gate (v1.5.0)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, <code>audit-mcp</code> JSONC config auditing, pure-Python Ed25519 + SLH-DSA verification, signed <code>fulfillment-receipt/1</code> &amp; <code>quote-lock/1</code> CLI proofs, 14-class spec audits, and Gen-5 AST Patch Guards directly in <code>pre-commit</code> and GitHub Actions with zero external runtime dependencies.",
+        fix: "<strong>ArgonMesh Gate (v1.5.1)</strong> + <strong>Agent Human Trainer</strong> run deterministic 5-layer tool-poisoning detection, <code>audit-mcp</code> JSONC config auditing, pure-Python Ed25519 + SLH-DSA verification, signed <code>fulfillment-receipt/1</code> &amp; <code>quote-lock/1</code> CLI proofs, 14-class spec audits, and Gen-5 AST Patch Guards directly in <code>pre-commit</code> and GitHub Actions with zero external runtime dependencies.",
         demoLabel: "Run B2B Exploit Simulation",
         demoPreset: "tool-poisoning",
         repoHref: "https://github.com/argonmesh/argonmesh-gate",
@@ -609,26 +609,26 @@
       b2a: {
         heading: "B2A: Turn enterprise APIs into resilient, machine-callable agent endpoints",
         pain: "When businesses expose SaaS APIs, billing, or webhooks to AI buyers and external agents, dropped nullable OpenAPI types, non-idempotent retries, and unverified payment payloads break automation silently.",
-        fix: "<strong>ArgonMesh Proxy (v1.2.0)</strong> (Two-Way Buyer/Seller Mandate Firewall, SQLite WAL, <code>--trust-api-url</code>) + <strong>a2a-live-node (v1.10.0 · x402 10/10 #294)</strong> + <strong>12 Anthropic Registry MCPs</strong> enforce strict OpenAPI-to-Zod schemas, signed <code>fulfillment-receipt/1</code> proofs, and Base Mainnet EIP-3009 replay protection.",
+        fix: "<strong>ArgonMesh Proxy (v1.3.0)</strong> (Two-Way Buyer/Seller Mandate Firewall, SQLite WAL, <code>--trust-api-url</code>) + <strong>a2a-live-node (v1.10.1 · x402 10/10 #294)</strong> + <strong>12 Anthropic Registry MCPs</strong> enforce strict OpenAPI-to-Zod schemas, signed <code>fulfillment-receipt/1</code> proofs, and Base Mainnet EIP-3009 replay protection.",
         demoLabel: "Test Live B2A Endpoint",
         demoPreset: "clean-card",
         repoHref: "https://github.com/argonmesh/argonmesh-gate",
-        termTitle: "edge-bridge · argonmesh-gate (PyPI v1.5.0 + x402 10/10 #294)",
+        termTitle: "edge-bridge · argonmesh-gate (PyPI v1.5.1 + x402 10/10 #294)",
         termBadge: "VERIFIED · <10MS",
         termBadgeClass: "pill pill-ok",
         termHtml:
-          '<span class="t-dim">$ pip install argonmesh-gate==1.5.0 &amp;&amp; argonmesh-gate probe https://argonmesh.com --strict-v1</span>\n' +
+          '<span class="t-dim">$ pip install argonmesh-gate==1.5.1 &amp;&amp; argonmesh-gate probe https://argonmesh.com --strict-v1</span>\n' +
           '<span class="t-cyan">[b2a]</span> Validating OpenAPI nullable schema + EIP-3009 nonce uniqueness...\n' +
           '<span class="t-green">[PASS] SCHEMA_NULLABLE_STRICT</span>  anyOf/oneOf/enum null types preserved\n' +
           '<span class="t-green">[PASS] X402_MINOR_UNIT_INT</span>     Exact integer wei/usdc math (0 float drift)\n' +
           '<span class="t-green">[PASS] IDEMPOTENCY_LOCK</span>        Duplicate webhook replay rejected (409)\n\n' +
           '<span class="t-green">RESULT: B2A READY — Safe for autonomous AI buyers &amp; agents.</span>',
-        cmd: "pip install argonmesh-gate==1.5.0"
+        cmd: "pip install argonmesh-gate==1.5.1"
       },
       a2a: {
         heading: "A2A: Pin autonomous peer identity with post-quantum signatures & SSRF confinement",
         pain: "Autonomous agents discovering remote /.well-known/agent-card.json endpoints can be hijacked via AgentCard spoofing, redirected to internal metadata IPs (169.254.169.254), or exposed to harvest-now-decrypt-later key compromise.",
-        fix: "<strong>a2a-live-node (v1.10.0 · HSTS green · /trust/score · /notary/receipt)</strong> and <strong>ArgonMesh Edge Gate</strong> enforce public-HTTPS SSRF confinement and verify dual hybrid <strong>Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f</strong> JWS signatures across federated peers in real time.",
+        fix: "<strong>a2a-live-node (v1.10.1 · HSTS green · /trust/score · /notary/receipt)</strong> and <strong>ArgonMesh Edge Gate</strong> enforce public-HTTPS SSRF confinement and verify dual hybrid <strong>Ed25519 + NIST FIPS 205 SLH-DSA-SHA2-128f</strong> JWS signatures across federated peers in real time.",
         demoLabel: "Simulate A2A SSRF Block",
         demoPreset: "ssrf-leak",
         repoHref: "https://argonmesh.com/.well-known/agent-card.json",
