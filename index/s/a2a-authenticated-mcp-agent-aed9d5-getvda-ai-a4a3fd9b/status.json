@@ -4,7 +4,7 @@
   "name": "authenticated-mcp-agent-aed9d5.getvda.ai",
   "kind": "a2a",
   "isFirstParty": false,
-  "externalRank": 80,
+  "externalRank": 82,
   "grade": "Standard B",
   "score": 62,
   "maxScore": 100,
@@ -25,7 +25,7 @@
   "hasHsts": false,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 441,
+  "latencyMs": 549,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
@@ -36,7 +36,7 @@
     "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b.svg"
 }

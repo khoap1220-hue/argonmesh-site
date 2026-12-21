@@ -6,11 +6,11 @@
   "isFirstParty": false,
   "externalRank": 1,
   "grade": "Verified A+",
-  "score": 97,
+  "score": 98,
   "maxScore": 100,
   "dimensions": {
     "M1": 25,
-    "M2": 17,
+    "M2": 18,
     "M3": 25,
     "M4": 15,
     "M5": 15
@@ -21,17 +21,15 @@
     "LIVE_JWKS",
     "x402"
   ],
-  "signals": [
-    "HIGH_CARD_LATENCY"
-  ],
+  "signals": [],
   "hasHsts": true,
   "hasSignature": true,
   "hasLiveJwks": true,
-  "latencyMs": 2352,
+  "latencyMs": 1988,
   "top10HardGatePassed": true,
   "top10HardGateMissing": [],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-llpro-ai-0b2f5176/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-llpro-ai-0b2f5176.svg"
 }

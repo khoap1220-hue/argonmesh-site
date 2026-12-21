@@ -4,7 +4,7 @@
   "name": "lcstudios.tv",
   "kind": "a2a",
   "isFirstParty": false,
-  "externalRank": 46,
+  "externalRank": 49,
   "grade": "Standard B",
   "score": 67,
   "maxScore": 100,
@@ -26,7 +26,7 @@
   "hasHsts": true,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 1032,
+  "latencyMs": 1022,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
@@ -36,7 +36,7 @@
     "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-lcstudios-tv-fb0effd3/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lcstudios-tv-fb0effd3.svg"
 }

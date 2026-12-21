@@ -6,11 +6,11 @@
   "isFirstParty": true,
   "externalRank": null,
   "grade": "Standard A",
-  "score": 93,
+  "score": 91,
   "maxScore": 100,
   "dimensions": {
     "M1": 25,
-    "M2": 13,
+    "M2": 11,
     "M3": 25,
     "M4": 15,
     "M5": 15
@@ -27,13 +27,13 @@
   "hasHsts": false,
   "hasSignature": true,
   "hasLiveJwks": true,
-  "latencyMs": 258,
+  "latencyMs": 1839,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-khoaphan-dev-fdd7f1bd/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-khoaphan-dev-fdd7f1bd.svg"
 }

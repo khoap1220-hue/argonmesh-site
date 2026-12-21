@@ -4,7 +4,7 @@
   "name": "safetocall.xyz",
   "kind": "a2a",
   "isFirstParty": false,
-  "externalRank": 26,
+  "externalRank": 24,
   "grade": "Standard B",
   "score": 73,
   "maxScore": 100,
@@ -26,7 +26,7 @@
   "hasHsts": true,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 1939,
+  "latencyMs": 1705,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
@@ -35,7 +35,7 @@
     "MISSING_LIVE_JWKS"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-safetocall-xyz-0f7e112b/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-safetocall-xyz-0f7e112b.svg"
 }

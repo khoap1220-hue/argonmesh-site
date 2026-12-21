@@ -27,7 +27,7 @@
   "hasHsts": false,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 851,
+  "latencyMs": 1049,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
@@ -38,7 +38,7 @@
     "INCOMPLETE_M4_DOCS_HYGIENE (7/15)"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-marchbreak-fun-daa656f1/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-marchbreak-fun-daa656f1.svg"
 }
