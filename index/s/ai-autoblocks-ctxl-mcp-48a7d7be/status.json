@@ -4,7 +4,7 @@
   "name": "ai.autoblocks/ctxl-mcp",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 55,
+  "externalRank": 63,
   "grade": "Standard B",
   "score": 91,
   "maxScore": 100,
@@ -28,7 +28,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ai-autoblocks-ctxl-mcp-48a7d7be/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-autoblocks-ctxl-mcp-48a7d7be.svg"
 }
