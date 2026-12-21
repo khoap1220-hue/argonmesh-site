@@ -19,6 +19,12 @@
     <priority>0.98</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/a2a/leaderboard.json</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/all/</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -865,8 +871,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ac-colleague-meeting-polls-eaa16f87/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ac-compare-air-conditioners-873ae1db/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -907,6 +919,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/academy-careercopilot-career-co-pilot-51c0b0eb/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/academy-jasonlau-classes-ffe9ad98/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -926,7 +944,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ad-apogee-apogee-b4853e62/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -962,7 +980,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ad-tributs-mcp-2702aa8f/</loc>
-    <lastmod>2026-11-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -992,7 +1010,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ae-brainy-brainy-48-1dd36a10/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1063,8 +1081,14 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ae-hirevana-hirevana-7ae1fce5/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ae-mrk-dubai-property-b674c317/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1076,7 +1100,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ae-ovation-properties-45b1e9af/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1088,7 +1112,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ae-projectory-mcp-a5fe2e1e/</loc>
-    <lastmod>2026-11-02</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1111,6 +1135,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ae-wevalue-wevalue-ai-1cfbb638/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/aero-avioverse-library-e8ea8a43/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -1119,6 +1149,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/aero-events-events-9e4743b5/</loc>
     <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/aero-vibe-vibe-talk-c49993e1/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1142,13 +1178,13 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/africa-transfersco-fares-bc995321/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/africa-transfersco-transfers-bfc2c0c0/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1167,6 +1203,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ag-kaswari-kaswari-ag-d89d56d1/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ag-rainbow-swap-5ea3e900/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1255,6 +1297,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-01010101-switchcheck-fe9a26bf/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-01010101-tools-capability-map-4cba07ac/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-0miss-receptionist-2447d1c3/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -1279,8 +1333,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://argonmesh.com/index/s/ai-1alexander-ai-visibility-tracker-82a6c03a/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <loc>https://argonmesh.com/index/s/ai-14all-14all-4dd7b940/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-1alexander-watchfire-f1361c58/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1321,6 +1381,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-51studio-studio-a3b43550/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-69ai-69ai-77282aff/</loc>
     <lastmod>2026-09-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1334,7 +1400,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-a1lane-a1lane-2f0f33cf/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1347,6 +1413,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-a2uicatalog-docs-28781977/</loc>
     <lastmod>2026-11-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-a7s-a7s-2e0eeb0f/</loc>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1369,6 +1441,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-ablion-ablion-zdr-mcp-c37443a7/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-abmeter-abmeter-40e7efc2/</loc>
     <lastmod>2026-08-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1376,7 +1454,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-academichumanizer-academic-humanizer-2591b685/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1388,7 +1466,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-achiral-mcp-05233ef2/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1407,6 +1485,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-acquisity-mcp-d174d7df/</loc>
     <lastmod>2026-11-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-actionplane-mcp-2f4c3a80/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1442,7 +1526,13 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-adctrl-adctrl-faf84b27/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-adequata-axolotl-agent-api-2e92add1/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1454,7 +1544,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-adge-nexus-32191ca0/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1509,6 +1599,18 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-adplane-google-ads-0e4d6f5b/</loc>
     <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-adplay-maker-76881edf/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-adplay-research-14a173d3/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1610,7 +1712,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-affogato-affogato-1e2674a3/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1623,6 +1725,18 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-afmr-discovery-7487ffbc/</loc>
     <lastmod>2026-08-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-agami-agami-core-44704685/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-agami-public-data-e9931171/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1652,7 +1766,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-agent-neo-neo-68d52cf2/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2108,7 +2222,13 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-agentplaybooks-agentplaybooks-32d0b8ba/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-agentpublish-agentpublish-c82f783d/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2132,13 +2252,19 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-agentsmcp-agentsmcp-ad4849aa/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-agentspeaks-agentspeaks-04541338/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-agentsrank-agentsrank-28f13ac8/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2270,7 +2396,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-agilex-service-docs-14f53184/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2366,7 +2492,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-ailattice-ailattice-9709322c/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2383,6 +2509,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-ainativeoperators-design-hub-01f8ab27/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-aiphotoanimator-photo-animator-e174c231/</loc>
     <lastmod>2026-10-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -2395,6 +2527,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-aircaps-docs-84790b1b/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-airpulse-airpulse-b9de8fe6/</loc>
     <lastmod>2026-11-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -2403,6 +2541,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-airshelf-catalog-359143b9/</loc>
     <lastmod>2026-06-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-airshelf-mcp-toolbox-326184a8/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2432,13 +2576,19 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-aistlabs-aistlabs-458db5fa/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-aitopia-aitopia-920f78e0/</loc>
     <lastmod>2026-10-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-aivideomaker-ai-video-maker-6a8dbe6d/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2498,7 +2648,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-alexein-memory-3cb37aa4/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2527,14 +2677,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-alison-alison-mcp-b30780da/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-alleads-alleads-eaa9c511/</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://argonmesh.com/index/s/ai-allgasnobrakes-agnb-6b2b64b2/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <loc>https://argonmesh.com/index/s/ai-allgas-mcp-e57dffa6/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-almutun-library-0d22f44c/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2587,6 +2749,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-alvinsclub-deal-deal-a818143e/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-alvinsclub-studio-brandpilot-b400464c/</loc>
     <lastmod>2026-10-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -2631,6 +2799,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-amigurumi-patterns-66fefe8f/</loc>
     <lastmod>2026-11-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-amz666-amz666-mcp-d5aa6505/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2690,7 +2864,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-ankimcp-anki-mcp-server-e1b2841e/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2715,6 +2889,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-anomalyarmor-armor-mcp-effbe887/</loc>
     <lastmod>2026-04-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-anosys-mcp-0369c99b/</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2750,7 +2930,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-anywhereintelligence-switchboard-d574115e/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2858,13 +3038,13 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-aqta-seal-4d78bea1/</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-aquex-reasonbook-fda641a8/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2899,6 +3079,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-architecturestudio-architecture-studio-354c4f18/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-architool-architool-9d2eff65/</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
@@ -2913,6 +3099,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-arclan-registry-10e0e53f/</loc>
     <lastmod>2026-09-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-arcopolis-arcopolis-e4ab15a1/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -2978,7 +3170,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-arpi-arpi-mcp-12e9177e/</loc>
-    <lastmod>2026-07-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3001,6 +3193,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-article11-public-readonly-9bf234be/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-artidrop-artidrop-2b265a0b/</loc>
     <lastmod>2026-04-17</lastmod>
     <changefreq>weekly</changefreq>
@@ -3015,6 +3213,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-artil-artil-9dbaf5a7/</loc>
     <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-artister-artister-76248750/</loc>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3109,6 +3313,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-assetmonkey-game-assets-f5ed83f4/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-assistable-assistable-867873bd/</loc>
     <lastmod>2026-10-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -3116,7 +3326,19 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-astreus-api-aaeaf5d3/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-astrocodex-charts-2707fbe5/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-astrocodex-engine-a5ca3866/</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3230,7 +3452,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-audiopod-audiopod-d51ac8e1/</loc>
-    <lastmod>2026-10-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3254,7 +3476,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-augmentev-fabric-verify-00ae4dc2/</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3279,6 +3501,18 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-auralogs-auralogs-d354acff/</loc>
     <lastmod>2026-06-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-aureality-mcp-69b4cb0e/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-ausvector-mcp-8332e12d/</loc>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3339,6 +3573,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-autobound-signals-489d0e8c/</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-automater-automater-cloud-8d49b569/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3409,6 +3649,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-avaloncompany-ai-search-geo-auditor-03b8ee4f/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-avaloncompany-prompt-injection-rag-crawler-25445107/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-avaloncompany-web-content-url-tools-2dd9333e/</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3451,6 +3703,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-awardy-awardy-cebcafe1/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-awen-awen-c7fde997/</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -3475,6 +3733,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-axyome-xm-e17b302f/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-ayewatch-monitors-6033a8ac/</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -3482,7 +3746,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-azlex-azlex-3a504ab3/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3494,7 +3758,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-azwell-apps-cytric-cytrix-c65709c0/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3613,6 +3877,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-bakeragent-baker-c1a636cf/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-balancos-mcp-d67d59b6/</loc>
     <lastmod>2026-09-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -3637,6 +3907,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://argonmesh.com/index/s/ai-bankanalysis-bankanalysis-3ecc4573/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://argonmesh.com/index/s/ai-bankee-inferventis-mcp-f81bd977/</loc>
     <lastmod>2026-04-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -3650,7 +3926,7 @@
   </url>
   <url>
     <loc>https://argonmesh.com/index/s/ai-bareun-bareun-ff66c66a/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3663,6 +3939,12 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-baseedgelabs-catalog-8730a050/</loc>
     <lastmod>2026-11-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-baseedgelabs-store-d0f70113/</loc>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -3687,6 +3969,342 @@
   <url>
     <loc>https://argonmesh.com/index/s/ai-bassethound-bassethound-a4f121cc/</loc>
     <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bazichart-bazichart-mcp-fff5dae4/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bazzly-bazzly-dc5cde30/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bcited-bcited-4ea5b7b3/</loc>
+    <lastmod>2026-09-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beatbandit-beatbandit-1d4474f0/</loc>
+    <lastmod>2026-07-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beatra-beatra-7c86debf/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beatview-beatview-d418c792/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beefi-mcp-edbe28e6/</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beevr-beevr-a81c17d6/</loc>
+    <lastmod>2026-10-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beexcellent-excellent-0349b848/</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beexcellent-reference-bda65382/</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beket-audit-a4e4b832/</loc>
+    <lastmod>2026-08-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-beliefstate-investor-research-1878f573/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-belo-belo-5efc44f9/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-benchgecko-benchgecko-e47fcf25/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-benchlm-data-ed930ddf/</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-benlo-ads-7564a012/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-benroberts-b4-index-5b858741/</loc>
+    <lastmod>2026-07-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-betslipdoctor-mcp-55c1299d/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-betterfind-betterfind-2126d3f0/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-betterpost-server-9b3a1ae8/</loc>
+    <lastmod>2026-07-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bettershell-resume-builder-c6b44ee6/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bezal-local-commerce-9997b0ae/</loc>
+    <lastmod>2026-03-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bidbetter-collector-car-values-3001ba12/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bidclub-bidclub-bffd0d22/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-biddeed-biddeed-mcp-c4e52552/</loc>
+    <lastmod>2026-07-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-biel-biel-ai-b09561ce/</loc>
+    <lastmod>2026-07-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bigredbutton-local-services-cd02cf46/</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bindry-bindry-03e6c6dc/</loc>
+    <lastmod>2026-10-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bithuman-characters-f1aee0e5/</loc>
+    <lastmod>2026-10-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bithuman-docs-d59225a1/</loc>
+    <lastmod>2026-10-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bitroad-bitroad-a0509905/</loc>
+    <lastmod>2026-08-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bittlebits-bittlebits-2e0e7aff/</loc>
+    <lastmod>2026-06-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bittuitive-api-bittuitive-052353b0/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bixia-agentic-gateway-c40750a2/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bizmoon-regulatory-44cc91db/</loc>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bizmuse-bizmuse-f6bbc15b/</loc>
+    <lastmod>2026-07-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blast-radius-blast-radius-2df27114/</loc>
+    <lastmod>2026-06-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blaze-app-blaze-cfa1357a/</loc>
+    <lastmod>2026-10-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blaze-dfy-blaze-19e80a66/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blinibot-agent-lounge-2c526c34/</loc>
+    <lastmod>2026-10-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blipsmith-sound-effects-2d424449/</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blitz-api-b2b-data-b8f54723/</loc>
+    <lastmod>2026-10-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bloopo-bloopo-6f424136/</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blopus-search-9232bd14/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-blubiu-blubiu-mcp-6e051071/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bluebed-property-new-launches-496a35cd/</loc>
+    <lastmod>2026-11-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bluebox-mcp-17bd6769/</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bluemetal-mcp-e1cfd2e3/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bluenexus-universal-mcp-11d85df2/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bluerate-loan-officers-3d57ecff/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bnbgenius-mcp-14d458cf/</loc>
+    <lastmod>2026-10-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-boardmark-boardmark-0a8f8eb5/</loc>
+    <lastmod>2026-10-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bobos-dispatcher-236ea676/</loc>
+    <lastmod>2026-10-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bobwork-emailwarmup-134af2d8/</loc>
+    <lastmod>2026-11-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bobwork-sendra-3a34de73/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://argonmesh.com/index/s/ai-bodenrichtwert-mcp-3908b888/</loc>
+    <lastmod>2026-08-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
