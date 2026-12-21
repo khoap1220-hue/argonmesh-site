@@ -1,0 +1,40 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "a2a-neoninnovationlab-com-b3edd7b4",
+  "name": "neoninnovationlab.com",
+  "kind": "a2a",
+  "isFirstParty": false,
+  "externalRank": 9,
+  "grade": "Standard A",
+  "score": 85,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 25,
+    "M2": 11,
+    "M3": 25,
+    "M4": 15,
+    "M5": 9
+  },
+  "badges": [
+    "SIGNED_CARD",
+    "LIVE_JWKS"
+  ],
+  "signals": [
+    "MISSING_HSTS_HEADER",
+    "UNDECLARED_AUTH_CONTRACT"
+  ],
+  "hasHsts": false,
+  "hasSignature": true,
+  "hasLiveJwks": true,
+  "latencyMs": 998,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "SCORE_BELOW_95 (85/95)",
+    "MISSING_HSTS_1YR",
+    "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/a2a-neoninnovationlab-com-b3edd7b4/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-neoninnovationlab-com-b3edd7b4.svg"
+}

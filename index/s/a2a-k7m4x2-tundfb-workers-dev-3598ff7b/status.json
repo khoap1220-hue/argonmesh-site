@@ -1,0 +1,42 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "a2a-k7m4x2-tundfb-workers-dev-3598ff7b",
+  "name": "k7m4x2.tundfb.workers.dev",
+  "kind": "a2a",
+  "isFirstParty": false,
+  "externalRank": 29,
+  "grade": "Standard B",
+  "score": 72,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 25,
+    "M2": 17,
+    "M3": 0,
+    "M4": 15,
+    "M5": 15
+  },
+  "badges": [
+    "HSTS",
+    "x402"
+  ],
+  "signals": [
+    "HIGH_CARD_LATENCY",
+    "UNSIGNED_AGENT_CARD",
+    "MISSING_OR_INVALID_JWKS"
+  ],
+  "hasHsts": true,
+  "hasSignature": false,
+  "hasLiveJwks": false,
+  "latencyMs": 2381,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "RANK_OUTSIDE_TOP_10",
+    "SCORE_BELOW_95 (72/95)",
+    "MISSING_JWS_SIGNATURE",
+    "MISSING_LIVE_JWKS"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/a2a-k7m4x2-tundfb-workers-dev-3598ff7b/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-k7m4x2-tundfb-workers-dev-3598ff7b.svg"
+}

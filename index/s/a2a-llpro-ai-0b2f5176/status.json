@@ -1,0 +1,37 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "a2a-llpro-ai-0b2f5176",
+  "name": "llpro.ai",
+  "kind": "a2a",
+  "isFirstParty": false,
+  "externalRank": 1,
+  "grade": "Verified A+",
+  "score": 97,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 25,
+    "M2": 17,
+    "M3": 25,
+    "M4": 15,
+    "M5": 15
+  },
+  "badges": [
+    "HSTS",
+    "SIGNED_CARD",
+    "LIVE_JWKS",
+    "x402"
+  ],
+  "signals": [
+    "HIGH_CARD_LATENCY"
+  ],
+  "hasHsts": true,
+  "hasSignature": true,
+  "hasLiveJwks": true,
+  "latencyMs": 2352,
+  "top10HardGatePassed": true,
+  "top10HardGateMissing": [],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/a2a-llpro-ai-0b2f5176/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-llpro-ai-0b2f5176.svg"
+}

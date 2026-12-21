@@ -1,0 +1,43 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d",
+  "name": "tallyfinch-card-check.worker.beacon.host",
+  "kind": "a2a",
+  "isFirstParty": false,
+  "externalRank": 126,
+  "grade": "Standard B",
+  "score": 59,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 25,
+    "M2": 10,
+    "M3": 0,
+    "M4": 15,
+    "M5": 9
+  },
+  "badges": [],
+  "signals": [
+    "MISSING_HSTS_HEADER",
+    "HIGH_CARD_LATENCY",
+    "UNSIGNED_AGENT_CARD",
+    "MISSING_OR_INVALID_JWKS",
+    "UNDECLARED_AUTH_CONTRACT"
+  ],
+  "hasHsts": false,
+  "hasSignature": false,
+  "hasLiveJwks": false,
+  "latencyMs": 3705,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "RANK_OUTSIDE_TOP_10",
+    "SCORE_BELOW_95 (59/95)",
+    "MISSING_JWS_SIGNATURE",
+    "MISSING_LIVE_JWKS",
+    "MISSING_HSTS_1YR",
+    "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d.svg"
+}

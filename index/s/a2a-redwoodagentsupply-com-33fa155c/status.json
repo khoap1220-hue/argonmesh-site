@@ -1,0 +1,44 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "a2a-redwoodagentsupply-com-33fa155c",
+  "name": "redwoodagentsupply.com",
+  "kind": "a2a",
+  "isFirstParty": false,
+  "externalRank": 72,
+  "grade": "Standard B",
+  "score": 65,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 22,
+    "M2": 18,
+    "M3": 0,
+    "M4": 15,
+    "M5": 10
+  },
+  "badges": [
+    "HSTS",
+    "x402"
+  ],
+  "signals": [
+    "NON_SEMVER_CARD_VERSION",
+    "UNSIGNED_AGENT_CARD",
+    "MISSING_OR_INVALID_JWKS",
+    "MISSING_CAPABILITIES_OBJECT"
+  ],
+  "hasHsts": true,
+  "hasSignature": false,
+  "hasLiveJwks": false,
+  "latencyMs": 1268,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "RANK_OUTSIDE_TOP_10",
+    "SCORE_BELOW_95 (65/95)",
+    "MISSING_JWS_SIGNATURE",
+    "MISSING_LIVE_JWKS",
+    "INCOMPLETE_M5_AUTH_CONTRACT (10/15)"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/a2a-redwoodagentsupply-com-33fa155c/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-redwoodagentsupply-com-33fa155c.svg"
+}
