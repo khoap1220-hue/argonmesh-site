@@ -1,0 +1,34 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "ai-autoblocks-contextlayer-mcp-582fd424",
+  "name": "ai.autoblocks/contextlayer-mcp",
+  "kind": "mcp",
+  "isFirstParty": false,
+  "externalRank": 53,
+  "grade": "Standard B",
+  "score": 91,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 16,
+    "M2": 15,
+    "M3": 20,
+    "M4": 20,
+    "M5": 20
+  },
+  "badges": [],
+  "signals": [
+    "NO_CRYPTOGRAPHIC_INTEGRITY_HASH"
+  ],
+  "hasHsts": null,
+  "hasSignature": null,
+  "hasLiveJwks": null,
+  "latencyMs": null,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "NOT_EXTERNAL_A2A"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/ai-autoblocks-contextlayer-mcp-582fd424/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-autoblocks-contextlayer-mcp-582fd424.svg"
+}
