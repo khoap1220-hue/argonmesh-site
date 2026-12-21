@@ -1,0 +1,41 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "a2a-agentosaurus-com-587b5b8e",
+  "name": "agentosaurus.com",
+  "kind": "a2a",
+  "isFirstParty": false,
+  "externalRank": 33,
+  "grade": "Standard B",
+  "score": 70,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 22,
+    "M2": 18,
+    "M3": 0,
+    "M4": 15,
+    "M5": 15
+  },
+  "badges": [
+    "HSTS"
+  ],
+  "signals": [
+    "NON_SEMVER_CARD_VERSION",
+    "UNSIGNED_AGENT_CARD",
+    "MISSING_OR_INVALID_JWKS"
+  ],
+  "hasHsts": true,
+  "hasSignature": false,
+  "hasLiveJwks": false,
+  "latencyMs": 1130,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "RANK_OUTSIDE_TOP_10",
+    "SCORE_BELOW_95 (70/95)",
+    "MISSING_JWS_SIGNATURE",
+    "MISSING_LIVE_JWKS"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/a2a-agentosaurus-com-587b5b8e/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentosaurus-com-587b5b8e.svg"
+}
