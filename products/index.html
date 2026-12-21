@@ -118,7 +118,7 @@ argonmesh-gate scan-repo</pre>
                 <a href="https://github.com/argonmesh/security-index" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
               </div>
               <h3>ArgonMesh Security Index</h3>
-              <p>Open, reproducible passive metadata benchmark auditing 437+ Official Anthropic MCP Registry servers and live A2A peers daily via GitHub Actions, with structured Maintainer Rescan / Opt-Out Issue Forms and JSON snapshots.</p>
+              <p>Open, reproducible passive metadata benchmark auditing 717 live endpoints (585 Official Anthropic MCP Registry servers + 132 A2A peers) daily via GitHub Actions, with structured Maintainer Rescan / Opt-Out Issue Forms and JSON snapshots.</p>
             </div>
             <div class="code-snippet">
               <pre>git clone https://github.com/argonmesh/security-index
@@ -131,15 +131,15 @@ python3 -B scanner.py --out data/security-index.json</pre>
             <div>
               <div class="product-head">
                 <span class="pill pill-ok">B2B + B2A · CLI + WEB</span>
-                <a href="https://github.com/khoap1220-hue/mcp-tool-guard" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
+                <a href="https://github.com/argonmesh/mcp-tool-guard" target="_blank" rel="noopener" class="mono" style="font-size:0.74rem;color:var(--accent-signal);">Source Repo ↗</a>
               </div>
               <h3>mcp-tool-guard</h3>
               <p>5-layer MCP tool-poisoning defense and cryptographic manifest signing CLI (plus zero-upload 5-second <a href="/index/#mcp-auditor" style="color:var(--accent-signal);">browser mcp.json auditor ↗</a>). Blocks hidden prompt injections, zero-width obfuscation, credential exfiltration directives, and pins Ed25519 + SLH-DSA-SHA2-128f signatures.</p>
             </div>
             <div class="code-snippet">
               <pre>pip install argonmesh-mcp-guard
-mcp-tool-guard scan-local ./mcp.json</pre>
-              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-mcp-guard&#10;mcp-tool-guard scan-local ./mcp.json">Copy CLI</button>
+mcp-tool-guard scan ./tools.json</pre>
+              <button type="button" class="preset-chip copy-cmd-btn" data-copy="pip install argonmesh-mcp-guard&#10;mcp-tool-guard scan ./tools.json">Copy CLI</button>
             </div>
           </article>
 
