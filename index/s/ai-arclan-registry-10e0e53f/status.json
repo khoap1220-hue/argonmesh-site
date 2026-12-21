@@ -4,7 +4,7 @@
   "name": "ai.arclan/registry",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 468,
+  "externalRank": 568,
   "grade": "Advisory",
   "score": 77,
   "maxScore": 100,
@@ -30,7 +30,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ai-arclan-registry-10e0e53f/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-arclan-registry-10e0e53f.svg"
 }

@@ -4,7 +4,7 @@
   "name": "ai.askgina/perps",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 118,
+  "externalRank": 129,
   "grade": "Standard B",
   "score": 89,
   "maxScore": 100,
@@ -29,7 +29,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ai-askgina-perps-9b1370a6/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-askgina-perps-9b1370a6.svg"
 }
