@@ -57,7 +57,7 @@
         <h1 class="hero-title" style="max-width:28ch;word-break:break-word;">agency.almostimpossible/site</h1>
         <p class="hero-lead">
           Almost Impossible · <strong>MCP Registry Server</strong> · Version <code class="mono">1.0.0</code> · Transport: <code class="mono">streamable-http</code>.
-          Snapshot generated <span class="mono">2026-12-21T07:35:42Z</span> (entry updated <span class="mono">2026-11-17</span>).
+          Snapshot generated <span class="mono">2026-12-21T08:31:35Z</span> (entry updated <span class="mono">2026-11-17</span>).
         </p>
 
         <div class="standards-bar" style="margin-top:22px;margin-bottom:0;">
@@ -120,15 +120,28 @@
           <p class="section-desc">Every check is 100% free to self-remediate via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">RUBRIC.md ↗</a>.</p>
         </div>
         <div class="proof-table-wrap"><div class="panel-subbar"><h3>Observed Metadata Signals</h3><span class="mono" style="font-size:0.74rem;color:var(--text-secondary);">3 signal(s)</span></div><div style="overflow-x:auto;"><table class="proof-table"><thead><tr><th>Signal Code</th><th>Observed Fact</th><th>Free Remediation Path</th></tr></thead><tbody><tr><td class="mono" style="color:#fca5a5;">NO_PUBLIC_SOURCE_REPO</td><td>No public source repository URL is linked in the registry entry for independent verification.</td><td>Add a verifiable `repository.url` pointing to the public source repository matching the published package or endpoint.</td></tr><tr><td class="mono" style="color:#fca5a5;">NO_CRYPTOGRAPHIC_INTEGRITY_HASH</td><td>No cryptographic artifact digest (fileSha256) or signed release hash declared in registry metadata.</td><td>Publish a deterministic SHA-256 digest (`fileSha256`) or detached Ed25519/SLH-DSA signature alongside the release manifest.</td></tr><tr><td class="mono" style="color:#fca5a5;">UNDECLARED_REMOTE_AUTH_CONTRACT</td><td>Remote HTTP/SSE endpoint does not declare explicit required authentication headers in registry metadata.</td><td>Declare explicit auth header names (for example `Authorization` or `X-API-Key`) in the MCP registry manifest without embedding secret values.</td></tr></tbody></table></div></div>
+        <div class="intake-card" style="margin-top:18px;"><div class="panel-header" style="margin-bottom:6px;flex-wrap:wrap;gap:8px;"><h3 style="margin:0;font-size:1.05rem;color:#ffffff;">Copy-Paste Fix Kit (81 → ~100/100)</h3><span class="mono" style="font-size:0.72rem;color:#34d399;">Zero fees · self-serve</span></div><p style="font-size:0.84rem;color:var(--text-secondary);margin:0;">Apply the exact snippet(s) below for the signals flagged on this report, then request a free re-scan.</p><div style="border:1px solid var(--border-subtle);border-radius:8px;padding:12px 14px;background:#070a10;margin-top:10px;"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;"><div><strong style="color:#ffffff;font-size:0.86rem;">Link public source repository</strong> <span class="pill pill-ok" style="font-size:0.66rem;padding:2px 6px;margin-left:6px;">+8 pts</span></div><button type="button" class="preset-chip" data-copy-target="fix-code-1" style="padding:4px 10px;font-size:0.72rem;">Copy Fix</button></div><pre id="fix-code-1" class="mono" style="margin:0;white-space:pre-wrap;font-size:0.74rem;line-height:1.48;color:#cbd5e1;overflow-x:auto;">&quot;repository&quot;: { &quot;url&quot;: &quot;https://github.com/&lt;org&gt;/&lt;repo&gt;&quot;, &quot;source&quot;: &quot;github&quot; }</pre></div><div style="border:1px solid var(--border-subtle);border-radius:8px;padding:12px 14px;background:#070a10;margin-top:10px;"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;"><div><strong style="color:#ffffff;font-size:0.86rem;">Pin SHA-256 digest in MCP registry manifest</strong> <span class="pill pill-ok" style="font-size:0.66rem;padding:2px 6px;margin-left:6px;">+5 pts</span></div><button type="button" class="preset-chip" data-copy-target="fix-code-2" style="padding:4px 10px;font-size:0.72rem;">Copy Fix</button></div><pre id="fix-code-2" class="mono" style="margin:0;white-space:pre-wrap;font-size:0.74rem;line-height:1.48;color:#cbd5e1;overflow-x:auto;">&quot;packages&quot;: [{
+  &quot;registryType&quot;: &quot;npm&quot;,
+  &quot;identifier&quot;: &quot;&lt;scope/pkg&gt;&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;fileSha256&quot;: &quot;&lt;64-char-lowercase-sha256&gt;&quot;
+}]</pre></div><div style="border:1px solid var(--border-subtle);border-radius:8px;padding:12px 14px;background:#070a10;margin-top:10px;"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;"><div><strong style="color:#ffffff;font-size:0.86rem;">Declare required auth headers (names only, zero secrets)</strong> <span class="pill pill-ok" style="font-size:0.66rem;padding:2px 6px;margin-left:6px;">+6 pts</span></div><button type="button" class="preset-chip" data-copy-target="fix-code-3" style="padding:4px 10px;font-size:0.72rem;">Copy Fix</button></div><pre id="fix-code-3" class="mono" style="margin:0;white-space:pre-wrap;font-size:0.74rem;line-height:1.48;color:#cbd5e1;overflow-x:auto;">&quot;remotes&quot;: [{
+  &quot;type&quot;: &quot;streamable-http&quot;,
+  &quot;url&quot;: &quot;https://&lt;domain&gt;/mcp&quot;,
+  &quot;headers&quot;: [{ &quot;name&quot;: &quot;Authorization&quot;, &quot;description&quot;: &quot;Bearer token&quot;, &quot;isRequired&quot;: true }]
+}]</pre></div></div>
       </div>
     </section>
 
     <section class="section">
       <div class="container intake-grid">
         <div class="intake-card">
-          <div class="standard-code" style="color:var(--accent-signal);margin-bottom:8px;">Reproduce Locally &amp; Pinned .mcp.json Template</div>
-          <pre class="mono" style="white-space:pre-wrap;font-size:0.76rem;line-height:1.5;color:var(--text-secondary);background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:14px;overflow-x:auto;margin:0;">pip install argonmesh-mcp-guard
-mcp-tool-guard scan-local ./mcp.json
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <div class="standard-code" style="color:var(--accent-signal);margin:0;">Scan, Auto-Harden &amp; Pinned .mcp.json Template</div>
+            <button type="button" class="preset-chip" data-copy-target="repro-cmd-pre" style="padding:4px 10px;font-size:0.72rem;">Copy</button>
+          </div>
+          <pre id="repro-cmd-pre" class="mono" style="white-space:pre-wrap;font-size:0.76rem;line-height:1.5;color:var(--text-secondary);background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:14px;overflow-x:auto;margin:0;">pip install argonmesh-gate
+argonmesh-gate audit-mcp ./mcp.json --harden-out ./mcp.hardened.json
 
 # Reference pinned .mcp.json template (review before use):
 {
@@ -143,9 +156,12 @@ mcp-tool-guard scan-local ./mcp.json
 }</pre>
         </div>
         <div class="intake-card">
-          <div class="standard-code" style="color:#34d399;margin-bottom:8px;">EMBED README BADGE (MARKDOWN)</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <div class="standard-code" style="color:#34d399;margin:0;">EMBED README BADGE (MARKDOWN)</div>
+            <button type="button" class="preset-chip" data-copy-target="badge-md-pre" style="padding:4px 10px;font-size:0.72rem;">Copy Badge</button>
+          </div>
           <p style="font-size:0.86rem;color:var(--text-secondary);margin-top:0;">Maintainers may embed this static self-hosted SVG badge linking back to this verifiable report card:</p>
-          <pre class="mono" style="white-space:pre-wrap;word-break:break-all;font-size:0.74rem;line-height:1.5;color:#cbd5e1;background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:12px;margin:0 0 12px;">[![ArgonMesh Advisory](https://argonmesh.com/index/badges/agency-almostimpossible-site-9fdba1d4.svg)](https://argonmesh.com/index/s/agency-almostimpossible-site-9fdba1d4/)</pre>
+          <pre id="badge-md-pre" class="mono" style="white-space:pre-wrap;word-break:break-all;font-size:0.74rem;line-height:1.5;color:#cbd5e1;background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:12px;margin:0 0 12px;">[![ArgonMesh Advisory](https://argonmesh.com/index/badges/agency-almostimpossible-site-9fdba1d4.svg)](https://argonmesh.com/index/s/agency-almostimpossible-site-9fdba1d4/)</pre>
           <p style="font-size:0.8rem;color:var(--text-muted);margin:0;">Need to dispute a field, trigger a re-scan after fixing your manifest, or remove this entry? Use the <a href="https://github.com/argonmesh/security-index/issues/new?template=rescan-or-optout.yml" target="_blank" rel="noopener" style="color:var(--accent-signal);">GitHub Rescan/Opt-Out template ↗</a> — 0 calls, 0 fees.</p>
         </div>
       </div>
@@ -160,12 +176,14 @@ mcp-tool-guard scan-local ./mcp.json
       <div class="footer-links">
         <a href="/">Home</a>
         <a href="/index/">Security Index</a>
+        <a href="/index/a2a/">A2A Leaderboard</a>
         <a href="/index/all/">All Reports</a>
         <a href="/sample-audit/">Sample 48h Audit</a>
-        <a href="/security/">Security</a>
+        <a href="/security/">Safe Harbor</a>
         <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener">Open Rubric</a>
       </div>
     </div>
   </footer>
+  <script src="/js/report-card.js?v=1" defer></script>
 </body>
 </html>

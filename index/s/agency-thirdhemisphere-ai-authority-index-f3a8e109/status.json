@@ -4,7 +4,7 @@
   "name": "agency.thirdhemisphere/ai-authority-index",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 142,
+  "externalRank": 168,
   "grade": "Standard B",
   "score": 87,
   "maxScore": 100,
@@ -29,7 +29,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/agency-thirdhemisphere-ai-authority-index-f3a8e109/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/agency-thirdhemisphere-ai-authority-index-f3a8e109.svg"
 }
