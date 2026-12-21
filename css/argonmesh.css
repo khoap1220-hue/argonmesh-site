@@ -116,9 +116,15 @@ code, pre, .mono {
   justify-content: center;
   width: 32px;
   height: 32px;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--border-strong);
-  background: var(--bg-panel-elevated);
+  border-radius: 8px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.brand-mark img {
+  width: 32px;
+  height: 32px;
+  display: block;
 }
 
 .brand-divider {
