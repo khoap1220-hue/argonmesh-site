@@ -4,7 +4,7 @@
   "name": "ai.apiant/apiant",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 372,
+  "externalRank": 431,
   "grade": "Advisory",
   "score": 81,
   "maxScore": 100,
@@ -30,7 +30,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ai-apiant-apiant-6b2d0de5/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-apiant-apiant-6b2d0de5.svg"
 }
