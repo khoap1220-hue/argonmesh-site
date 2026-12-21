@@ -1,7 +1,9 @@
 # ArgonMesh — Institutional B2B, B2A & A2A Security Infrastructure
 
 > Canonical Origin: https://argonmesh.com
-> Global MCP & A2A Security Index (437+ Live Audits · Open Rubric v2.0.0): https://argonmesh.com/index/
+> Global MCP & A2A Security Index (Open Rubric v2.0.0 MCP / v3.0.0 Fair External A2A): https://argonmesh.com/index/
+> External A2A Trust Leaderboard (Zero First-Party Ranking / Zero PQC Penalty): https://argonmesh.com/index/a2a/
+> All Individual Static Security Report Cards & Machine `status.json`: https://argonmesh.com/index/all/
 > Sample 48h Async Security Audit Deliverable ($490 Tier 1 · Zero Meetings): https://argonmesh.com/sample-audit/
 > Agency White-Label Overnight Overflow ($150 Pay-on-PR-Pass Trial): https://khoaphan.dev/whitelabel/
 > Security Index JSON Dataset: https://argonmesh.com/data/security-index.json

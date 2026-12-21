@@ -139,6 +139,70 @@
       </div>
     </section>
 
+    <section class="section" id="top10-audit-program">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">Coordinated Vulnerability Disclosure · Safe Harbor</div>
+            <h2 class="section-title">Top 10 A2A Opt-In Deep Audit Award</h2>
+          </div>
+          <p class="section-desc">Top 10 alone is not enough. External endpoints must clear <strong>ALL 6 Hard Gates</strong> (Rank <code>#1–#10</code> · Score <code>&ge; 95/100</code> · JWS <code>signatures</code> · Live <code>JWKS</code> · <code>HSTS &ge; 1yr</code> · <code>M4=15/15 &amp; M5=15/15</code>, zero PQC penalty) to unlock <strong>1–2 free monthly</strong> HackerOne-style white-box &amp; sandbox reviews.</p>
+        </div>
+
+        <div class="standards-bar" style="margin-bottom:18px;">
+          <div class="standard-cell">
+            <div class="standard-code">GATE 01 · WRITTEN OPT-IN</div>
+            <div class="standard-name">Explicit Scope Required</div>
+            <div class="standard-note">Owner pins repo SHA, In-Scope &amp; Out-of-Scope before any review beyond public metadata.</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">GATE 02 · SANDBOX ONLY</div>
+            <div class="standard-name">Zero Prod Intrusion</div>
+            <div class="standard-note">Dynamic PoCs run in local Docker clones or authorized staging — never live DoS/fuzzing.</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">GATE 03 · PRIVATE TRIAGE</div>
+            <div class="standard-name">GHSA · 90-Day Window</div>
+            <div class="standard-note">CVSS v3.1, file:line root cause, minimal diff &amp; regression test sent privately (&lt;12h SLA).</div>
+          </div>
+          <div class="standard-cell">
+            <div class="standard-code">GATE 04 · POST-FIX BADGE</div>
+            <div class="standard-name">Zero Pay-to-Score</div>
+            <div class="standard-note">Verified badge &amp; redacted summary publish only after patches pass re-testing.</div>
+          </div>
+        </div>
+
+        <div class="proof-table-wrap">
+          <div class="panel-subbar">
+            <h3>8 Mandatory A2A / MCP Audit Classes (A1–A8)</h3>
+            <span class="pill pill-ok">1–2 FREE SLOTS / MONTH</span>
+          </div>
+          <table class="proof-table">
+            <thead>
+              <tr>
+                <th>Class</th>
+                <th>Domain</th>
+                <th>What We Verify (White-Box + Isolated Sandbox)</th>
+                <th>Disclosure Severity Focus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">A1–A2</td><td><strong>Identity &amp; SSRF</strong></td><td>JWS signature verification, JWKS key pinning, redirect/RFC1918/IMDS confinement, HSTS.</td><td class="mono">Critical / High</td></tr>
+              <tr><td class="mono">A3–A4</td><td><strong>Auth &amp; Payment Integrity</strong></td><td>RBAC/tenant isolation, <code>x402</code>/webhook idempotency, nonce replay, integer billing math.</td><td class="mono">Critical / High</td></tr>
+              <tr><td class="mono">A5–A6</td><td><strong>Tool &amp; Input Safety</strong></td><td>Tool-poisoning overrides, BiDi unicode, shell/path/SQL injection via agent arguments.</td><td class="mono">Critical / High / Medium</td></tr>
+              <tr><td class="mono">A7–A8</td><td><strong>Secrets &amp; Supply Chain</strong></td><td>Secret leaks, error redaction, unpinned <code>@latest</code> deps, SHA-256 digests, CI permissions.</td><td class="mono">High / Medium / Low</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
+          <a href="https://github.com/argonmesh/security-index/issues/new?template=top10-deep-audit-optin.yml" target="_blank" rel="noopener" class="btn btn-white" style="text-decoration:none;">Enroll Top 10 Repo (Opt-In) ↗</a>
+          <a href="/index/a2a/" class="preset-chip" style="text-decoration:none;padding:10px 14px;">Check Current Top 10 Rankings →</a>
+          <a href="/sample-audit/" class="preset-chip" style="text-decoration:none;padding:10px 14px;">Inspect Sample Finding Format →</a>
+        </div>
+      </div>
+    </section>
+
     <section class="section" style="border-bottom:none;">
       <div class="container">
         <div class="hairline-grid-3">

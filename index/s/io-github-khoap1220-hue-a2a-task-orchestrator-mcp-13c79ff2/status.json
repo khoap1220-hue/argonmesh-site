@@ -1,0 +1,32 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "io-github-khoap1220-hue-a2a-task-orchestrator-mcp-13c79ff2",
+  "name": "io.github.khoap1220-hue/a2a-task-orchestrator-mcp",
+  "kind": "mcp",
+  "isFirstParty": true,
+  "externalRank": null,
+  "grade": "Verified A+",
+  "score": 100,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 20,
+    "M2": 20,
+    "M3": 20,
+    "M4": 20,
+    "M5": 20
+  },
+  "badges": [],
+  "signals": [],
+  "hasHsts": null,
+  "hasSignature": null,
+  "hasLiveJwks": null,
+  "latencyMs": null,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "NOT_EXTERNAL_A2A"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/io-github-khoap1220-hue-a2a-task-orchestrator-mcp-13c79ff2/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/io-github-khoap1220-hue-a2a-task-orchestrator-mcp-13c79ff2.svg"
+}

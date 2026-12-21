@@ -276,11 +276,12 @@
         ? '<a href="/?scan=' + encodeURIComponent(cleanSourceUrl || ("https://" + String(entry.name || ""))) + '#workbench" class="preset-chip" style="text-decoration:none;color:#38bdf8;">Live Probe ↗</a>'
         : '<button type="button" class="preset-chip idx-audit-harden" data-idx="' + idx + '" style="border-color:rgba(16,185,129,0.45);color:#34d399;">Audit &amp; Harden</button>';
 
+      const reportHref = "/index/s/" + encodeURIComponent(String(entry.id || "")) + "/";
       return (
         "<tr>" +
           "<td>" +
-            '<div style="font-weight:600;color:#ffffff;">' + escHtml(entry.name) + "</div>" +
-            '<div style="font-size:0.75rem;color:var(--text-secondary);margin-top:2px;">' + escHtml(entry.title) + " · " + sourceLink + "</div>" +
+            '<div style="font-weight:600;color:#ffffff;"><a href="' + escHtml(reportHref) + '" style="color:#ffffff;text-decoration:none;">' + escHtml(entry.name) + "</a></div>" +
+            '<div style="font-size:0.75rem;color:var(--text-secondary);margin-top:2px;">' + escHtml(entry.title) + ' · <a href="' + escHtml(reportHref) + '" style="font-size:0.72rem;color:#34d399;">Report Card</a> · ' + sourceLink + "</div>" +
           "</td>" +
           "<td>" +
             kindBadge +
