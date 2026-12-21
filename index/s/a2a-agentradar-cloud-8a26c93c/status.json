@@ -4,7 +4,7 @@
   "name": "agentradar.cloud",
   "kind": "a2a",
   "isFirstParty": false,
-  "externalRank": 41,
+  "externalRank": 39,
   "grade": "Standard B",
   "score": 68,
   "maxScore": 100,
@@ -26,7 +26,7 @@
   "hasHsts": false,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 688,
+  "latencyMs": 427,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
@@ -36,7 +36,7 @@
     "MISSING_HSTS_1YR"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-agentradar-cloud-8a26c93c/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentradar-cloud-8a26c93c.svg"
 }

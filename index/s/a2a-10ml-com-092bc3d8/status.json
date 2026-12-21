@@ -4,13 +4,13 @@
   "name": "10ml.com",
   "kind": "a2a",
   "isFirstParty": false,
-  "externalRank": 13,
+  "externalRank": 15,
   "grade": "Standard A",
-  "score": 77,
+  "score": 76,
   "maxScore": 100,
   "dimensions": {
     "M1": 25,
-    "M2": 18,
+    "M2": 17,
     "M3": 10,
     "M4": 15,
     "M5": 9
@@ -20,22 +20,23 @@
     "LIVE_JWKS"
   ],
   "signals": [
+    "HIGH_CARD_LATENCY",
     "UNSIGNED_AGENT_CARD",
     "UNDECLARED_AUTH_CONTRACT"
   ],
   "hasHsts": true,
   "hasSignature": false,
   "hasLiveJwks": true,
-  "latencyMs": 1534,
+  "latencyMs": 5194,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
-    "SCORE_BELOW_95 (77/95)",
+    "SCORE_BELOW_95 (76/95)",
     "MISSING_JWS_SIGNATURE",
     "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-10ml-com-092bc3d8/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-10ml-com-092bc3d8.svg"
 }
