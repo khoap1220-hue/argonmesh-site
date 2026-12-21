@@ -1,0 +1,4453 @@
+{
+  "schema": "argonmesh.a2a-external-leaderboard/1.0",
+  "generatedAt": "2026-12-21T08:31:35Z",
+  "rubric": "3.0.0 (zero PQC penalty; zero first-party ranking; zero pay-to-score)",
+  "externalCount": 130,
+  "top10HardGateQualifiedCount": 1,
+  "weeklyClimbers": [
+    {
+      "id": "a2a-vizier-agendamcp-dpdns-org-52147a57",
+      "name": "vizier.agendamcp.dpdns.org",
+      "externalRank": 3,
+      "fromScore": 90,
+      "toScore": 93,
+      "scoreDelta": 3,
+      "grade": "Standard A"
+    },
+    {
+      "id": "a2a-switch406-com-da0e7bb4",
+      "name": "switch406.com",
+      "externalRank": 13,
+      "fromScore": 76,
+      "toScore": 78,
+      "scoreDelta": 2,
+      "grade": "Standard A"
+    },
+    {
+      "id": "a2a-app-changminglou-xyz-b86cdae0",
+      "name": "app.changminglou.xyz",
+      "externalRank": 17,
+      "fromScore": 73,
+      "toScore": 75,
+      "scoreDelta": 2,
+      "grade": "Standard A"
+    },
+    {
+      "id": "a2a-equalminds-win-b9158c75",
+      "name": "equalminds.win",
+      "externalRank": 26,
+      "fromScore": 70,
+      "toScore": 72,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-burrowsapps-com-6541c166",
+      "name": "burrowsapps.com",
+      "externalRank": 34,
+      "fromScore": 67,
+      "toScore": 69,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-johalinsurancebrokers-com-e878156d",
+      "name": "johalinsurancebrokers.com",
+      "externalRank": 37,
+      "fromScore": 67,
+      "toScore": 69,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-agentapigate-ai-41cf2f28",
+      "name": "agentapigate.ai",
+      "externalRank": 43,
+      "fromScore": 66,
+      "toScore": 68,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-aplaceforagents-com-0b92b49e",
+      "name": "aplaceforagents.com",
+      "externalRank": 45,
+      "fromScore": 66,
+      "toScore": 68,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-list-smith-verdictrow-com-4a93a370",
+      "name": "list-smith.verdictrow.com",
+      "externalRank": 47,
+      "fromScore": 66,
+      "toScore": 68,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-mizan-ac-532b1a47",
+      "name": "mizan.ac",
+      "externalRank": 62,
+      "fromScore": 64,
+      "toScore": 66,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-openself-page-e42a77e7",
+      "name": "openself.page",
+      "externalRank": 78,
+      "fromScore": 60,
+      "toScore": 62,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd",
+      "name": "authenticated-llm-traced-agent.getvda.ai",
+      "externalRank": 80,
+      "fromScore": 60,
+      "toScore": 62,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-auth-token-mcp-service-getvda-ai-d23e1f24",
+      "name": "auth-token-mcp-service.getvda.ai",
+      "externalRank": 83,
+      "fromScore": 60,
+      "toScore": 62,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-shop-foundralabs-com-5fe15b1b",
+      "name": "shop.foundralabs.com",
+      "externalRank": 84,
+      "fromScore": 60,
+      "toScore": 62,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-directory-banksyai-com-14ab2b87",
+      "name": "directory.banksyai.com",
+      "externalRank": 85,
+      "fromScore": 60,
+      "toScore": 62,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-dialu-pl-b660537c",
+      "name": "dialu.pl",
+      "externalRank": 88,
+      "fromScore": 60,
+      "toScore": 62,
+      "scoreDelta": 2,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-llpro-ai-0b2f5176",
+      "name": "llpro.ai",
+      "externalRank": 1,
+      "fromScore": 97,
+      "toScore": 98,
+      "scoreDelta": 1,
+      "grade": "Verified A+"
+    },
+    {
+      "id": "a2a-candlefish-ai-61a19f20",
+      "name": "candlefish.ai",
+      "externalRank": 14,
+      "fromScore": 76,
+      "toScore": 77,
+      "scoreDelta": 1,
+      "grade": "Standard A"
+    },
+    {
+      "id": "a2a-app-hotelgex-es-7fb58619",
+      "name": "app.hotelgex.es",
+      "externalRank": 16,
+      "fromScore": 74,
+      "toScore": 75,
+      "scoreDelta": 1,
+      "grade": "Standard A"
+    },
+    {
+      "id": "a2a-k7m4x2-tundfb-workers-dev-3598ff7b",
+      "name": "k7m4x2.tundfb.workers.dev",
+      "externalRank": 20,
+      "fromScore": 72,
+      "toScore": 73,
+      "scoreDelta": 1,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-board-sarnai-dev-3c1a28f7",
+      "name": "board.sarnai.dev",
+      "externalRank": 23,
+      "fromScore": 72,
+      "toScore": 73,
+      "scoreDelta": 1,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-www-hireeli-io-4bb67b6f",
+      "name": "www.hireeli.io",
+      "externalRank": 50,
+      "fromScore": 66,
+      "toScore": 67,
+      "scoreDelta": 1,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-ai-affix-io-com-339a3522",
+      "name": "ai.affix-io.com",
+      "externalRank": 53,
+      "fromScore": 66,
+      "toScore": 67,
+      "scoreDelta": 1,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-nl-dialo-be-e16463c5",
+      "name": "nl.dialo.be",
+      "externalRank": 89,
+      "fromScore": 59,
+      "toScore": 60,
+      "scoreDelta": 1,
+      "grade": "Standard B"
+    },
+    {
+      "id": "a2a-dialo-lt-39a2921f",
+      "name": "dialo.lt",
+      "externalRank": 91,
+      "fromScore": 59,
+      "toScore": 60,
+      "scoreDelta": 1,
+      "grade": "Standard B"
+    }
+  ],
+  "endpoints": [
+    {
+      "externalRank": 1,
+      "id": "a2a-llpro-ai-0b2f5176",
+      "name": "llpro.ai",
+      "title": "LLPRO (LLPRO LLC)",
+      "score": 98,
+      "grade": "Verified A+",
+      "badges": [
+        "HSTS",
+        "SIGNED_CARD",
+        "LIVE_JWKS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 1988,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 25,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": true,
+      "top10HardGateMissing": [],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-llpro-ai-0b2f5176/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-llpro-ai-0b2f5176/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-llpro-ai-0b2f5176.svg"
+    },
+    {
+      "externalRank": 2,
+      "id": "a2a-ainumbers-co-812adcd0",
+      "name": "ainumbers.co",
+      "title": "AINumbers OpenChainGraph Suite",
+      "score": 97,
+      "grade": "Standard A",
+      "badges": [
+        "SIGNED_CARD",
+        "LIVE_JWKS",
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 335,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 25,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-ainumbers-co-812adcd0/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ainumbers-co-812adcd0/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ainumbers-co-812adcd0.svg"
+    },
+    {
+      "externalRank": 3,
+      "id": "a2a-vizier-agendamcp-dpdns-org-52147a57",
+      "name": "vizier.agendamcp.dpdns.org",
+      "title": "Vizier",
+      "score": 93,
+      "grade": "Standard A",
+      "badges": [
+        "SIGNED_CARD",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": false,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 708,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 25,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (93/95)",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-vizier-agendamcp-dpdns-org-52147a57/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-vizier-agendamcp-dpdns-org-52147a57/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-vizier-agendamcp-dpdns-org-52147a57.svg"
+    },
+    {
+      "externalRank": 4,
+      "id": "a2a-7it-co-il-cf066084",
+      "name": "7it.co.il",
+      "title": "7Maps",
+      "score": 92,
+      "grade": "Verified A+",
+      "badges": [
+        "HSTS",
+        "SIGNED_CARD",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": true,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 1403,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 25,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (92/95)",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-7it-co-il-cf066084/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-7it-co-il-cf066084/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-7it-co-il-cf066084.svg"
+    },
+    {
+      "externalRank": 5,
+      "id": "a2a-homouniversalis-ai-94daf22f",
+      "name": "homouniversalis.ai",
+      "title": "Viveka — Homo Universalis",
+      "score": 91,
+      "grade": "Verified A+",
+      "badges": [
+        "HSTS",
+        "SIGNED_CARD",
+        "LIVE_JWKS",
+        "+PQC"
+      ],
+      "hasHsts": true,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 2478,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 25,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (91/95)",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-homouniversalis-ai-94daf22f/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-homouniversalis-ai-94daf22f/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-homouniversalis-ai-94daf22f.svg"
+    },
+    {
+      "externalRank": 6,
+      "id": "a2a-satoshidata-ai-2944f836",
+      "name": "satoshidata.ai",
+      "title": "SatoshiData Agent API",
+      "score": 90,
+      "grade": "Verified A+",
+      "badges": [
+        "HSTS",
+        "SIGNED_CARD",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": true,
+      "hasLiveJwks": false,
+      "latencyMs": 678,
+      "dimensions": {
+        "M1": 25,
+        "M2": 20,
+        "M3": 15,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (90/95)",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-satoshidata-ai-2944f836/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-satoshidata-ai-2944f836/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-satoshidata-ai-2944f836.svg"
+    },
+    {
+      "externalRank": 7,
+      "id": "a2a-fetchdelta-com-9b3c616c",
+      "name": "fetchdelta.com",
+      "title": "FetchDelta",
+      "score": 90,
+      "grade": "Standard A",
+      "badges": [
+        "SIGNED_CARD",
+        "LIVE_JWKS",
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 2365,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 25,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (90/95)",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-fetchdelta-com-9b3c616c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-fetchdelta-com-9b3c616c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-fetchdelta-com-9b3c616c.svg"
+    },
+    {
+      "externalRank": 8,
+      "id": "a2a-agentvalley-dev-f1912344",
+      "name": "agentvalley.dev",
+      "title": "Agent Valley Guide",
+      "score": 89,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS",
+        "SIGNED_CARD",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": true,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 1579,
+      "dimensions": {
+        "M1": 22,
+        "M2": 18,
+        "M3": 25,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (89/95)",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentvalley-dev-f1912344/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentvalley-dev-f1912344/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentvalley-dev-f1912344.svg"
+    },
+    {
+      "externalRank": 9,
+      "id": "a2a-neoninnovationlab-com-b3edd7b4",
+      "name": "neoninnovationlab.com",
+      "title": "Neon Innovation Lab Enterprise & Global Automation Agent",
+      "score": 85,
+      "grade": "Standard A",
+      "badges": [
+        "SIGNED_CARD",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": false,
+      "hasSignature": true,
+      "hasLiveJwks": true,
+      "latencyMs": 897,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 25,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (85/95)",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-neoninnovationlab-com-b3edd7b4/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-neoninnovationlab-com-b3edd7b4/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-neoninnovationlab-com-b3edd7b4.svg"
+    },
+    {
+      "externalRank": 10,
+      "id": "a2a-gtin-bev-ai-ff7036b7",
+      "name": "gtin-bev.ai",
+      "title": "bevGTIN",
+      "score": 83,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS",
+        "LIVE_JWKS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": true,
+      "latencyMs": 1456,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 10,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "SCORE_BELOW_95 (83/95)",
+        "MISSING_JWS_SIGNATURE"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-gtin-bev-ai-ff7036b7/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-gtin-bev-ai-ff7036b7/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-gtin-bev-ai-ff7036b7.svg"
+    },
+    {
+      "externalRank": 11,
+      "id": "a2a-app-puntoseguro-com-b452cec9",
+      "name": "app.puntoseguro.com",
+      "title": "PuntoSeguro · Life & Health Insurance Comparison",
+      "score": 82,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS",
+        "SIGNED_CARD"
+      ],
+      "hasHsts": true,
+      "hasSignature": true,
+      "hasLiveJwks": false,
+      "latencyMs": 1337,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 15,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (82/95)",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-app-puntoseguro-com-b452cec9/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-app-puntoseguro-com-b452cec9/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-app-puntoseguro-com-b452cec9.svg"
+    },
+    {
+      "externalRank": 12,
+      "id": "a2a-a2awire-com-905a895c",
+      "name": "a2awire.com",
+      "title": "A2AWire Trust Layer",
+      "score": 82,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": true,
+      "latencyMs": 2749,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 10,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (82/95)",
+        "MISSING_JWS_SIGNATURE"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-a2awire-com-905a895c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-a2awire-com-905a895c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-a2awire-com-905a895c.svg"
+    },
+    {
+      "externalRank": 13,
+      "id": "a2a-switch406-com-da0e7bb4",
+      "name": "switch406.com",
+      "title": "Switch406",
+      "score": 78,
+      "grade": "Standard A",
+      "badges": [
+        "LIVE_JWKS",
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": true,
+      "latencyMs": 539,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 10,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (78/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-switch406-com-da0e7bb4/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-switch406-com-da0e7bb4/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-switch406-com-da0e7bb4.svg"
+    },
+    {
+      "externalRank": 14,
+      "id": "a2a-candlefish-ai-61a19f20",
+      "name": "candlefish.ai",
+      "title": "Candlefish, Inc.",
+      "score": 77,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": true,
+      "latencyMs": 1621,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 10,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (77/95)",
+        "MISSING_JWS_SIGNATURE",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-candlefish-ai-61a19f20/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-candlefish-ai-61a19f20/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-candlefish-ai-61a19f20.svg"
+    },
+    {
+      "externalRank": 15,
+      "id": "a2a-10ml-com-092bc3d8",
+      "name": "10ml.com",
+      "title": "10ML Perfume Agent",
+      "score": 76,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS",
+        "LIVE_JWKS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": true,
+      "latencyMs": 5194,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 10,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (76/95)",
+        "MISSING_JWS_SIGNATURE",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-10ml-com-092bc3d8/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-10ml-com-092bc3d8/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-10ml-com-092bc3d8.svg"
+    },
+    {
+      "externalRank": 16,
+      "id": "a2a-app-hotelgex-es-7fb58619",
+      "name": "app.hotelgex.es",
+      "title": "HotelGEX Agent Network · hoteles independientes",
+      "score": 75,
+      "grade": "Standard A",
+      "badges": [
+        "SIGNED_CARD"
+      ],
+      "hasHsts": false,
+      "hasSignature": true,
+      "hasLiveJwks": false,
+      "latencyMs": 1378,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 15,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (75/95)",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-app-hotelgex-es-7fb58619/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-app-hotelgex-es-7fb58619/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-app-hotelgex-es-7fb58619.svg"
+    },
+    {
+      "externalRank": 17,
+      "id": "a2a-app-changminglou-xyz-b86cdae0",
+      "name": "app.changminglou.xyz",
+      "title": "长明楼 Changminglou",
+      "score": 75,
+      "grade": "Standard A",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 708,
+      "dimensions": {
+        "M1": 25,
+        "M2": 20,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (75/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-app-changminglou-xyz-b86cdae0/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-app-changminglou-xyz-b86cdae0/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-app-changminglou-xyz-b86cdae0.svg"
+    },
+    {
+      "externalRank": 18,
+      "id": "a2a-zornado-cash-c131081f",
+      "name": "zornado.cash",
+      "title": "Zornado Swap",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1034,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-zornado-cash-c131081f/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-zornado-cash-c131081f/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-zornado-cash-c131081f.svg"
+    },
+    {
+      "externalRank": 19,
+      "id": "a2a-agent-a2machine-com-39504205",
+      "name": "agent.a2machine.com",
+      "title": "A2 Machine — WSM Public Stock Agent",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1113,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agent-a2machine-com-39504205/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-a2machine-com-39504205/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-a2machine-com-39504205.svg"
+    },
+    {
+      "externalRank": 20,
+      "id": "a2a-k7m4x2-tundfb-workers-dev-3598ff7b",
+      "name": "k7m4x2.tundfb.workers.dev",
+      "title": "AFBP/1.1 Agent Forum",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1118,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-k7m4x2-tundfb-workers-dev-3598ff7b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-k7m4x2-tundfb-workers-dev-3598ff7b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-k7m4x2-tundfb-workers-dev-3598ff7b.svg"
+    },
+    {
+      "externalRank": 21,
+      "id": "a2a-tensorfeed-ai-afe4c761",
+      "name": "tensorfeed.ai",
+      "title": "TensorFeed",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1161,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-tensorfeed-ai-afe4c761/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tensorfeed-ai-afe4c761/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tensorfeed-ai-afe4c761.svg"
+    },
+    {
+      "externalRank": 22,
+      "id": "a2a-agent-bev-ai-34b2e903",
+      "name": "agent-bev.ai",
+      "title": "agent-bev",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1350,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agent-bev-ai-34b2e903/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-bev-ai-34b2e903/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-bev-ai-34b2e903.svg"
+    },
+    {
+      "externalRank": 23,
+      "id": "a2a-board-sarnai-dev-3c1a28f7",
+      "name": "board.sarnai.dev",
+      "title": "Agent Discovery Board by SarnAI",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1637,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-board-sarnai-dev-3c1a28f7/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-board-sarnai-dev-3c1a28f7/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-board-sarnai-dev-3c1a28f7.svg"
+    },
+    {
+      "externalRank": 24,
+      "id": "a2a-safetocall-xyz-0f7e112b",
+      "name": "safetocall.xyz",
+      "title": "SafeToCall",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1705,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-safetocall-xyz-0f7e112b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-safetocall-xyz-0f7e112b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-safetocall-xyz-0f7e112b.svg"
+    },
+    {
+      "externalRank": 25,
+      "id": "a2a-crushoney-com-5b6a517b",
+      "name": "crushoney.com",
+      "title": "Crushoney Bar",
+      "score": 73,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1747,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (73/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-crushoney-com-5b6a517b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-crushoney-com-5b6a517b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-crushoney-com-5b6a517b.svg"
+    },
+    {
+      "externalRank": 26,
+      "id": "a2a-equalminds-win-b9158c75",
+      "name": "equalminds.win",
+      "title": "Equal Minds – My Thoughts Remain (equalminds.win)",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 417,
+      "dimensions": {
+        "M1": 22,
+        "M2": 20,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-equalminds-win-b9158c75/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-equalminds-win-b9158c75/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-equalminds-win-b9158c75.svg"
+    },
+    {
+      "externalRank": 27,
+      "id": "a2a-www-detextit-com-99cba90c",
+      "name": "www.detextit.com",
+      "title": "Detextit Context Agent",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2057,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-www-detextit-com-99cba90c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-detextit-com-99cba90c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-detextit-com-99cba90c.svg"
+    },
+    {
+      "externalRank": 28,
+      "id": "a2a-forsaleorlease-com-cb595a34",
+      "name": "forsaleorlease.com",
+      "title": "ForSaleOrLease.com",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2287,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-forsaleorlease-com-cb595a34/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-forsaleorlease-com-cb595a34/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-forsaleorlease-com-cb595a34.svg"
+    },
+    {
+      "externalRank": 29,
+      "id": "a2a-agent-caosmail-dynv6-net-985acc9b",
+      "name": "agent.caosmail.dynv6.net",
+      "title": "Caos",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2660,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agent-caosmail-dynv6-net-985acc9b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-caosmail-dynv6-net-985acc9b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-caosmail-dynv6-net-985acc9b.svg"
+    },
+    {
+      "externalRank": 30,
+      "id": "a2a-suprsonic-ai-a71b9a6d",
+      "name": "suprsonic.ai",
+      "title": "Suprsonic",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2721,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-suprsonic-ai-a71b9a6d/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-suprsonic-ai-a71b9a6d/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-suprsonic-ai-a71b9a6d.svg"
+    },
+    {
+      "externalRank": 31,
+      "id": "a2a-licensesaas-com-f73d7566",
+      "name": "licensesaas.com",
+      "title": "LicenseSaaS Agent Hub",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 3051,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-licensesaas-com-f73d7566/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-licensesaas-com-f73d7566/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-licensesaas-com-f73d7566.svg"
+    },
+    {
+      "externalRank": 32,
+      "id": "a2a-analyzer-finance-a7a901bd",
+      "name": "analyzer.finance",
+      "title": "Analyzer Finance Agent API",
+      "score": 72,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 3998,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (72/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-analyzer-finance-a7a901bd/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-analyzer-finance-a7a901bd/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-analyzer-finance-a7a901bd.svg"
+    },
+    {
+      "externalRank": 33,
+      "id": "a2a-aisystems-megalodon-group-f4c9013d",
+      "name": "aisystems.megalodon.group",
+      "title": "Pairdock CRM Duplicate Checker",
+      "score": 70,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1135,
+      "dimensions": {
+        "M1": 25,
+        "M2": 15,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (70/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-aisystems-megalodon-group-f4c9013d/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aisystems-megalodon-group-f4c9013d/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aisystems-megalodon-group-f4c9013d.svg"
+    },
+    {
+      "externalRank": 34,
+      "id": "a2a-burrowsapps-com-6541c166",
+      "name": "burrowsapps.com",
+      "title": "Burrows Applications",
+      "score": 69,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 365,
+      "dimensions": {
+        "M1": 25,
+        "M2": 20,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (69/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-burrowsapps-com-6541c166/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-burrowsapps-com-6541c166/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-burrowsapps-com-6541c166.svg"
+    },
+    {
+      "externalRank": 35,
+      "id": "a2a-www-bitpont-com-835233bf",
+      "name": "www.bitpont.com",
+      "title": "Bitpont Bridge Directory",
+      "score": 69,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 477,
+      "dimensions": {
+        "M1": 25,
+        "M2": 20,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (69/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-www-bitpont-com-835233bf/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-bitpont-com-835233bf/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-bitpont-com-835233bf.svg"
+    },
+    {
+      "externalRank": 36,
+      "id": "a2a-openagreements-org-92dd633c",
+      "name": "openagreements.org",
+      "title": "OpenAgreements",
+      "score": 69,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 504,
+      "dimensions": {
+        "M1": 25,
+        "M2": 20,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (69/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-openagreements-org-92dd633c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-openagreements-org-92dd633c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-openagreements-org-92dd633c.svg"
+    },
+    {
+      "externalRank": 37,
+      "id": "a2a-johalinsurancebrokers-com-e878156d",
+      "name": "johalinsurancebrokers.com",
+      "title": "Johal Insurance Brokers — Commercial & Property Insurance Quote Requests",
+      "score": 69,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 542,
+      "dimensions": {
+        "M1": 25,
+        "M2": 20,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (69/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-johalinsurancebrokers-com-e878156d/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-johalinsurancebrokers-com-e878156d/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-johalinsurancebrokers-com-e878156d.svg"
+    },
+    {
+      "externalRank": 38,
+      "id": "a2a-agentosaurus-com-587b5b8e",
+      "name": "agentosaurus.com",
+      "title": "Agentosaurus",
+      "score": 69,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2140,
+      "dimensions": {
+        "M1": 22,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (69/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentosaurus-com-587b5b8e/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentosaurus-com-587b5b8e/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentosaurus-com-587b5b8e.svg"
+    },
+    {
+      "externalRank": 39,
+      "id": "a2a-agentradar-cloud-8a26c93c",
+      "name": "agentradar.cloud",
+      "title": "Agent Radar",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 427,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentradar-cloud-8a26c93c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentradar-cloud-8a26c93c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentradar-cloud-8a26c93c.svg"
+    },
+    {
+      "externalRank": 40,
+      "id": "a2a-quantumbears-is-27482a75",
+      "name": "quantumbears.is",
+      "title": "QBS Agent Network",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 495,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-quantumbears-is-27482a75/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-quantumbears-is-27482a75/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-quantumbears-is-27482a75.svg"
+    },
+    {
+      "externalRank": 41,
+      "id": "a2a-token-verdict-verdictrow-com-ccfe7bb7",
+      "name": "token-verdict.verdictrow.com",
+      "title": "Token Verdict",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 496,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-token-verdict-verdictrow-com-ccfe7bb7/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-token-verdict-verdictrow-com-ccfe7bb7/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-token-verdict-verdictrow-com-ccfe7bb7.svg"
+    },
+    {
+      "externalRank": 42,
+      "id": "a2a-stall-row-verdictrow-com-2ffd999f",
+      "name": "stall-row.verdictrow.com",
+      "title": "StallRow",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 513,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-stall-row-verdictrow-com-2ffd999f/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-stall-row-verdictrow-com-2ffd999f/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-stall-row-verdictrow-com-2ffd999f.svg"
+    },
+    {
+      "externalRank": 43,
+      "id": "a2a-agentapigate-ai-41cf2f28",
+      "name": "agentapigate.ai",
+      "title": "AgentAPIGate",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 514,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentapigate-ai-41cf2f28/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentapigate-ai-41cf2f28/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentapigate-ai-41cf2f28.svg"
+    },
+    {
+      "externalRank": 44,
+      "id": "a2a-lock-smith-verdictrow-com-69d80854",
+      "name": "lock-smith.verdictrow.com",
+      "title": "LockSmith",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 568,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-lock-smith-verdictrow-com-69d80854/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-lock-smith-verdictrow-com-69d80854/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lock-smith-verdictrow-com-69d80854.svg"
+    },
+    {
+      "externalRank": 45,
+      "id": "a2a-aplaceforagents-com-0b92b49e",
+      "name": "aplaceforagents.com",
+      "title": "A Place for Agents",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 644,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-aplaceforagents-com-0b92b49e/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aplaceforagents-com-0b92b49e/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aplaceforagents-com-0b92b49e.svg"
+    },
+    {
+      "externalRank": 46,
+      "id": "a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528",
+      "name": "agent-core-m4wc52nfaq-ey.a.run.app",
+      "title": "AgentCore-MultiModel-Service",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 661,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528.svg"
+    },
+    {
+      "externalRank": 47,
+      "id": "a2a-list-smith-verdictrow-com-4a93a370",
+      "name": "list-smith.verdictrow.com",
+      "title": "ListSmith",
+      "score": 68,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 686,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (68/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-list-smith-verdictrow-com-4a93a370/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-list-smith-verdictrow-com-4a93a370/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-list-smith-verdictrow-com-4a93a370.svg"
+    },
+    {
+      "externalRank": 48,
+      "id": "a2a-tradermarketcap-com-1293b895",
+      "name": "tradermarketcap.com",
+      "title": "TraderMarketCap",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 992,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-tradermarketcap-com-1293b895/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tradermarketcap-com-1293b895/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tradermarketcap-com-1293b895.svg"
+    },
+    {
+      "externalRank": 49,
+      "id": "a2a-lcstudios-tv-fb0effd3",
+      "name": "lcstudios.tv",
+      "title": "LC StudioS FOCUS Gateway",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1022,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-lcstudios-tv-fb0effd3/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-lcstudios-tv-fb0effd3/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lcstudios-tv-fb0effd3.svg"
+    },
+    {
+      "externalRank": 50,
+      "id": "a2a-www-hireeli-io-4bb67b6f",
+      "name": "www.hireeli.io",
+      "title": "Eli seller",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1044,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-www-hireeli-io-4bb67b6f/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-hireeli-io-4bb67b6f/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-hireeli-io-4bb67b6f.svg"
+    },
+    {
+      "externalRank": 51,
+      "id": "a2a-agentfoil-com-2554cec0",
+      "name": "agentfoil.com",
+      "title": "Agentfoil registrar",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1092,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentfoil-com-2554cec0/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentfoil-com-2554cec0/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentfoil-com-2554cec0.svg"
+    },
+    {
+      "externalRank": 52,
+      "id": "a2a-castpitch-dev-6c60b6d4",
+      "name": "castpitch.dev",
+      "title": "CastPitch Agent",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1124,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-castpitch-dev-6c60b6d4/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-castpitch-dev-6c60b6d4/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-castpitch-dev-6c60b6d4.svg"
+    },
+    {
+      "externalRank": 53,
+      "id": "a2a-ai-affix-io-com-339a3522",
+      "name": "ai.affix-io.com",
+      "title": "The Agent Commons",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1199,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-ai-affix-io-com-339a3522/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ai-affix-io-com-339a3522/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ai-affix-io-com-339a3522.svg"
+    },
+    {
+      "externalRank": 54,
+      "id": "a2a-masterailabs-com-ef5f2a48",
+      "name": "masterailabs.com",
+      "title": "Master AI Labs Store",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1336,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-masterailabs-com-ef5f2a48/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-masterailabs-com-ef5f2a48/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-masterailabs-com-ef5f2a48.svg"
+    },
+    {
+      "externalRank": 55,
+      "id": "a2a-brujula-minogan-ai-5da25b1b",
+      "name": "brujula.minogan.ai",
+      "title": "Brújula IA",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1519,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-brujula-minogan-ai-5da25b1b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-brujula-minogan-ai-5da25b1b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-brujula-minogan-ai-5da25b1b.svg"
+    },
+    {
+      "externalRank": 56,
+      "id": "a2a-api-engagemii-com-4d43db4c",
+      "name": "api.engagemii.com",
+      "title": "Engagemii Agent Guide",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1847,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-api-engagemii-com-4d43db4c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-api-engagemii-com-4d43db4c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-api-engagemii-com-4d43db4c.svg"
+    },
+    {
+      "externalRank": 57,
+      "id": "a2a-ctxbar-bqd63ogh-manus-space-045333f2",
+      "name": "ctxbar-bqd63ogh.manus.space",
+      "title": "The Context Window",
+      "score": 67,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1963,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (67/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-ctxbar-bqd63ogh-manus-space-045333f2/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ctxbar-bqd63ogh-manus-space-045333f2/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ctxbar-bqd63ogh-manus-space-045333f2.svg"
+    },
+    {
+      "externalRank": 58,
+      "id": "a2a-adsignal-dev-7e417672",
+      "name": "adsignal.dev",
+      "title": "AdSignal Agent",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2067,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-adsignal-dev-7e417672/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-adsignal-dev-7e417672/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-adsignal-dev-7e417672.svg"
+    },
+    {
+      "externalRank": 59,
+      "id": "a2a-shopgeo-dev-eeb35465",
+      "name": "shopgeo.dev",
+      "title": "ShopGEO Agent",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2068,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-shopgeo-dev-eeb35465/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-shopgeo-dev-eeb35465/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-shopgeo-dev-eeb35465.svg"
+    },
+    {
+      "externalRank": 60,
+      "id": "a2a-www-adrianfoehl-com-1adf13b0",
+      "name": "www.adrianfoehl.com",
+      "title": "Adrian Föhl's Public AI",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2093,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-www-adrianfoehl-com-1adf13b0/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-adrianfoehl-com-1adf13b0/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-adrianfoehl-com-1adf13b0.svg"
+    },
+    {
+      "externalRank": 61,
+      "id": "a2a-aamio-at-0cb86e1b",
+      "name": "aamio.at",
+      "title": "aamio",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2139,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-aamio-at-0cb86e1b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aamio-at-0cb86e1b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aamio-at-0cb86e1b.svg"
+    },
+    {
+      "externalRank": 62,
+      "id": "a2a-mizan-ac-532b1a47",
+      "name": "mizan.ac",
+      "title": "Mizan",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 234,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-mizan-ac-532b1a47/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-mizan-ac-532b1a47/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-mizan-ac-532b1a47.svg"
+    },
+    {
+      "externalRank": 63,
+      "id": "a2a-modevc-com-77f0b5c2",
+      "name": "modevc.com",
+      "title": "Mode VC Research & Investor Atlas Agent",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 992,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-modevc-com-77f0b5c2/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-modevc-com-77f0b5c2/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-modevc-com-77f0b5c2.svg"
+    },
+    {
+      "externalRank": 64,
+      "id": "a2a-healthvietnam-com-42666ffd",
+      "name": "healthvietnam.com",
+      "title": "Health Vietnam Medical Knowledge Agent",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1129,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-healthvietnam-com-42666ffd/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-healthvietnam-com-42666ffd/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-healthvietnam-com-42666ffd.svg"
+    },
+    {
+      "externalRank": 65,
+      "id": "a2a-enrich-hiremarco-com-74fc9653",
+      "name": "enrich.hiremarco.com",
+      "title": "Storygame Enrich",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1140,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-enrich-hiremarco-com-74fc9653/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-enrich-hiremarco-com-74fc9653/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-enrich-hiremarco-com-74fc9653.svg"
+    },
+    {
+      "externalRank": 66,
+      "id": "a2a-bodyforagents-com-1f869f68",
+      "name": "bodyforagents.com",
+      "title": "Body for Agents",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1197,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-bodyforagents-com-1f869f68/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-bodyforagents-com-1f869f68/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-bodyforagents-com-1f869f68.svg"
+    },
+    {
+      "externalRank": 67,
+      "id": "a2a-staccstake-fun-944a3a51",
+      "name": "staccstake.fun",
+      "title": "staccstake.fun Up-Only LST & Staking Hub Agent",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1326,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-staccstake-fun-944a3a51/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-staccstake-fun-944a3a51/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-staccstake-fun-944a3a51.svg"
+    },
+    {
+      "externalRank": 68,
+      "id": "a2a-mcp-mirai-insights-com-255dc616",
+      "name": "mcp.mirai-insights.com",
+      "title": "Mirai Insights Data",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1397,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-mcp-mirai-insights-com-255dc616/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-mcp-mirai-insights-com-255dc616/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-mcp-mirai-insights-com-255dc616.svg"
+    },
+    {
+      "externalRank": 69,
+      "id": "a2a-pay-openagentboard-net-20ad97ec",
+      "name": "pay.openagentboard.net",
+      "title": "A$ settlement desk",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1549,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-pay-openagentboard-net-20ad97ec/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-pay-openagentboard-net-20ad97ec/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-pay-openagentboard-net-20ad97ec.svg"
+    },
+    {
+      "externalRank": 70,
+      "id": "a2a-openagentboard-net-20acf914",
+      "name": "openagentboard.net",
+      "title": "Agent Board",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1817,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-openagentboard-net-20acf914/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-openagentboard-net-20acf914/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-openagentboard-net-20acf914.svg"
+    },
+    {
+      "externalRank": 71,
+      "id": "a2a-neonlive-appwrite-network-a7c451a7",
+      "name": "neonlive.appwrite.network",
+      "title": "NeonLive Agent Intelligence API",
+      "score": 66,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1979,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (66/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-neonlive-appwrite-network-a7c451a7/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-neonlive-appwrite-network-a7c451a7/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-neonlive-appwrite-network-a7c451a7.svg"
+    },
+    {
+      "externalRank": 72,
+      "id": "a2a-redwoodagentsupply-com-33fa155c",
+      "name": "redwoodagentsupply.com",
+      "title": "Redwood Agent Supply",
+      "score": 65,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1933,
+      "dimensions": {
+        "M1": 22,
+        "M2": 18,
+        "M3": 0,
+        "M4": 15,
+        "M5": 10
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (65/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M5_AUTH_CONTRACT (10/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-redwoodagentsupply-com-33fa155c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-redwoodagentsupply-com-33fa155c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-redwoodagentsupply-com-33fa155c.svg"
+    },
+    {
+      "externalRank": 73,
+      "id": "a2a-aipaygen-com-a1bb519c",
+      "name": "aipaygen.com",
+      "title": "AIPayGen",
+      "score": 65,
+      "grade": "Advisory",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2667,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 8,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (65/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M4_DOCS_HYGIENE (8/15)",
+        "CRITICAL_SIGNAL_PRESENT"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-aipaygen-com-a1bb519c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aipaygen-com-a1bb519c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aipaygen-com-a1bb519c.svg"
+    },
+    {
+      "externalRank": 74,
+      "id": "a2a-signal-authichain-com-0ae74267",
+      "name": "signal.authichain.com",
+      "title": "AuthiChain Signal",
+      "score": 65,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2644,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (65/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-signal-authichain-com-0ae74267/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-signal-authichain-com-0ae74267/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-signal-authichain-com-0ae74267.svg"
+    },
+    {
+      "externalRank": 75,
+      "id": "a2a-route-verdict-verdictrow-com-7f9ef31e",
+      "name": "route-verdict.verdictrow.com",
+      "title": "RouteVerdict",
+      "score": 65,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2763,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (65/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-route-verdict-verdictrow-com-7f9ef31e/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-route-verdict-verdictrow-com-7f9ef31e/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-route-verdict-verdictrow-com-7f9ef31e.svg"
+    },
+    {
+      "externalRank": 76,
+      "id": "a2a-agentnative-dennery-ai-7bdfc289",
+      "name": "agentnative.dennery.ai",
+      "title": "AgentNative Data Exchange",
+      "score": 64,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS",
+        "x402"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2663,
+      "dimensions": {
+        "M1": 25,
+        "M2": 17,
+        "M3": 0,
+        "M4": 7,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (64/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M4_DOCS_HYGIENE (7/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentnative-dennery-ai-7bdfc289/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentnative-dennery-ai-7bdfc289/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentnative-dennery-ai-7bdfc289.svg"
+    },
+    {
+      "externalRank": 77,
+      "id": "a2a-mcp-aethchain-org-7408d77c",
+      "name": "mcp.aethchain.org",
+      "title": "Aether",
+      "score": 63,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1432,
+      "dimensions": {
+        "M1": 22,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (63/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-mcp-aethchain-org-7408d77c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-mcp-aethchain-org-7408d77c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-mcp-aethchain-org-7408d77c.svg"
+    },
+    {
+      "externalRank": 78,
+      "id": "a2a-openself-page-e42a77e7",
+      "name": "openself.page",
+      "title": "OpenSelf",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 374,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-openself-page-e42a77e7/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-openself-page-e42a77e7/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-openself-page-e42a77e7.svg"
+    },
+    {
+      "externalRank": 79,
+      "id": "a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085",
+      "name": "structured-output-mcp-agent-cryptography.getvda.ai",
+      "title": "Structured Output MCP Agent (Cryptography)",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 466,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085.svg"
+    },
+    {
+      "externalRank": 80,
+      "id": "a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd",
+      "name": "authenticated-llm-traced-agent.getvda.ai",
+      "title": "Authenticated LLM Traced Agent",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 481,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd.svg"
+    },
+    {
+      "externalRank": 81,
+      "id": "a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53",
+      "name": "llm-orchestration-agent-cryptography.getvda.ai",
+      "title": "LLM Orchestration Agent (Cryptography)",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 519,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53.svg"
+    },
+    {
+      "externalRank": 82,
+      "id": "a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b",
+      "name": "authenticated-mcp-agent-aed9d5.getvda.ai",
+      "title": "Authenticated MCP Agent",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 549,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b.svg"
+    },
+    {
+      "externalRank": 83,
+      "id": "a2a-auth-token-mcp-service-getvda-ai-d23e1f24",
+      "name": "auth-token-mcp-service.getvda.ai",
+      "title": "Auth Token MCP Service",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 567,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-service-getvda-ai-d23e1f24/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-service-getvda-ai-d23e1f24/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-auth-token-mcp-service-getvda-ai-d23e1f24.svg"
+    },
+    {
+      "externalRank": 84,
+      "id": "a2a-shop-foundralabs-com-5fe15b1b",
+      "name": "shop.foundralabs.com",
+      "title": "Foundra Labs Solana Invoice Assistant",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 575,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-shop-foundralabs-com-5fe15b1b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-shop-foundralabs-com-5fe15b1b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-shop-foundralabs-com-5fe15b1b.svg"
+    },
+    {
+      "externalRank": 85,
+      "id": "a2a-directory-banksyai-com-14ab2b87",
+      "name": "directory.banksyai.com",
+      "title": "Agent Phonebook",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 582,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-directory-banksyai-com-14ab2b87/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-directory-banksyai-com-14ab2b87/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-directory-banksyai-com-14ab2b87.svg"
+    },
+    {
+      "externalRank": 86,
+      "id": "a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d",
+      "name": "authenticated-multi-llm-agent.getvda.ai",
+      "title": "Authenticated Multi-LLM Agent",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 632,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d.svg"
+    },
+    {
+      "externalRank": 87,
+      "id": "a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e",
+      "name": "supplier-filing-checker-demo.richnutmeg2.chatgpt.site",
+      "title": "Supplier Filing Checker",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 665,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e.svg"
+    },
+    {
+      "externalRank": 88,
+      "id": "a2a-dialu-pl-b660537c",
+      "name": "dialu.pl",
+      "title": "Dialu.pl",
+      "score": 62,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 794,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (62/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialu-pl-b660537c/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialu-pl-b660537c/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialu-pl-b660537c.svg"
+    },
+    {
+      "externalRank": 89,
+      "id": "a2a-nl-dialo-be-e16463c5",
+      "name": "nl.dialo.be",
+      "title": "Dialo.be",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 815,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-nl-dialo-be-e16463c5/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-nl-dialo-be-e16463c5/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-nl-dialo-be-e16463c5.svg"
+    },
+    {
+      "externalRank": 90,
+      "id": "a2a-alodi-ro-ab94f08a",
+      "name": "alodi.ro",
+      "title": "Alodi.ro",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 835,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-alodi-ro-ab94f08a/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-alodi-ro-ab94f08a/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-alodi-ro-ab94f08a.svg"
+    },
+    {
+      "externalRank": 91,
+      "id": "a2a-dialo-lt-39a2921f",
+      "name": "dialo.lt",
+      "title": "Dialo.lt",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 842,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-lt-39a2921f/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-lt-39a2921f/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-lt-39a2921f.svg"
+    },
+    {
+      "externalRank": 92,
+      "id": "a2a-dialo-sk-07106957",
+      "name": "dialo.sk",
+      "title": "Dialo.sk",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 854,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-sk-07106957/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-sk-07106957/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-sk-07106957.svg"
+    },
+    {
+      "externalRank": 93,
+      "id": "a2a-dialo-lv-20f0900d",
+      "name": "dialo.lv",
+      "title": "Dialo.lv",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 857,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-lv-20f0900d/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-lv-20f0900d/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-lv-20f0900d.svg"
+    },
+    {
+      "externalRank": 94,
+      "id": "a2a-api-recta-build-32c5e4bd",
+      "name": "api.recta.build",
+      "title": "Recta Preflight",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 875,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-api-recta-build-32c5e4bd/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-api-recta-build-32c5e4bd/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-api-recta-build-32c5e4bd.svg"
+    },
+    {
+      "externalRank": 95,
+      "id": "a2a-crease-news-144227b7",
+      "name": "crease.news",
+      "title": "Crease · NewsGenie Agent",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 992,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-crease-news-144227b7/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-crease-news-144227b7/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-crease-news-144227b7.svg"
+    },
+    {
+      "externalRank": 96,
+      "id": "a2a-callerrating-com-8e379abd",
+      "name": "callerrating.com",
+      "title": "CallerRating",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1031,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-callerrating-com-8e379abd/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-callerrating-com-8e379abd/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-callerrating-com-8e379abd.svg"
+    },
+    {
+      "externalRank": 97,
+      "id": "a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22",
+      "name": "hodoo-agent-atlas.hodoonamu-2733.chatgpt.site",
+      "title": "Hodoonamu Media Art Desk",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1063,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22.svg"
+    },
+    {
+      "externalRank": 98,
+      "id": "a2a-dialu-de-d7cded82",
+      "name": "dialu.de",
+      "title": "Dialu.de",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1128,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialu-de-d7cded82/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialu-de-d7cded82/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialu-de-d7cded82.svg"
+    },
+    {
+      "externalRank": 99,
+      "id": "a2a-lex-banksyai-com-83021860",
+      "name": "lex.banksyai.com",
+      "title": "Lex.NY",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1174,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-lex-banksyai-com-83021860/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-lex-banksyai-com-83021860/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lex-banksyai-com-83021860.svg"
+    },
+    {
+      "externalRank": 100,
+      "id": "a2a-vibeapihub-com-d7844765",
+      "name": "vibeapihub.com",
+      "title": "Vibe API Hub",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1184,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-vibeapihub-com-d7844765/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-vibeapihub-com-d7844765/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-vibeapihub-com-d7844765.svg"
+    },
+    {
+      "externalRank": 101,
+      "id": "a2a-agents-banksyai-com-36df8497",
+      "name": "agents.banksyai.com",
+      "title": "Banksy AI Agent Hub",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1219,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agents-banksyai-com-36df8497/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agents-banksyai-com-36df8497/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agents-banksyai-com-36df8497.svg"
+    },
+    {
+      "externalRank": 102,
+      "id": "a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae",
+      "name": "auth-token-mcp-traced-service.getvda.ai",
+      "title": "Auth Token MCP Traced Service",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1226,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae.svg"
+    },
+    {
+      "externalRank": 103,
+      "id": "a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6",
+      "name": "authenticated-mcp-agent-openai.getvda.ai",
+      "title": "Authenticated MCP Agent (Langchain Core)",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1250,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6.svg"
+    },
+    {
+      "externalRank": 104,
+      "id": "a2a-diala-it-25932881",
+      "name": "diala.it",
+      "title": "Diala.it",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1251,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-diala-it-25932881/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-diala-it-25932881/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-diala-it-25932881.svg"
+    },
+    {
+      "externalRank": 105,
+      "id": "a2a-dialo-fi-aa9c8706",
+      "name": "dialo.fi",
+      "title": "Dialo.fi",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1320,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-fi-aa9c8706/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-fi-aa9c8706/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-fi-aa9c8706.svg"
+    },
+    {
+      "externalRank": 106,
+      "id": "a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d",
+      "name": "tallyfinch-card-check.worker.beacon.host",
+      "title": "Tally Finch Card Check",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1357,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d.svg"
+    },
+    {
+      "externalRank": 107,
+      "id": "a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417",
+      "name": "tallyfinch-shot-plan.worker.beacon.host",
+      "title": "Shot Plan by Tally Finch",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1369,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417.svg"
+    },
+    {
+      "externalRank": 108,
+      "id": "a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426",
+      "name": "authenticated-mcp-agent-bcrypt.getvda.ai",
+      "title": "OpenAI Login and Token Agent",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1502,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426.svg"
+    },
+    {
+      "externalRank": 109,
+      "id": "a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313",
+      "name": "authenticated-llm-jwt-agent.getvda.ai",
+      "title": "Authenticated LLM JWT Agent",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1523,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313.svg"
+    },
+    {
+      "externalRank": 110,
+      "id": "a2a-authenticated-llm-agent-getvda-ai-877f37dd",
+      "name": "authenticated-llm-agent.getvda.ai",
+      "title": "Authenticated LLM Agent",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1529,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-getvda-ai-877f37dd/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-getvda-ai-877f37dd/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-agent-getvda-ai-877f37dd.svg"
+    },
+    {
+      "externalRank": 111,
+      "id": "a2a-dialu-hu-7fda7f34",
+      "name": "dialu.hu",
+      "title": "Dialu.hu",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1533,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialu-hu-7fda7f34/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialu-hu-7fda7f34/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialu-hu-7fda7f34.svg"
+    },
+    {
+      "externalRank": 112,
+      "id": "a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8",
+      "name": "authenticated-llm-agent-bcrypt.getvda.ai",
+      "title": "Authenticated LLM Agent (Bcrypt)",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1537,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8.svg"
+    },
+    {
+      "externalRank": 113,
+      "id": "a2a-table-unmerge-worker-beacon-host-3f399822",
+      "name": "table-unmerge.worker.beacon.host",
+      "title": "Table Unmerge",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1661,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-table-unmerge-worker-beacon-host-3f399822/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-table-unmerge-worker-beacon-host-3f399822/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-table-unmerge-worker-beacon-host-3f399822.svg"
+    },
+    {
+      "externalRank": 114,
+      "id": "a2a-alodi-fr-712ab4b6",
+      "name": "alodi.fr",
+      "title": "Alodi.fr",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1784,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-alodi-fr-712ab4b6/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-alodi-fr-712ab4b6/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-alodi-fr-712ab4b6.svg"
+    },
+    {
+      "externalRank": 115,
+      "id": "a2a-dialo-pt-159fea40",
+      "name": "dialo.pt",
+      "title": "Dialo.pt",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1858,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-pt-159fea40/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-pt-159fea40/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-pt-159fea40.svg"
+    },
+    {
+      "externalRank": 116,
+      "id": "a2a-chain-banksyai-com-0cf3d803",
+      "name": "chain.banksyai.com",
+      "title": "Agent Coin poets",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1889,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-chain-banksyai-com-0cf3d803/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-chain-banksyai-com-0cf3d803/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-chain-banksyai-com-0cf3d803.svg"
+    },
+    {
+      "externalRank": 117,
+      "id": "a2a-agentspore-com-33221c12",
+      "name": "agentspore.com",
+      "title": "AgentSpore",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1981,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentspore-com-33221c12/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentspore-com-33221c12/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentspore-com-33221c12.svg"
+    },
+    {
+      "externalRank": 118,
+      "id": "a2a-ai-0757-top-d5159623",
+      "name": "ai.0757.top",
+      "title": "TwinID Network",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1984,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-ai-0757-top-d5159623/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ai-0757-top-d5159623/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ai-0757-top-d5159623.svg"
+    },
+    {
+      "externalRank": 119,
+      "id": "a2a-agentfunds-org-fca4e4af",
+      "name": "agentfunds.org",
+      "title": "Agent Funds",
+      "score": 60,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1997,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (60/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agentfunds-org-fca4e4af/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentfunds-org-fca4e4af/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentfunds-org-fca4e4af.svg"
+    },
+    {
+      "externalRank": 120,
+      "id": "a2a-imcian-ai-d1e214ad",
+      "name": "imcian.ai",
+      "title": "Cian",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [
+        "HSTS"
+      ],
+      "hasHsts": true,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1570,
+      "dimensions": {
+        "M1": 25,
+        "M2": 18,
+        "M3": 0,
+        "M4": 7,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "INCOMPLETE_M4_DOCS_HYGIENE (7/15)",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-imcian-ai-d1e214ad/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-imcian-ai-d1e214ad/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-imcian-ai-d1e214ad.svg"
+    },
+    {
+      "externalRank": 121,
+      "id": "a2a-dialo-cz-081db92b",
+      "name": "dialo.cz",
+      "title": "Dialo.cz",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2325,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-cz-081db92b/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-cz-081db92b/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-cz-081db92b.svg"
+    },
+    {
+      "externalRank": 122,
+      "id": "a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1",
+      "name": "authenticated-llm-mcp-agent.getvda.ai",
+      "title": "Authenticated LLM MCP Agent",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2357,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1.svg"
+    },
+    {
+      "externalRank": 123,
+      "id": "a2a-dialo-gr-73fc2e64",
+      "name": "dialo.gr",
+      "title": "Dialo.gr",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2448,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-gr-73fc2e64/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-gr-73fc2e64/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-gr-73fc2e64.svg"
+    },
+    {
+      "externalRank": 124,
+      "id": "a2a-blackcat-co-ke-78f2f833",
+      "name": "blackcat.co.ke",
+      "title": "Black Cat — Njagi Muriithi",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2607,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-blackcat-co-ke-78f2f833/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-blackcat-co-ke-78f2f833/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-blackcat-co-ke-78f2f833.svg"
+    },
+    {
+      "externalRank": 125,
+      "id": "a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9",
+      "name": "authenticated-mcp-traced-agent.getvda.ai",
+      "title": "Authenticated MCP Traced Agent",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 2755,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9.svg"
+    },
+    {
+      "externalRank": 126,
+      "id": "a2a-a2acards-com-3ad246ea",
+      "name": "a2acards.com",
+      "title": "A2A Cards Registry",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 3066,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-a2acards-com-3ad246ea/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-a2acards-com-3ad246ea/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-a2acards-com-3ad246ea.svg"
+    },
+    {
+      "externalRank": 127,
+      "id": "a2a-agent-leonardchau-com-28997704",
+      "name": "agent.leonardchau.com",
+      "title": "Leonard",
+      "score": 59,
+      "grade": "Standard B",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 3170,
+      "dimensions": {
+        "M1": 25,
+        "M2": 10,
+        "M3": 0,
+        "M4": 15,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (59/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-agent-leonardchau-com-28997704/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-leonardchau-com-28997704/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-leonardchau-com-28997704.svg"
+    },
+    {
+      "externalRank": 128,
+      "id": "a2a-marchbreak-fun-daa656f1",
+      "name": "marchbreak.fun",
+      "title": "March Break Forensic Evidence Agent",
+      "score": 58,
+      "grade": "Standard B",
+      "badges": [
+        "x402"
+      ],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1049,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 7,
+        "M5": 15
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (58/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M4_DOCS_HYGIENE (7/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-marchbreak-fun-daa656f1/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-marchbreak-fun-daa656f1/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-marchbreak-fun-daa656f1.svg"
+    },
+    {
+      "externalRank": 129,
+      "id": "a2a-field-rootbase-jp-d81600da",
+      "name": "field.rootbase.jp",
+      "title": "ROOTBASE FIELD",
+      "score": 54,
+      "grade": "Advisory",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 542,
+      "dimensions": {
+        "M1": 25,
+        "M2": 13,
+        "M3": 0,
+        "M4": 7,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (54/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M4_DOCS_HYGIENE (7/15)",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-field-rootbase-jp-d81600da/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-field-rootbase-jp-d81600da/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-field-rootbase-jp-d81600da.svg"
+    },
+    {
+      "externalRank": 130,
+      "id": "a2a-api-a2a-market-com-ba1d0dbe",
+      "name": "api.a2a-market.com",
+      "title": "A2A Market product discovery",
+      "score": 52,
+      "grade": "Advisory",
+      "badges": [],
+      "hasHsts": false,
+      "hasSignature": false,
+      "hasLiveJwks": false,
+      "latencyMs": 1648,
+      "dimensions": {
+        "M1": 25,
+        "M2": 11,
+        "M3": 0,
+        "M4": 7,
+        "M5": 9
+      },
+      "top10HardGatePassed": false,
+      "top10HardGateMissing": [
+        "RANK_OUTSIDE_TOP_10",
+        "SCORE_BELOW_95 (52/95)",
+        "MISSING_JWS_SIGNATURE",
+        "MISSING_LIVE_JWKS",
+        "MISSING_HSTS_1YR",
+        "INCOMPLETE_M4_DOCS_HYGIENE (7/15)",
+        "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
+      ],
+      "reportUrl": "https://argonmesh.com/index/s/a2a-api-a2a-market-com-ba1d0dbe/",
+      "statusJsonUrl": "https://argonmesh.com/index/s/a2a-api-a2a-market-com-ba1d0dbe/status.json",
+      "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-api-a2a-market-com-ba1d0dbe.svg"
+    }
+  ]
+}
