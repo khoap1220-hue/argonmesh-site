@@ -4,7 +4,7 @@
   "name": "ai.bassethound/bassethound",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 454,
+  "externalRank": 526,
   "grade": "Advisory",
   "score": 81,
   "maxScore": 100,
@@ -30,7 +30,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ai-bassethound-bassethound-a4f121cc/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-bassethound-bassethound-a4f121cc.svg"
 }

@@ -57,7 +57,7 @@
         <h1 class="hero-title" style="max-width:28ch;word-break:break-word;">io.github.khoap1220-hue/a2a-registry-bridge-mcp</h1>
         <p class="hero-lead">
           A2A v1.0.1 &lt;-&gt; MCP Registry Bridge &amp; Ed25519 Signer · <strong>MCP Registry Server</strong> · Version <code class="mono">1.0.0</code> · Transport: <code class="mono">mcpb</code>.
-          Snapshot generated <span class="mono">2026-12-21T07:35:42Z</span> (entry updated <span class="mono">2026-12-04</span>).
+          Snapshot generated <span class="mono">2026-12-21T08:31:35Z</span> (entry updated <span class="mono">2026-12-04</span>).
         </p>
         <div class="intake-card" style="margin-top:16px;padding:14px 16px;border-color:rgba(245,158,11,0.55);background:rgba(245,158,11,0.08);"><strong style="color:#fbbf24;">First-Party Reference Baseline:</strong> Maintained by ArgonMesh / Khoa Phan — excluded from external leaderboard rankings (#1..#N).</div>
 
@@ -120,16 +120,20 @@
           </div>
           <p class="section-desc">Every check is 100% free to self-remediate via <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener" style="color:var(--accent-signal);">RUBRIC.md ↗</a>.</p>
         </div>
-        <div class="intake-card"><span class="pill pill-ok">0 SIGNALS</span> No passive metadata gaps were triggered under Open Rubric v2.0.0 (MCP) / 3.0.0 (Fair External A2A) at snapshot timestamp 2026-12-21T07:35:42Z.</div>
+        <div class="intake-card"><span class="pill pill-ok">0 SIGNALS</span> No passive metadata gaps were triggered under Open Rubric v2.0.0 (MCP) / 3.0.0 (Fair External A2A) at snapshot timestamp 2026-12-21T08:31:35Z.</div>
+        
       </div>
     </section>
 
     <section class="section">
       <div class="container intake-grid">
         <div class="intake-card">
-          <div class="standard-code" style="color:var(--accent-signal);margin-bottom:8px;">Reproduce Locally &amp; Pinned .mcp.json Template</div>
-          <pre class="mono" style="white-space:pre-wrap;font-size:0.76rem;line-height:1.5;color:var(--text-secondary);background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:14px;overflow-x:auto;margin:0;">pip install argonmesh-mcp-guard
-mcp-tool-guard scan-local ./mcp.json
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <div class="standard-code" style="color:var(--accent-signal);margin:0;">Scan, Auto-Harden &amp; Pinned .mcp.json Template</div>
+            <button type="button" class="preset-chip" data-copy-target="repro-cmd-pre" style="padding:4px 10px;font-size:0.72rem;">Copy</button>
+          </div>
+          <pre id="repro-cmd-pre" class="mono" style="white-space:pre-wrap;font-size:0.76rem;line-height:1.5;color:var(--text-secondary);background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:14px;overflow-x:auto;margin:0;">pip install argonmesh-gate
+argonmesh-gate audit-mcp ./mcp.json --harden-out ./mcp.hardened.json
 
 # Reference pinned .mcp.json template (review before use):
 {
@@ -145,9 +149,12 @@ mcp-tool-guard scan-local ./mcp.json
 }</pre>
         </div>
         <div class="intake-card">
-          <div class="standard-code" style="color:#34d399;margin-bottom:8px;">EMBED README BADGE (MARKDOWN)</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <div class="standard-code" style="color:#34d399;margin:0;">EMBED README BADGE (MARKDOWN)</div>
+            <button type="button" class="preset-chip" data-copy-target="badge-md-pre" style="padding:4px 10px;font-size:0.72rem;">Copy Badge</button>
+          </div>
           <p style="font-size:0.86rem;color:var(--text-secondary);margin-top:0;">Maintainers may embed this static self-hosted SVG badge linking back to this verifiable report card:</p>
-          <pre class="mono" style="white-space:pre-wrap;word-break:break-all;font-size:0.74rem;line-height:1.5;color:#cbd5e1;background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:12px;margin:0 0 12px;">[![ArgonMesh Verified A+](https://argonmesh.com/index/badges/io-github-khoap1220-hue-a2a-registry-bridge-mcp-cc40a630.svg)](https://argonmesh.com/index/s/io-github-khoap1220-hue-a2a-registry-bridge-mcp-cc40a630/)</pre>
+          <pre id="badge-md-pre" class="mono" style="white-space:pre-wrap;word-break:break-all;font-size:0.74rem;line-height:1.5;color:#cbd5e1;background:#070a10;border:1px solid var(--border-subtle);border-radius:8px;padding:12px;margin:0 0 12px;">[![ArgonMesh Verified A+](https://argonmesh.com/index/badges/io-github-khoap1220-hue-a2a-registry-bridge-mcp-cc40a630.svg)](https://argonmesh.com/index/s/io-github-khoap1220-hue-a2a-registry-bridge-mcp-cc40a630/)</pre>
           <p style="font-size:0.8rem;color:var(--text-muted);margin:0;">Need to dispute a field, trigger a re-scan after fixing your manifest, or remove this entry? Use the <a href="https://github.com/argonmesh/security-index/issues/new?template=rescan-or-optout.yml" target="_blank" rel="noopener" style="color:var(--accent-signal);">GitHub Rescan/Opt-Out template ↗</a> — 0 calls, 0 fees.</p>
         </div>
       </div>
@@ -162,12 +169,14 @@ mcp-tool-guard scan-local ./mcp.json
       <div class="footer-links">
         <a href="/">Home</a>
         <a href="/index/">Security Index</a>
+        <a href="/index/a2a/">A2A Leaderboard</a>
         <a href="/index/all/">All Reports</a>
         <a href="/sample-audit/">Sample 48h Audit</a>
-        <a href="/security/">Security</a>
+        <a href="/security/">Safe Harbor</a>
         <a href="https://github.com/argonmesh/argonmesh-gate/blob/main/RUBRIC.md" target="_blank" rel="noopener">Open Rubric</a>
       </div>
     </div>
   </footer>
+  <script src="/js/report-card.js?v=1" defer></script>
 </body>
 </html>
