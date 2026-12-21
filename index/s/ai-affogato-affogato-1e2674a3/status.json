@@ -1,0 +1,36 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "ai-affogato-affogato-1e2674a3",
+  "name": "ai.affogato/affogato",
+  "kind": "mcp",
+  "isFirstParty": false,
+  "externalRank": 261,
+  "grade": "Advisory",
+  "score": 81,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 12,
+    "M2": 15,
+    "M3": 20,
+    "M4": 20,
+    "M5": 14
+  },
+  "badges": [],
+  "signals": [
+    "NO_PUBLIC_SOURCE_REPO",
+    "NO_CRYPTOGRAPHIC_INTEGRITY_HASH",
+    "UNDECLARED_REMOTE_AUTH_CONTRACT"
+  ],
+  "hasHsts": null,
+  "hasSignature": null,
+  "hasLiveJwks": null,
+  "latencyMs": null,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "NOT_EXTERNAL_A2A"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T07:35:42Z",
+  "reportUrl": "https://argonmesh.com/index/s/ai-affogato-affogato-1e2674a3/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-affogato-affogato-1e2674a3.svg"
+}
