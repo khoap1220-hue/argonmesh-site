@@ -4,7 +4,7 @@
   "name": "ae.projectory/mcp",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 214,
+  "externalRank": 258,
   "grade": "Advisory",
   "score": 81,
   "maxScore": 100,
@@ -30,7 +30,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ae-projectory-mcp-a5fe2e1e/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ae-projectory-mcp-a5fe2e1e.svg"
 }

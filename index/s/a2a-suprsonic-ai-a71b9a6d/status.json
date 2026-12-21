@@ -4,13 +4,13 @@
   "name": "suprsonic.ai",
   "kind": "a2a",
   "isFirstParty": false,
-  "externalRank": 22,
+  "externalRank": 30,
   "grade": "Standard B",
-  "score": 73,
+  "score": 72,
   "maxScore": 100,
   "dimensions": {
     "M1": 25,
-    "M2": 18,
+    "M2": 17,
     "M3": 0,
     "M4": 15,
     "M5": 15
@@ -20,22 +20,23 @@
     "x402"
   ],
   "signals": [
+    "HIGH_CARD_LATENCY",
     "UNSIGNED_AGENT_CARD",
     "MISSING_OR_INVALID_JWKS"
   ],
   "hasHsts": true,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 1193,
+  "latencyMs": 2721,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
-    "SCORE_BELOW_95 (73/95)",
+    "SCORE_BELOW_95 (72/95)",
     "MISSING_JWS_SIGNATURE",
     "MISSING_LIVE_JWKS"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-suprsonic-ai-a71b9a6d/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-suprsonic-ai-a71b9a6d.svg"
 }

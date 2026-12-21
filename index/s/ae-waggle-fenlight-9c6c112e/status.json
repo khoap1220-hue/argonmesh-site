@@ -4,7 +4,7 @@
   "name": "ae.waggle/fenlight",
   "kind": "mcp",
   "isFirstParty": false,
-  "externalRank": 184,
+  "externalRank": 225,
   "grade": "Standard B",
   "score": 83,
   "maxScore": 100,
@@ -29,7 +29,7 @@
     "NOT_EXTERNAL_A2A"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ae-waggle-fenlight-9c6c112e/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/ae-waggle-fenlight-9c6c112e.svg"
 }

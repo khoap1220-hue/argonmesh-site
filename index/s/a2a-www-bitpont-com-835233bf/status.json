@@ -26,7 +26,7 @@
   "hasHsts": true,
   "hasSignature": false,
   "hasLiveJwks": false,
-  "latencyMs": 494,
+  "latencyMs": 477,
   "top10HardGatePassed": false,
   "top10HardGateMissing": [
     "RANK_OUTSIDE_TOP_10",
@@ -36,7 +36,7 @@
     "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
   ],
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
-  "checkedAt": "2026-12-21T07:35:42Z",
+  "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-www-bitpont-com-835233bf/",
   "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-bitpont-com-835233bf.svg"
 }
