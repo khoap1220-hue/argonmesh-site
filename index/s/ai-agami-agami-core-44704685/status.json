@@ -1,0 +1,34 @@
+{
+  "schema": "argonmesh.index-entry-status/1.1",
+  "id": "ai-agami-agami-core-44704685",
+  "name": "ai.agami/agami-core",
+  "kind": "mcp",
+  "isFirstParty": false,
+  "externalRank": 6,
+  "grade": "Standard B",
+  "score": 95,
+  "maxScore": 100,
+  "dimensions": {
+    "M1": 20,
+    "M2": 15,
+    "M3": 20,
+    "M4": 20,
+    "M5": 20
+  },
+  "badges": [],
+  "signals": [
+    "NO_CRYPTOGRAPHIC_INTEGRITY_HASH"
+  ],
+  "hasHsts": null,
+  "hasSignature": null,
+  "hasLiveJwks": null,
+  "latencyMs": null,
+  "top10HardGatePassed": false,
+  "top10HardGateMissing": [
+    "NOT_EXTERNAL_A2A"
+  ],
+  "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
+  "checkedAt": "2026-12-21T08:31:35Z",
+  "reportUrl": "https://argonmesh.com/index/s/ai-agami-agami-core-44704685/",
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-agami-agami-core-44704685.svg"
+}
