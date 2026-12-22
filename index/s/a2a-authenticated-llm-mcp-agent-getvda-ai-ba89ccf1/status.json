@@ -1,5 +1,5 @@
 {
-  "schema": "argonmesh.index-entry-status/1.1",
+  "schema": "argonmesh.index-entry-status/1.2",
   "id": "a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1",
   "name": "authenticated-llm-mcp-agent.getvda.ai",
   "kind": "a2a",
@@ -36,8 +36,46 @@
     "MISSING_HSTS_1YR",
     "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
   ],
+  "selfServeFixes": [
+    {
+      "signal": "MISSING_HSTS_HEADER",
+      "title": "Add HSTS (1 year)",
+      "pointsGain": 7,
+      "snippet": "# Nginx:\nadd_header Strict-Transport-Security \"max-age=31536000; includeSubDomains\" always;\n\n# Cloudflare Pages (_headers):\n/*\n  Strict-Transport-Security: max-age=31536000; includeSubDomains"
+    },
+    {
+      "signal": "HIGH_CARD_LATENCY",
+      "title": "Edge-cache AgentCard (< 800ms)",
+      "pointsGain": 3,
+      "snippet": "Cache-Control: public, max-age=300, stale-while-revalidate=600"
+    },
+    {
+      "signal": "UNSIGNED_AGENT_CARD",
+      "title": "Sign AgentCard with standard Ed25519 JWS (zero PQC required)",
+      "pointsGain": 15,
+      "snippet": "# Option A (standard Ed25519 JWKS via argonmesh-gate v1.5.1):\npip install argonmesh-gate\nargonmesh-gate keygen --kid agent-ed25519-2026 --seed-out agent.seed.hex --jwks-out jwks.json\n# Sign canonical JCS payload of agent-card.json with Ed25519 and attach to \"signatures\": [...]\n# Verify locally:\nargonmesh-gate audit ./.well-known/agent-card.json --jwks ./jwks.json --strict-v1\n\n# Option B (optional post-quantum SLH-DSA-SHA2-128f badge):\npip install argonmesh-mcp-guard\nmcp-tool-guard pqc-keygen --kid agent-pqc-2026 -s pqc.sk.hex -j jwks.json --append-jwks\nmcp-tool-guard pqc-sign-card ./agent-card.json --sk-file pqc.sk.hex --kid agent-pqc-2026 -o ./agent-card.signed.json"
+    },
+    {
+      "signal": "MISSING_OR_INVALID_JWKS",
+      "title": "Publish /.well-known/jwks.json",
+      "pointsGain": 10,
+      "snippet": "# Generate valid RFC 7517 Ed25519 JWKS:\npip install argonmesh-gate\nargonmesh-gate keygen --kid agent-ed25519-2026 --seed-out agent.seed.hex --jwks-out ./.well-known/jwks.json"
+    },
+    {
+      "signal": "UNDECLARED_AUTH_CONTRACT",
+      "title": "Declare Auth / x402 contract in AgentCard",
+      "pointsGain": 6,
+      "snippet": "\"securitySchemes\": {\n  \"bearerAuth\": { \"type\": \"http\", \"scheme\": \"bearer\", \"bearerFormat\": \"JWT\" }\n},\n\"security\": [{ \"bearerAuth\": [] }]"
+    }
+  ],
+  "verificationCommand": "argonmesh-gate probe https://authenticated-llm-mcp-agent.getvda.ai --strict-v1",
+  "humanEscalationWhen": "Optional async human review only when blocked by enterprise security questionnaires, cross-repo CI rollout, or custom signing/HSTS edge config. All fixes above are 100% free and self-serve.",
+  "escalationUrl": "https://argonmesh.com/sample-audit/",
+  "rescanIssueUrl": "https://github.com/argonmesh/security-index/issues/new?template=rescan-or-optout.yml",
+  "trustDisclosure": "passive_metadata_only_no_pay_to_score_no_unapproved_active_testing",
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
   "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1/",
-  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1.svg"
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1.svg",
+  "secondaryVerificationCommand": "curl -sI https://authenticated-llm-mcp-agent.getvda.ai/.well-known/agent-card.json"
 }

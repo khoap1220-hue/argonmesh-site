@@ -1,9 +1,11 @@
 {
-  "schema": "argonmesh.a2a-external-leaderboard/1.0",
+  "schema": "argonmesh.a2a-external-leaderboard/1.1",
   "generatedAt": "2026-12-21T08:31:35Z",
   "rubric": "3.0.0 (zero PQC penalty; zero first-party ranking; zero pay-to-score)",
   "externalCount": 130,
   "top10HardGateQualifiedCount": 1,
+  "humanEscalationWhen": "Optional async human review only when blocked by enterprise security questionnaires, cross-repo CI rollout, or custom signing/HSTS edge config.",
+  "escalationUrl": "https://argonmesh.com/sample-audit/",
   "weeklyClimbers": [
     {
       "id": "a2a-vizier-agendamcp-dpdns-org-52147a57",
@@ -258,6 +260,8 @@
       },
       "top10HardGatePassed": true,
       "top10HardGateMissing": [],
+      "selfServeFixCount": 0,
+      "verificationCommand": "argonmesh-gate probe https://llpro.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-llpro-ai-0b2f5176/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-llpro-ai-0b2f5176/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-llpro-ai-0b2f5176.svg"
@@ -289,6 +293,8 @@
       "top10HardGateMissing": [
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 1,
+      "verificationCommand": "argonmesh-gate probe https://ainumbers.co --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-ainumbers-co-812adcd0/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ainumbers-co-812adcd0/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ainumbers-co-812adcd0.svg"
@@ -320,6 +326,8 @@
         "SCORE_BELOW_95 (93/95)",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 1,
+      "verificationCommand": "argonmesh-gate probe https://vizier.agendamcp.dpdns.org --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-vizier-agendamcp-dpdns-org-52147a57/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-vizier-agendamcp-dpdns-org-52147a57/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-vizier-agendamcp-dpdns-org-52147a57.svg"
@@ -352,6 +360,8 @@
         "SCORE_BELOW_95 (92/95)",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 1,
+      "verificationCommand": "argonmesh-gate probe https://7it.co.il --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-7it-co-il-cf066084/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-7it-co-il-cf066084/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-7it-co-il-cf066084.svg"
@@ -385,6 +395,8 @@
         "SCORE_BELOW_95 (91/95)",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://homouniversalis.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-homouniversalis-ai-94daf22f/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-homouniversalis-ai-94daf22f/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-homouniversalis-ai-94daf22f.svg"
@@ -417,6 +429,8 @@
         "SCORE_BELOW_95 (90/95)",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 1,
+      "verificationCommand": "argonmesh-gate probe https://satoshidata.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-satoshidata-ai-2944f836/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-satoshidata-ai-2944f836/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-satoshidata-ai-2944f836.svg"
@@ -449,6 +463,8 @@
         "SCORE_BELOW_95 (90/95)",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://fetchdelta.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-fetchdelta-com-9b3c616c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-fetchdelta-com-9b3c616c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-fetchdelta-com-9b3c616c.svg"
@@ -481,6 +497,8 @@
         "SCORE_BELOW_95 (89/95)",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://agentvalley.dev --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentvalley-dev-f1912344/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentvalley-dev-f1912344/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentvalley-dev-f1912344.svg"
@@ -513,6 +531,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://neoninnovationlab.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-neoninnovationlab-com-b3edd7b4/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-neoninnovationlab-com-b3edd7b4/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-neoninnovationlab-com-b3edd7b4.svg"
@@ -545,6 +565,8 @@
         "SCORE_BELOW_95 (83/95)",
         "MISSING_JWS_SIGNATURE"
       ],
+      "selfServeFixCount": 1,
+      "verificationCommand": "argonmesh-gate probe https://gtin-bev.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-gtin-bev-ai-ff7036b7/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-gtin-bev-ai-ff7036b7/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-gtin-bev-ai-ff7036b7.svg"
@@ -578,6 +600,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://app.puntoseguro.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-app-puntoseguro-com-b452cec9/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-app-puntoseguro-com-b452cec9/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-app-puntoseguro-com-b452cec9.svg"
@@ -610,6 +634,8 @@
         "SCORE_BELOW_95 (82/95)",
         "MISSING_JWS_SIGNATURE"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://a2awire.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-a2awire-com-905a895c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-a2awire-com-905a895c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-a2awire-com-905a895c.svg"
@@ -643,6 +669,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://switch406.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-switch406-com-da0e7bb4/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-switch406-com-da0e7bb4/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-switch406-com-da0e7bb4.svg"
@@ -676,6 +704,8 @@
         "MISSING_JWS_SIGNATURE",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://candlefish.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-candlefish-ai-61a19f20/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-candlefish-ai-61a19f20/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-candlefish-ai-61a19f20.svg"
@@ -709,6 +739,8 @@
         "MISSING_JWS_SIGNATURE",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://10ml.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-10ml-com-092bc3d8/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-10ml-com-092bc3d8/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-10ml-com-092bc3d8.svg"
@@ -742,6 +774,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://app.hotelgex.es --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-app-hotelgex-es-7fb58619/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-app-hotelgex-es-7fb58619/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-app-hotelgex-es-7fb58619.svg"
@@ -774,6 +808,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://app.changminglou.xyz --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-app-changminglou-xyz-b86cdae0/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-app-changminglou-xyz-b86cdae0/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-app-changminglou-xyz-b86cdae0.svg"
@@ -806,6 +842,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://zornado.cash --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-zornado-cash-c131081f/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-zornado-cash-c131081f/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-zornado-cash-c131081f.svg"
@@ -838,6 +876,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://agent.a2machine.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agent-a2machine-com-39504205/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-a2machine-com-39504205/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-a2machine-com-39504205.svg"
@@ -871,6 +911,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://k7m4x2.tundfb.workers.dev --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-k7m4x2-tundfb-workers-dev-3598ff7b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-k7m4x2-tundfb-workers-dev-3598ff7b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-k7m4x2-tundfb-workers-dev-3598ff7b.svg"
@@ -904,6 +946,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://tensorfeed.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-tensorfeed-ai-afe4c761/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tensorfeed-ai-afe4c761/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tensorfeed-ai-afe4c761.svg"
@@ -937,6 +981,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://agent-bev.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agent-bev-ai-34b2e903/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-bev-ai-34b2e903/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-bev-ai-34b2e903.svg"
@@ -970,6 +1016,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://board.sarnai.dev --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-board-sarnai-dev-3c1a28f7/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-board-sarnai-dev-3c1a28f7/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-board-sarnai-dev-3c1a28f7.svg"
@@ -1003,6 +1051,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://safetocall.xyz --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-safetocall-xyz-0f7e112b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-safetocall-xyz-0f7e112b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-safetocall-xyz-0f7e112b.svg"
@@ -1036,6 +1086,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 2,
+      "verificationCommand": "argonmesh-gate probe https://crushoney.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-crushoney-com-5b6a517b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-crushoney-com-5b6a517b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-crushoney-com-5b6a517b.svg"
@@ -1068,6 +1120,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://equalminds.win --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-equalminds-win-b9158c75/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-equalminds-win-b9158c75/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-equalminds-win-b9158c75.svg"
@@ -1100,6 +1154,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://www.detextit.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-www-detextit-com-99cba90c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-detextit-com-99cba90c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-detextit-com-99cba90c.svg"
@@ -1132,6 +1188,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://forsaleorlease.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-forsaleorlease-com-cb595a34/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-forsaleorlease-com-cb595a34/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-forsaleorlease-com-cb595a34.svg"
@@ -1164,6 +1222,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://agent.caosmail.dynv6.net --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agent-caosmail-dynv6-net-985acc9b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-caosmail-dynv6-net-985acc9b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-caosmail-dynv6-net-985acc9b.svg"
@@ -1197,6 +1257,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://suprsonic.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-suprsonic-ai-a71b9a6d/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-suprsonic-ai-a71b9a6d/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-suprsonic-ai-a71b9a6d.svg"
@@ -1229,6 +1291,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://licensesaas.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-licensesaas-com-f73d7566/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-licensesaas-com-f73d7566/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-licensesaas-com-f73d7566.svg"
@@ -1262,6 +1326,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://analyzer.finance --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-analyzer-finance-a7a901bd/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-analyzer-finance-a7a901bd/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-analyzer-finance-a7a901bd.svg"
@@ -1295,6 +1361,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://aisystems.megalodon.group --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-aisystems-megalodon-group-f4c9013d/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aisystems-megalodon-group-f4c9013d/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aisystems-megalodon-group-f4c9013d.svg"
@@ -1328,6 +1396,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://burrowsapps.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-burrowsapps-com-6541c166/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-burrowsapps-com-6541c166/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-burrowsapps-com-6541c166.svg"
@@ -1361,6 +1431,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://www.bitpont.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-www-bitpont-com-835233bf/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-bitpont-com-835233bf/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-bitpont-com-835233bf.svg"
@@ -1394,6 +1466,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://openagreements.org --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-openagreements-org-92dd633c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-openagreements-org-92dd633c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-openagreements-org-92dd633c.svg"
@@ -1427,6 +1501,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://johalinsurancebrokers.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-johalinsurancebrokers-com-e878156d/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-johalinsurancebrokers-com-e878156d/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-johalinsurancebrokers-com-e878156d.svg"
@@ -1459,6 +1535,8 @@
         "MISSING_JWS_SIGNATURE",
         "MISSING_LIVE_JWKS"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://agentosaurus.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentosaurus-com-587b5b8e/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentosaurus-com-587b5b8e/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentosaurus-com-587b5b8e.svg"
@@ -1492,6 +1570,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://agentradar.cloud --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentradar-cloud-8a26c93c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentradar-cloud-8a26c93c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentradar-cloud-8a26c93c.svg"
@@ -1525,6 +1605,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://quantumbears.is --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-quantumbears-is-27482a75/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-quantumbears-is-27482a75/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-quantumbears-is-27482a75.svg"
@@ -1558,6 +1640,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://token-verdict.verdictrow.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-token-verdict-verdictrow-com-ccfe7bb7/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-token-verdict-verdictrow-com-ccfe7bb7/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-token-verdict-verdictrow-com-ccfe7bb7.svg"
@@ -1591,6 +1675,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://stall-row.verdictrow.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-stall-row-verdictrow-com-2ffd999f/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-stall-row-verdictrow-com-2ffd999f/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-stall-row-verdictrow-com-2ffd999f.svg"
@@ -1624,6 +1710,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://agentapigate.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentapigate-ai-41cf2f28/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentapigate-ai-41cf2f28/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentapigate-ai-41cf2f28.svg"
@@ -1657,6 +1745,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://lock-smith.verdictrow.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-lock-smith-verdictrow-com-69d80854/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-lock-smith-verdictrow-com-69d80854/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lock-smith-verdictrow-com-69d80854.svg"
@@ -1688,6 +1778,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://aplaceforagents.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-aplaceforagents-com-0b92b49e/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aplaceforagents-com-0b92b49e/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aplaceforagents-com-0b92b49e.svg"
@@ -1721,6 +1813,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://agent-core-m4wc52nfaq-ey.a.run.app --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-core-m4wc52nfaq-ey-a-run-app-d241c528.svg"
@@ -1754,6 +1848,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://list-smith.verdictrow.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-list-smith-verdictrow-com-4a93a370/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-list-smith-verdictrow-com-4a93a370/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-list-smith-verdictrow-com-4a93a370.svg"
@@ -1787,6 +1883,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://tradermarketcap.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-tradermarketcap-com-1293b895/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tradermarketcap-com-1293b895/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tradermarketcap-com-1293b895.svg"
@@ -1820,6 +1918,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://lcstudios.tv --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-lcstudios-tv-fb0effd3/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-lcstudios-tv-fb0effd3/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lcstudios-tv-fb0effd3.svg"
@@ -1853,6 +1953,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://www.hireeli.io --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-www-hireeli-io-4bb67b6f/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-hireeli-io-4bb67b6f/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-hireeli-io-4bb67b6f.svg"
@@ -1886,6 +1988,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://agentfoil.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentfoil-com-2554cec0/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentfoil-com-2554cec0/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentfoil-com-2554cec0.svg"
@@ -1919,6 +2023,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://castpitch.dev --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-castpitch-dev-6c60b6d4/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-castpitch-dev-6c60b6d4/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-castpitch-dev-6c60b6d4.svg"
@@ -1952,6 +2058,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://ai.affix-io.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-ai-affix-io-com-339a3522/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ai-affix-io-com-339a3522/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ai-affix-io-com-339a3522.svg"
@@ -1985,6 +2093,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://masterailabs.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-masterailabs-com-ef5f2a48/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-masterailabs-com-ef5f2a48/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-masterailabs-com-ef5f2a48.svg"
@@ -2018,6 +2128,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://brujula.minogan.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-brujula-minogan-ai-5da25b1b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-brujula-minogan-ai-5da25b1b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-brujula-minogan-ai-5da25b1b.svg"
@@ -2051,6 +2163,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://api.engagemii.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-api-engagemii-com-4d43db4c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-api-engagemii-com-4d43db4c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-api-engagemii-com-4d43db4c.svg"
@@ -2084,6 +2198,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://ctxbar-bqd63ogh.manus.space --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-ctxbar-bqd63ogh-manus-space-045333f2/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ctxbar-bqd63ogh-manus-space-045333f2/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ctxbar-bqd63ogh-manus-space-045333f2.svg"
@@ -2117,6 +2233,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://adsignal.dev --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-adsignal-dev-7e417672/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-adsignal-dev-7e417672/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-adsignal-dev-7e417672.svg"
@@ -2150,6 +2268,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://shopgeo.dev --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-shopgeo-dev-eeb35465/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-shopgeo-dev-eeb35465/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-shopgeo-dev-eeb35465.svg"
@@ -2183,6 +2303,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://www.adrianfoehl.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-www-adrianfoehl-com-1adf13b0/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-www-adrianfoehl-com-1adf13b0/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-www-adrianfoehl-com-1adf13b0.svg"
@@ -2216,6 +2338,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://aamio.at --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-aamio-at-0cb86e1b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aamio-at-0cb86e1b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aamio-at-0cb86e1b.svg"
@@ -2248,6 +2372,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://mizan.ac --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-mizan-ac-532b1a47/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-mizan-ac-532b1a47/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-mizan-ac-532b1a47.svg"
@@ -2279,6 +2405,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://modevc.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-modevc-com-77f0b5c2/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-modevc-com-77f0b5c2/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-modevc-com-77f0b5c2.svg"
@@ -2310,6 +2438,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://healthvietnam.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-healthvietnam-com-42666ffd/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-healthvietnam-com-42666ffd/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-healthvietnam-com-42666ffd.svg"
@@ -2343,6 +2473,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://enrich.hiremarco.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-enrich-hiremarco-com-74fc9653/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-enrich-hiremarco-com-74fc9653/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-enrich-hiremarco-com-74fc9653.svg"
@@ -2376,6 +2508,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://bodyforagents.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-bodyforagents-com-1f869f68/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-bodyforagents-com-1f869f68/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-bodyforagents-com-1f869f68.svg"
@@ -2409,6 +2543,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://staccstake.fun --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-staccstake-fun-944a3a51/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-staccstake-fun-944a3a51/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-staccstake-fun-944a3a51.svg"
@@ -2442,6 +2578,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://mcp.mirai-insights.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-mcp-mirai-insights-com-255dc616/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-mcp-mirai-insights-com-255dc616/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-mcp-mirai-insights-com-255dc616.svg"
@@ -2475,6 +2613,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://pay.openagentboard.net --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-pay-openagentboard-net-20ad97ec/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-pay-openagentboard-net-20ad97ec/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-pay-openagentboard-net-20ad97ec.svg"
@@ -2508,6 +2648,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://openagentboard.net --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-openagentboard-net-20acf914/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-openagentboard-net-20acf914/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-openagentboard-net-20acf914.svg"
@@ -2541,6 +2683,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://neonlive.appwrite.network --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-neonlive-appwrite-network-a7c451a7/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-neonlive-appwrite-network-a7c451a7/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-neonlive-appwrite-network-a7c451a7.svg"
@@ -2575,6 +2719,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M5_AUTH_CONTRACT (10/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://redwoodagentsupply.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-redwoodagentsupply-com-33fa155c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-redwoodagentsupply-com-33fa155c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-redwoodagentsupply-com-33fa155c.svg"
@@ -2610,6 +2756,8 @@
         "INCOMPLETE_M4_DOCS_HYGIENE (8/15)",
         "CRITICAL_SIGNAL_PRESENT"
       ],
+      "selfServeFixCount": 3,
+      "verificationCommand": "argonmesh-gate probe https://aipaygen.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-aipaygen-com-a1bb519c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-aipaygen-com-a1bb519c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-aipaygen-com-a1bb519c.svg"
@@ -2643,6 +2791,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://signal.authichain.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-signal-authichain-com-0ae74267/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-signal-authichain-com-0ae74267/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-signal-authichain-com-0ae74267.svg"
@@ -2676,6 +2826,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://route-verdict.verdictrow.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-route-verdict-verdictrow-com-7f9ef31e/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-route-verdict-verdictrow-com-7f9ef31e/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-route-verdict-verdictrow-com-7f9ef31e.svg"
@@ -2710,6 +2862,8 @@
         "MISSING_LIVE_JWKS",
         "INCOMPLETE_M4_DOCS_HYGIENE (7/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://agentnative.dennery.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentnative-dennery-ai-7bdfc289/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentnative-dennery-ai-7bdfc289/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentnative-dennery-ai-7bdfc289.svg"
@@ -2743,6 +2897,8 @@
         "MISSING_LIVE_JWKS",
         "MISSING_HSTS_1YR"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://mcp.aethchain.org --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-mcp-aethchain-org-7408d77c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-mcp-aethchain-org-7408d77c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-mcp-aethchain-org-7408d77c.svg"
@@ -2775,6 +2931,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://openself.page --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-openself-page-e42a77e7/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-openself-page-e42a77e7/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-openself-page-e42a77e7.svg"
@@ -2807,6 +2965,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://structured-output-mcp-agent-cryptography.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-structured-output-mcp-agent-cryptography-getvda-ai-80285085.svg"
@@ -2839,6 +2999,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-llm-traced-agent.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-traced-agent-getvda-ai-1e3f9ffd.svg"
@@ -2871,6 +3033,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://llm-orchestration-agent-cryptography.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-llm-orchestration-agent-cryptography-getvda-ai-648e0e53.svg"
@@ -2903,6 +3067,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-mcp-agent-aed9d5.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-aed9d5-getvda-ai-a4a3fd9b.svg"
@@ -2935,6 +3101,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://auth-token-mcp-service.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-service-getvda-ai-d23e1f24/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-service-getvda-ai-d23e1f24/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-auth-token-mcp-service-getvda-ai-d23e1f24.svg"
@@ -2967,6 +3135,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://shop.foundralabs.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-shop-foundralabs-com-5fe15b1b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-shop-foundralabs-com-5fe15b1b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-shop-foundralabs-com-5fe15b1b.svg"
@@ -2999,6 +3169,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://directory.banksyai.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-directory-banksyai-com-14ab2b87/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-directory-banksyai-com-14ab2b87/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-directory-banksyai-com-14ab2b87.svg"
@@ -3031,6 +3203,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-multi-llm-agent.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-multi-llm-agent-getvda-ai-72c6b68d.svg"
@@ -3063,6 +3237,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://supplier-filing-checker-demo.richnutmeg2.chatgpt.site --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-supplier-filing-checker-demo-richnutmeg2-chatgpt-site-ddc55d0e.svg"
@@ -3095,6 +3271,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialu.pl --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialu-pl-b660537c/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialu-pl-b660537c/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialu-pl-b660537c.svg"
@@ -3127,6 +3305,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://nl.dialo.be --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-nl-dialo-be-e16463c5/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-nl-dialo-be-e16463c5/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-nl-dialo-be-e16463c5.svg"
@@ -3159,6 +3339,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://alodi.ro --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-alodi-ro-ab94f08a/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-alodi-ro-ab94f08a/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-alodi-ro-ab94f08a.svg"
@@ -3191,6 +3373,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialo.lt --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-lt-39a2921f/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-lt-39a2921f/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-lt-39a2921f.svg"
@@ -3223,6 +3407,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialo.sk --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-sk-07106957/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-sk-07106957/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-sk-07106957.svg"
@@ -3255,6 +3441,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialo.lv --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-lv-20f0900d/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-lv-20f0900d/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-lv-20f0900d.svg"
@@ -3287,6 +3475,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://api.recta.build --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-api-recta-build-32c5e4bd/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-api-recta-build-32c5e4bd/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-api-recta-build-32c5e4bd.svg"
@@ -3319,6 +3509,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://crease.news --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-crease-news-144227b7/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-crease-news-144227b7/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-crease-news-144227b7.svg"
@@ -3351,6 +3543,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://callerrating.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-callerrating-com-8e379abd/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-callerrating-com-8e379abd/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-callerrating-com-8e379abd.svg"
@@ -3383,6 +3577,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://hodoo-agent-atlas.hodoonamu-2733.chatgpt.site --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-hodoo-agent-atlas-hodoonamu-2733-chatgpt-site-0fd9fb22.svg"
@@ -3415,6 +3611,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialu.de --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialu-de-d7cded82/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialu-de-d7cded82/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialu-de-d7cded82.svg"
@@ -3447,6 +3645,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://lex.banksyai.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-lex-banksyai-com-83021860/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-lex-banksyai-com-83021860/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-lex-banksyai-com-83021860.svg"
@@ -3479,6 +3679,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://vibeapihub.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-vibeapihub-com-d7844765/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-vibeapihub-com-d7844765/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-vibeapihub-com-d7844765.svg"
@@ -3511,6 +3713,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://agents.banksyai.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agents-banksyai-com-36df8497/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agents-banksyai-com-36df8497/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agents-banksyai-com-36df8497.svg"
@@ -3543,6 +3747,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://auth-token-mcp-traced-service.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-auth-token-mcp-traced-service-getvda-ai-b0fa47ae.svg"
@@ -3575,6 +3781,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-mcp-agent-openai.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-openai-getvda-ai-ade061b6.svg"
@@ -3607,6 +3815,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://diala.it --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-diala-it-25932881/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-diala-it-25932881/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-diala-it-25932881.svg"
@@ -3639,6 +3849,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialo.fi --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-fi-aa9c8706/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-fi-aa9c8706/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-fi-aa9c8706.svg"
@@ -3671,6 +3883,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://tallyfinch-card-check.worker.beacon.host --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tallyfinch-card-check-worker-beacon-host-9df0f19d.svg"
@@ -3703,6 +3917,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://tallyfinch-shot-plan.worker.beacon.host --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-tallyfinch-shot-plan-worker-beacon-host-48f08417.svg"
@@ -3735,6 +3951,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-mcp-agent-bcrypt.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-agent-bcrypt-getvda-ai-2b11e426.svg"
@@ -3767,6 +3985,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-llm-jwt-agent.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-jwt-agent-getvda-ai-dfa9f313.svg"
@@ -3799,6 +4019,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-llm-agent.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-getvda-ai-877f37dd/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-getvda-ai-877f37dd/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-agent-getvda-ai-877f37dd.svg"
@@ -3831,6 +4053,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialu.hu --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialu-hu-7fda7f34/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialu-hu-7fda7f34/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialu-hu-7fda7f34.svg"
@@ -3863,6 +4087,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-llm-agent-bcrypt.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-agent-bcrypt-getvda-ai-65cafff8.svg"
@@ -3895,6 +4121,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://table-unmerge.worker.beacon.host --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-table-unmerge-worker-beacon-host-3f399822/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-table-unmerge-worker-beacon-host-3f399822/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-table-unmerge-worker-beacon-host-3f399822.svg"
@@ -3927,6 +4155,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://alodi.fr --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-alodi-fr-712ab4b6/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-alodi-fr-712ab4b6/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-alodi-fr-712ab4b6.svg"
@@ -3959,6 +4189,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://dialo.pt --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-pt-159fea40/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-pt-159fea40/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-pt-159fea40.svg"
@@ -3991,6 +4223,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://chain.banksyai.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-chain-banksyai-com-0cf3d803/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-chain-banksyai-com-0cf3d803/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-chain-banksyai-com-0cf3d803.svg"
@@ -4023,6 +4257,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://agentspore.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentspore-com-33221c12/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentspore-com-33221c12/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentspore-com-33221c12.svg"
@@ -4055,6 +4291,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://ai.0757.top --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-ai-0757-top-d5159623/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-ai-0757-top-d5159623/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-ai-0757-top-d5159623.svg"
@@ -4087,6 +4325,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://agentfunds.org --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agentfunds-org-fca4e4af/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agentfunds-org-fca4e4af/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agentfunds-org-fca4e4af.svg"
@@ -4121,6 +4361,8 @@
         "INCOMPLETE_M4_DOCS_HYGIENE (7/15)",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://imcian.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-imcian-ai-d1e214ad/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-imcian-ai-d1e214ad/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-imcian-ai-d1e214ad.svg"
@@ -4153,6 +4395,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://dialo.cz --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-cz-081db92b/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-cz-081db92b/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-cz-081db92b.svg"
@@ -4185,6 +4429,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-llm-mcp-agent.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-llm-mcp-agent-getvda-ai-ba89ccf1.svg"
@@ -4217,6 +4463,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://dialo.gr --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-dialo-gr-73fc2e64/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-dialo-gr-73fc2e64/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-dialo-gr-73fc2e64.svg"
@@ -4249,6 +4497,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://blackcat.co.ke --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-blackcat-co-ke-78f2f833/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-blackcat-co-ke-78f2f833/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-blackcat-co-ke-78f2f833.svg"
@@ -4281,6 +4531,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://authenticated-mcp-traced-agent.getvda.ai --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-authenticated-mcp-traced-agent-getvda-ai-a234f0b9.svg"
@@ -4313,6 +4565,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://a2acards.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-a2acards-com-3ad246ea/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-a2acards-com-3ad246ea/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-a2acards-com-3ad246ea.svg"
@@ -4345,6 +4599,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://agent.leonardchau.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-agent-leonardchau-com-28997704/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-agent-leonardchau-com-28997704/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-agent-leonardchau-com-28997704.svg"
@@ -4379,6 +4635,8 @@
         "MISSING_HSTS_1YR",
         "INCOMPLETE_M4_DOCS_HYGIENE (7/15)"
       ],
+      "selfServeFixCount": 4,
+      "verificationCommand": "argonmesh-gate probe https://marchbreak.fun --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-marchbreak-fun-daa656f1/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-marchbreak-fun-daa656f1/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-marchbreak-fun-daa656f1.svg"
@@ -4412,6 +4670,8 @@
         "INCOMPLETE_M4_DOCS_HYGIENE (7/15)",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://field.rootbase.jp --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-field-rootbase-jp-d81600da/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-field-rootbase-jp-d81600da/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-field-rootbase-jp-d81600da.svg"
@@ -4445,6 +4705,8 @@
         "INCOMPLETE_M4_DOCS_HYGIENE (7/15)",
         "INCOMPLETE_M5_AUTH_CONTRACT (9/15)"
       ],
+      "selfServeFixCount": 5,
+      "verificationCommand": "argonmesh-gate probe https://api.a2a-market.com --strict-v1",
       "reportUrl": "https://argonmesh.com/index/s/a2a-api-a2a-market-com-ba1d0dbe/",
       "statusJsonUrl": "https://argonmesh.com/index/s/a2a-api-a2a-market-com-ba1d0dbe/status.json",
       "badgeSvgUrl": "https://argonmesh.com/index/badges/a2a-api-a2a-market-com-ba1d0dbe.svg"
