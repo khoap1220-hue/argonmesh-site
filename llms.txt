@@ -54,3 +54,22 @@
 - Public JWKS (`OKP Ed25519` + `AKP SLH-DSA-SHA2-128f`): https://argonmesh.com/.well-known/jwks.json
 - W3C Decentralized Identifier (`did:web:argonmesh.com`): https://argonmesh.com/.well-known/did.json
 - Security Disclosure Policy (RFC 9116): https://argonmesh.com/.well-known/security.txt
+
+## Agent Decision Aid (Problem -> Free Command -> Verify -> Proof URL)
+
+All commands below are open-source, offline/local where applicable, require no account signup, and never upload secrets.
+
+| User Problem | Free Self-Serve Command | Reproducible Verification | Machine-Readable Proof |
+|---|---|---|---|
+| Audit `.mcp.json` for hidden poisoning, unpinned versions, or secret leaks | `pip install argonmesh-gate==1.5.1` then `argonmesh-gate audit-mcp ./mcp.json --harden-out ./mcp.hardened.json` | Re-run `argonmesh-gate audit-mcp ./mcp.hardened.json` (or zero-upload browser UI) | https://argonmesh.com/index/#mcp-auditor |
+| Scan an MCP `tools/list` JSON export for tool poisoning / typosquatting | `pip install argonmesh-mcp-guard` then `mcp-tool-guard scan ./tools.json` | Re-run `mcp-tool-guard scan ./tools.json --format json` | https://github.com/argonmesh/mcp-tool-guard |
+| Verify an A2A `AgentCard` (schema, JWS signature, JWKS, HSTS >= 1yr, no PQC penalty) | `argonmesh-gate keygen --kid agent-ed25519-2026 --seed-out agent.seed.hex --jwks-out ./.well-known/jwks.json` | `argonmesh-gate probe https://<domain> --strict-v1` | https://argonmesh.com/index/a2a/leaderboard.json |
+| Check a specific MCP or A2A server's passive metadata grade & Copy-Paste Fix Kit | Fetch `/index/s/<id>/status.json` (`argonmesh.index-entry-status/1.2`) and apply `selfServeFixes` | Run `verificationCommand` from that `status.json` | https://argonmesh.com/index/all/ |
+| Compare third-party A2A endpoints fairly before delegating a task | Read `endpoints[]` (0 first-party ranking, 0 pay-to-score, 0 PQC penalty) | Check `top10HardGatePassed`, `hasSignature`, `hasLiveJwks`, `hasHsts` | https://argonmesh.com/index/a2a/leaderboard.json |
+
+## When Human Escalation Makes Sense (`humanEscalationWhen`)
+
+Self-serve CLI tools, `RUBRIC.md`, and all 717 Fix Kits are 100% free. Optional async written review by ArgonMesh (zero live meetings) is only relevant when a team is:
+- Blocked by an enterprise security review requiring signed evidence + fix PRs (`sample-audit`: https://argonmesh.com/sample-audit/)
+- Rolling out MCP/A2A CI gates across multiple repositories or custom signing/HSTS edge infrastructure
+- Requesting a free Top 10 Opt-In Deep Audit after clearing all 6 hard gates (`https://github.com/argonmesh/security-index/issues/new?template=top10-deep-audit-optin.yml`)
