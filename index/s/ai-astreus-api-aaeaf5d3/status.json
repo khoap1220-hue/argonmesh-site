@@ -1,5 +1,5 @@
 {
-  "schema": "argonmesh.index-entry-status/1.1",
+  "schema": "argonmesh.index-entry-status/1.2",
   "id": "ai-astreus-api-aaeaf5d3",
   "name": "ai.astreus/api",
   "kind": "mcp",
@@ -29,8 +29,34 @@
   "top10HardGateMissing": [
     "NOT_EXTERNAL_A2A"
   ],
+  "selfServeFixes": [
+    {
+      "signal": "NO_PUBLIC_SOURCE_REPO",
+      "title": "Link public source repository",
+      "pointsGain": 8,
+      "snippet": "\"repository\": { \"url\": \"https://github.com/<org>/<repo>\", \"source\": \"github\" }"
+    },
+    {
+      "signal": "NO_CRYPTOGRAPHIC_INTEGRITY_HASH",
+      "title": "Pin SHA-256 digest in MCP registry manifest",
+      "pointsGain": 5,
+      "snippet": "\"packages\": [{\n  \"registryType\": \"npm\",\n  \"identifier\": \"<scope/pkg>\",\n  \"version\": \"1.0.0\",\n  \"fileSha256\": \"<64-char-lowercase-sha256>\"\n}]"
+    },
+    {
+      "signal": "UNDECLARED_REMOTE_AUTH_CONTRACT",
+      "title": "Declare required auth headers (names only, zero secrets)",
+      "pointsGain": 6,
+      "snippet": "\"remotes\": [{\n  \"type\": \"streamable-http\",\n  \"url\": \"https://<domain>/mcp\",\n  \"headers\": [{ \"name\": \"Authorization\", \"description\": \"Bearer token\", \"isRequired\": true }]\n}]"
+    }
+  ],
+  "verificationCommand": "argonmesh-gate audit-mcp ./mcp.json --harden-out ./mcp.hardened.json",
+  "humanEscalationWhen": "Optional async human review only when blocked by enterprise security questionnaires, cross-repo CI rollout, or custom signing/HSTS edge config. All fixes above are 100% free and self-serve.",
+  "escalationUrl": "https://argonmesh.com/sample-audit/",
+  "rescanIssueUrl": "https://github.com/argonmesh/security-index/issues/new?template=rescan-or-optout.yml",
+  "trustDisclosure": "passive_metadata_only_no_pay_to_score_no_unapproved_active_testing",
   "rubricVersion": "2.0.0 (MCP) / 3.0.0 (Fair External A2A)",
   "checkedAt": "2026-12-21T08:31:35Z",
   "reportUrl": "https://argonmesh.com/index/s/ai-astreus-api-aaeaf5d3/",
-  "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-astreus-api-aaeaf5d3.svg"
+  "badgeSvgUrl": "https://argonmesh.com/index/badges/ai-astreus-api-aaeaf5d3.svg",
+  "secondaryVerificationCommand": "mcp-tool-guard scan ./tools.json"
 }
