@@ -10,6 +10,7 @@
 > Verified B2B · B2A · A2A Exchange: https://argonmesh.com/exchange/
 > Product Catalog (18 Shipped Tools & 12 Registry MCPs): https://argonmesh.com/products/
 > Security & Cryptography Trust Center: https://argonmesh.com/security/
+> Published Third-Party Security Advisory: https://github.com/Lelu-ai/lelu/security/advisories/GHSA-6ghm-pvrh-jwrp (`Lelu-ai/lelu`, Medium, `CWE-863` — patched in `engine 0.4.11` & `lelu-mcp 0.1.11`)
 > Official GitHub Organization: https://github.com/argonmesh
 > Principal Architect Hub: https://khoaphan.dev
 > Empirical Supply-Chain & CWE-347 Research (505 Public MCP & A2A Endpoints): https://dev.to/khoap1220hue/why-560-of-505-public-mcp-a2a-endpoints-land-in-advisory-an-empirical-supply-chain-cwe-347-mfm
